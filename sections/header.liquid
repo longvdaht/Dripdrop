@@ -365,7 +365,7 @@
       {%- if logo != blank -%}
         {%- liquid
           assign alt = logo.alt | default: shop.name | strip_html | escape
-          render 'image' image: logo, width: logo_width_2x, sizes: logo_sizes, widths: logo_widths, aspect_ratio: logo_denom, alt: alt, modifier: 'logo__img logo__img--color', fetchpriority: 'high', preload: true, show_backfill: false
+          render 'image' image: logo, width: logo_width_2x, sizes: logo_sizes, widths: logo_widths, aspect_ratio: logo_denom, alt: alt, modifier: 'logo__img logo__img--color', fetchpriority: 'auto', preload: true, show_backfill: false
         -%}
       {%- else -%}
         {%- liquid

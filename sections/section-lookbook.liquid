@@ -39,16 +39,12 @@
         >
           {%- for block in section.blocks -%}
             <div class="social__grid-item" data-grid-item {{ block.shopify_attributes }}>
-              <div class="px-2 box-border py-[50px]">
+              <div class="px-2 box-border py-[50px] w-full">
                 <div class="relative">
                   {% if block.settings.image != blank %}
-                    <img
-                      src="{{ block.settings.image | image_url: width: 600 }}"
-                      alt="{{ block.settings.image.alt | default: 'Carousel image' }}"
-                      class="w-full h-auto"
-                      width="{{ block.settings.image.width }}"
-                      height="{{ block.settings.image.height }}"
-                    >
+                    {% assign image_sizes = '(min-width: 1365px) 100vw, (min-width: 1349px) 125px, (min-width: 415px) 100vw, 125px' %}
+                    {% render 'image' image: block.settings.image, sizes: image_sizes, aspect_ratio: aspect_ratio, loading: loading, modifier: class_desktop, alt: block.settings.image.alt | default: 'Carousel image' %}
+
                   {%- else -%}
                     {%- capture placeholder -%}product-{% cycle '1','2','3','4','5','6' %}{%- endcapture -%}
                     {{ placeholder | placeholder_svg_tag }}

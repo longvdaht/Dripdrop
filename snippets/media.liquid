@@ -33,16 +33,19 @@
     assign cover = cover | default: false
     assign image_alt = image.alt | default: 'product-image'
 
-    if template.name == 'product' and media == featured_media
+    if template.name == 'product' and media == featured_media and is_first_media
       assign loading = 'eager'
       assign fetchpriority = 'high'
+    else
+      assign loading = 'lazy'
+      assign fetchpriority = 'auto'
     endif
 
     if media.alt contains 'variant--'
       assign attributes = attributes | append: ' data-variant="' | append: media.alt | append: '"'
     endif
 
-    assign image_sizes = '(min-width: 1400px) ' | append: image_width | append: 'px, (min-width: 750px) calc(50vw - 30px), calc(100vw - 32px)'
+    assign image_sizes = '(min-width: 1365px) ' | append: image_width | append: 'px, (min-width: 1349px) 360px, (min-width: 750px) calc(50vw - 30px), (min-width: 415px) calc(100vw - 32px), 200px'
 
     render 'image' image: media.preview_image, sizes: image_sizes, loading: loading, fetchpriority: fetchpriority, preload: preload, attributes: attributes, aspect_ratio: media_aspect_ratio, cover: cover, alt: image_alt
 
