@@ -293,6 +293,7 @@
                   assign prev_block = section.blocks[prev_index]
                   assign next_block = section.blocks[next_index]
                   assign animation_order = animation_order | plus: 1
+                  assign image_alt = block.settings.image.alt | default: 'Icon image'
                 -%}
                 {%- if next_block.type == 'image'
                   and forloop.index0 == 0
@@ -310,7 +311,7 @@
                   {{ block.shopify_attributes }}
                   {{ block_style }}
                 >
-                  {%- render 'image', image: block.settings.image, sizes: sizes -%}
+                  {%- render 'image', image: block.settings.image, sizes: sizes, alt: image_alt-%}
                 </div>
                 {%- if prev_block.type == 'image'
                   and next_block.type != 'image'

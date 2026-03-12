@@ -81,8 +81,9 @@
                     >
                       <a href="{{ product.url }}"></a>
                       <div class="product-list__item--image">
-                        <img src="{{ product.featured_image | image_url: width: 300 }}" width="{{ product.featured_image.width }}" height="{{ product.featured_image.height }}" alt="{{ product.featured_image.alt | default: 'product image' }}" />
-                        
+                        {% assign sizes = '(max-width: 415px) 90px, 100vw' %}
+                        {%- render 'image', image: product.featured_image, width: product.featured_image.width, height: product.featured_image.height, sizes: sizes, alt="{{ product.featured_image.alt | default: 'product image' }}" -%}
+
                         {% assign badgesProduct = product.metafields.custom.badges.value %}
                         {% for badge in badgesProduct %}
                           <div 

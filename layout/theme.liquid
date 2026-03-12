@@ -83,11 +83,13 @@ jumbleberry("init", "m1-FY75r7AbX_pe1Q1qmb-i9CWbXSmaeLq1oibZP0g78Mes9rKYGaa3tWo7
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="{{ settings.accent_bright }}">
     <link rel="canonical" href="{{ canonical_url }}">
+    <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
     <!-- ======================= Broadcast Theme V5.8.2 ========================= -->
 
-    {{ 'theme.css' | asset_url | preload_tag: as: 'style' }}
-    {{ 'vendor.js' | asset_url | preload_tag: as: 'script' }}
-    {{ 'theme.js' | asset_url | preload_tag: as: 'script' }}
+    <link rel="preload" href="{{ 'theme.css' | asset_url }}" as="style">
+
+    {% comment %} {{ 'vendor.js' | asset_url | preload_tag: as: 'script' }}
+    {{ 'theme.js' | asset_url | preload_tag: as: 'script' }} {% endcomment %}
     {%- if settings.loading_image_1 != blank or settings.loading_image_2 != blank -%}
       {%- style -%}
         .loading { position: fixed; top: 0; left: 0; z-index: 99999; width: 100%; height: 100%; background: var(--bg); transition: opacity 0.2s ease-out, visibility 0.2s ease-out; }
@@ -172,6 +174,55 @@ jumbleberry("init", "m1-FY75r7AbX_pe1Q1qmb-i9CWbXSmaeLq1oibZP0g78Mes9rKYGaa3tWo7
     {% render 'social-meta' %}
     {%- render 'gtm-head' -%}
 
+    {% if request.page_type == 'collection' %}
+      {% assign first_image = collection.products[0].featured_media.preview_image %}
+      {% if first_image %}
+        <link
+          rel="preload"
+          as="image"
+          imagesizes="100vw"
+          imagesrcset="{{ first_image | image_url: width: 370 }} 370w"
+          href="{{ first_image | image_url: width: 370 }}"
+        >
+      {% endif %}
+    {% endif %}
+    {% if request.page_type == 'product' %}
+      {% assign first_image_pdp = product.media[0].preview_image %}
+      {% if first_image_pdp %}
+        <link
+          rel="preload"
+          as="image"
+          imagesizes="100vw"
+          imagesrcset="{{ first_image_pdp | image_url: width: 400 }} 400w"
+          href="{{ first_image_pdp | image_url: width: 400 }}"
+        >
+        <link
+          rel="preload"
+          as="image"
+          imagesizes="100vw"
+          imagesrcset="{{ first_image_pdp | image_url: width: 720 }} 720w"
+          href="{{ first_image_pdp | image_url: width: 720 }}"
+        >
+      {% endif %}
+    {% endif %}
+    {% if request.page_type == 'article' %}
+      {% if article.image %}
+        <link
+          rel="preload"
+          as="image"
+          imagesizes="100vw"
+          imagesrcset="{{ article.image | image_url: width: 380 }} 380w"
+          href="{{ article.image | image_url: width: 380 }}"
+        >
+        <link
+          rel="preload"
+          as="image"
+          imagesizes="100vw"
+          imagesrcset="{{ article.image | image_url: width: 900 }} 900w"
+          href="{{ article.image | image_url: width: 900 }}"
+        >
+      {% endif %}
+    {% endif %}
     <!-- CSS ================================================================== -->
     {% style %}
       {%- liquid
@@ -238,13 +289,15 @@ jumbleberry("init", "m1-FY75r7AbX_pe1Q1qmb-i9CWbXSmaeLq1oibZP0g78Mes9rKYGaa3tWo7
 
     {% render 'css-variables' %}
 
-    {{ 'cw-main.css' | asset_url | stylesheet_tag: preload: true }}
-    {{ 'theme.css' | asset_url | stylesheet_tag: preload: true }}
-    {{ 'style.css' | asset_url | stylesheet_tag: preload: true }}
+    <link rel="preload" href="{{ 'cw-main.css' | asset_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="{{ 'cw-main.css' | asset_url }}"></noscript>
+    {{ 'theme.css' | asset_url | stylesheet_tag }}
+    <link rel="preload" href="{{ 'style.css' | asset_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="{{ 'style.css' | asset_url }}"></noscript>
 
     {%- if settings.swatches_type != 'disabled' or settings.show_siblings -%}
-      {{ 'swatches.css' | asset_url | preload_tag: as: 'style' }}
-      {{ 'swatches.css' | asset_url | stylesheet_tag: preload: true }}
+      <link rel="preload" href="{{ 'swatches.css' | asset_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+      <noscript><link rel="stylesheet" href="{{ 'swatches.css' | asset_url }}"></noscript>
       {%- render 'swatch-color-list' -%}
     {%- endif %}
 
@@ -262,13 +315,14 @@ jumbleberry("init", "m1-FY75r7AbX_pe1Q1qmb-i9CWbXSmaeLq1oibZP0g78Mes9rKYGaa3tWo7
     {% endif %}
 
     {% if template.name == 'product' %}
-      {{ 'custom-pdp.css' | asset_url | stylesheet_tag }}
+      <link rel="preload" href="{{ 'custom-pdp.css' | asset_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+      <noscript><link rel="stylesheet" href="{{ 'custom-pdp.css' | asset_url }}"></noscript>
     {% endif %}
     
-    <link rel="preload" href="custom-app-social.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="custom-app-social.css"></noscript>
-    <link rel="preload" href="custom-image-with-text.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="custom-image-with-text.css"></noscript>
+    <link rel="preload" href="{{ 'custom-app-social.css' | asset_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="{{ 'custom-app-social.css' | asset_url }}"></noscript>
+    <link rel="preload" href="{{ 'custom-image-with-text.css' | asset_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="{{ 'custom-image-with-text.css' | asset_url }}"></noscript>
         
     <script>
     if (window.navigator.userAgent.indexOf('MSIE ') > 0 || window.navigator.userAgent.indexOf('Trident/') > 0) {
@@ -418,6 +472,9 @@ jumbleberry("init", "m1-FY75r7AbX_pe1Q1qmb-i9CWbXSmaeLq1oibZP0g78Mes9rKYGaa3tWo7
         .header__backfill {
           max-height:52px;
         }
+        .section-overlay-header .lazy-image img.is-loading {
+          opacity: 1;
+        }
       }
     </style>
     {% if template.name == 'collection' %}
@@ -426,6 +483,10 @@ jumbleberry("init", "m1-FY75r7AbX_pe1Q1qmb-i9CWbXSmaeLq1oibZP0g78Mes9rKYGaa3tWo7
           .jdgm-prev-badge {
             max-height:21.59px;
           }
+          .grid-item.product-item.product-1 .lazy-image img.is-loading {
+            opacity: 1;
+            transition: none;
+          }
         }
       </style>
     {% endif %}
@@ -433,7 +494,7 @@ jumbleberry("init", "m1-FY75r7AbX_pe1Q1qmb-i9CWbXSmaeLq1oibZP0g78Mes9rKYGaa3tWo7
 
   <body
     id="{{ page_title | handle }}"
-    class="template-{{ template.name | handle }} grid-{{ settings.grid_style }}{% if customer %} customer-logged-in{% endif %}{% if settings.animations_enable %} aos-initialized{% endif %}{% if settings.product_grid_outline %} has-line-design{% endif %}"
+    class="{{ request.page_type }} template-{{ template.name | handle }} grid-{{ settings.grid_style }}{% if customer %} customer-logged-in{% endif %}{% if settings.animations_enable %} aos-initialized{% endif %}{% if settings.product_grid_outline %} has-line-design{% endif %}"
     data-animations="{{ settings.animations_enable }}"
   >
     {% render 'osano-shopify' %}
