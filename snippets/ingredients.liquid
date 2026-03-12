@@ -1,0 +1,31 @@
+{% if product.metafields.custom.nutrition_ingredients.value.desktop != blank %}
+  {{ 'ingredients.css' | asset_url |  stylesheet_tag }}
+  <script src="{{ 'ingredients.js' | asset_url }}" defer="defer"></script>
+  
+  {% assign title = product.title | split: 'DripDrop' | last | split: 'Electrolyte Powder' | first | replace: ' ', '' %}
+
+  <div class="product__ingredients">
+    <button class="openShowModal" id="openShowModal">
+      See all Nutrition & Ingredients 
+      {% render 'icon-exclamation-circle' %}
+    </button>
+    <dialog id="nutrition-dialog" aria-modal="true" role="dialog" tabindex="-1">
+      <div class="image__wrapper" aria-live="polite">
+        <img
+          src="{{ product.metafields.custom.nutrition_ingredients.value.desktop | image_url: width: 1440 }}"
+          alt="Nutrition Facts Bold Variety Pack Web Update"
+          class="ingredients__image desktop"
+        >
+        <img
+          src="{{ product.metafields.custom.nutrition_ingredients.value.mobile | image_url: width: 1440 }}"
+          alt="Nutrition Facts Bold Variety Pack Web Update"
+          class="ingredients__image mobile"
+        >
+      </div>
+      <button id="close" aria-label="Close nutrition info popup">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+        </svg>
+      </button>
+    </dialog>
+  </div>
+{% endif %}

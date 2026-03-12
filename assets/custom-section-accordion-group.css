@@ -1,0 +1,122 @@
+.accordion__heading {
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.accordion__text {
+  font-weight: 450;
+  margin: 0 0 60px;
+}
+
+summary.accordion__title {
+  font-weight: 700;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.accordion__content {
+  font-weight: 450;
+  padding: 0 0 22px;
+}
+
+.accordion__body.rte {
+  border-top: 2px solid #003b5c;
+  padding-top: 10px;
+}
+
+[data-collapsible-trigger] .icon-plus,
+[data-collapsible-trigger] .icon-minus {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+}
+
+.accordion:first-of-type {
+  border-top: none;
+}
+
+.faq-grid {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 100px;
+}
+
+.faq-grid .accordion__image {
+  flex: 1 1 0px;
+}
+
+.faq-grid collapsible-elements {
+  flex: 1 1 0px;
+}
+
+[data-collapsible-trigger] .icon {
+  width:24px;
+  height: 24px;
+}
+
+@media only screen and (max-width: 989px) {
+  .faq-grid {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .accordion__heading {
+    margin: 0 0 12px;
+  }
+
+  .accordion__text {
+    font-weight: 450;
+    margin: 0 0 24px;
+  }
+
+  summary.accordion__title {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .accordion__content {
+    padding: 0 0 16px;
+  }
+
+  .faq-grid .accordion__image {
+    flex: 1;
+    width: 100%;
+  }
+
+  [data-collapsible-trigger] .icon {
+    width:20px;
+    height: 20px;
+  }
+
+  .faq-grid collapsible-elements {
+    min-width: 100%;
+  }
+}
+.faq-search-input-wrapper {
+  position: relative;
+  border: 1px solid var(--COLOR-BORDER);
+  border-radius: var(--RADIUS-SELECT);
+}
+.faq-search-input-wrapper svg {
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.faq-search-input #search-accordion-input {
+  width: 100%;
+  border: none;
+  padding-left: 40px;
+  font-size: calc(var(--font-5) * var(--FONT-ADJUST-HEADING));
+}
+.faq-search-input #search-accordion-input::placeholder {
+  font-size: calc(var(--font-5) * var(--FONT-ADJUST-HEADING));
+}
+.faq-search-input #noResult {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}

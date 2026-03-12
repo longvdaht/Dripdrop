@@ -1,0 +1,76 @@
+{%- liquid
+  assign animation_order = 0
+  assign animation_anchor = '#TabPages--' | append: section.id
+-%}
+<section class="tabs-pages-section">
+  <div class="tabs-collections wrapper--full-padded" data-tabs-holder>
+    <ul class="tabs text-center">
+      {% for block in section.blocks %}
+        {% assign url_page = block.settings.page.url %}
+        <li
+          class="tab-link tab-link-{{ block.id }} {% if url_page == request.path %} current{% endif %} heading-size-{{ section.settings.tab_size }} !font-bold !capitalize"
+          data-tab="{{ block.id }}"
+          data-block-id="{{ block.id }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="{{ animation_order }}"
+          tabindex="0"
+        >
+          <span>
+            <a href="{{ url_page }}">{{ block.settings.tab_label }}</a>
+          </span>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Tabs with Pages",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Tab titles"
+    },
+    {
+      "type": "range",
+      "id": "tab_size",
+      "label": "Font size",
+      "min": 1,
+      "max": 15,
+      "step": 1,
+      "default": 8
+    },
+  ],
+  "blocks": [
+    {
+      "type": "tab",
+      "name": "Tab",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tab_label",
+          "label": "Tab Label",
+          "default": "Tab Name"
+        },
+        {
+          "type": "page",
+          "id": "page",
+          "label": "Select Page"
+        }
+      ]
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Tabs with Pages",
+      "category": "Custom"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "aside", "footer"]
+  }
+}
+{% endschema %}

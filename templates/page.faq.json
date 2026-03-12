@@ -1,0 +1,1245 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 9,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper--full-padded",
+        "bg_color": "#f7f7f7",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_search_accordion_input_afgbF4": {
+      "type": "section-search-accordion-input",
+      "name": "Search accordion input",
+      "settings": {
+        "width": "wrapper--narrow",
+        "no_result_content": "<p>No results found. Check the spelling or use a different word or phrase.</p>",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 55,
+        "padding_bottom": 0
+      }
+    },
+    "faq-first": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "faq-heading": {
+          "type": "heading",
+          "settings": {
+            "title": "About DripDrop"
+          }
+        },
+        "faq-0": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Why do people love DripDrop?",
+            "content": "<p>Doctor-developed DripDrop contains the sodium electrolyte levels and lower glucose content required to facilitate fast fluid absorption, AND it tastes great. Packed with essential electrolytes like sodium, potassium, and magnesium, plus zinc and vitamin C for immune support, it's an effective rehydration solution.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "faq-1": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop an ORS?",
+            "content": "<p>Yes. DripDrop’s original formula uses Oral Rehydration Solution (ORS) science to activate a hydration shortcut known as sodium-glucose cotransporters, accelerating fluid absorption into the bloodstream so you can feel better faster.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "faq-2": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What's in DripDrop's original formula?",
+            "content": "<p>Our original formula contains:<br/>- 3X Electrolytes - vs the leading sports drinks<br/>- 1/2 the Sugar - vs the leading sports drinks<br/>- Sodium Electrolytes + Glucose - for rapid fluid absorption<br/>- Contains Magnesium - supports optimal rehydration<br/>- Contains Zinc + Vitamin C - for immune support</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_mgc8Ap": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What's in DripDrop Zero Sugar?",
+            "content": "<p>DripDrop Zero Sugar contains:<br/>- 3X Electrolytes - vs the leading sports drinks<br/>- ZERO Sugar - same delicious taste<br/>- Sodium Electrolytes - for rapid fluid absorption<br/>- Contains Magnesium - supports optimal rehydration<br/>- Contains B Vitamins, Zinc, Vitamin C - for immune support</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_LVeKCb": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What are electrolytes and why are they important?",
+            "content": "<p>Electrolytes are essential minerals in your body—like sodium, potassium, and magnesium—that have an electrical charge. They maintain your body’s fluid balance, as well as the normal functioning of cells—especially your heart, muscle, and nerve cells.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_hRXCAa": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Why does DripDrop contain high sodium electrolyte levels?",
+            "content": "<p>When it comes to hydration, not all electrolytes are created equal. Sodium is the key electrolyte necessary for rapid rehydration. It pulls water and other electrolytes into your bloodstream to replace what’s lost and properly balances your bodily fluids. While many hydration drinks compromise on sodium for taste, DripDrop takes a different approach. Our formulas are optimized to crush dehydration without sacrificing flavor.</p><p></p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_Lt6BFW": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Why does DripDrop's original formula contain sugar?",
+            "content": "<p>Sugar plays a critical role in the sodium-glucose cotransport system, a hydration shortcut that rapidly pulls sodium and water from your intestine into your bloodstream. DripDrop's original formula contains just enough sugar to make that happen, including:<br/><br/>- Sucrose and Fructose: both natural sugars with lower glycemic index than glucose.<br/>- Dextrose: a corn-based sweetener.<br/>- Small amounts of Sucralose: a non-caloric modified form of table sugar considered safe by the FDA, the European Food Safety Authority, Health Canada and the World Health Organization.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_EhKcqL": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Does DripDrop come in sugar-free options?",
+            "content": "<p>Yes, when you want dehydration relief fast without the sugar, <a href=\"https://dripdrop.com/products/zero-citrus-variety-pack-8-32\" title=\"DripDrop Zero Sugar\">DripDrop Zero Sugar</a> delivers the precise level of sodium electrolytes you need, plus five key vitamins and minerals to support your overall health.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_mBYM6e": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop Zero only for people on a low-carb or keto diet?",
+            "content": "<p>DripDrop Zero is for anyone that wants fast, effective dehydration relief without sugar.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_emVzQN": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop Zero Keto friendly?",
+            "content": "<p>DripDrop Zero has 3g of net carbs per serving and therefore contributes a small amount of carbohydrates to a ketogenic diet.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_76e9q3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Where do the calories in DripDrop Zero come from?",
+            "content": "<p>Calories can come from fats, carbs and proteins. While DripDrop Zero has no sugar, there are still some ingredients that have small amounts of carbohydrates in them. 3g to be exact.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_yaFGHG": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop safe from allergens?",
+            "content": "<p>DripDrop is non-GMO, vegan, gluten-free, salicylate-free, soy-free, and dairy-free.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_BkhXJQ": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop gluten free?",
+            "content": "<p>DripDrop products are Certified Gluten Free by the GFCO.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_qPfgYk": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop Kosher?",
+            "content": "<p>DripDrop has been certified Kosher by the Orthodox Union.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_PArhKh": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop NSF Certified?",
+            "content": "<p>DripDrip and DripDrop Zero 16oz sticks are NSF Content Certified. We also have 16oz sticks NSF Sports Certified.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_Riz6rK": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is there caffeine in DripDrop?",
+            "content": "<p>DripDrop is caffeine-free.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_tR77BT": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What are the nutrition facts for DripDrop?",
+            "content": "<p>This information can be found within the product images for any item on the <a href=\"https://www.dripdrop.com/collections/all\" title=\"https://www.dripdrop.com/collections/all\">Shop page of our website</a>.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_aQtMMz": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What is the difference between Aspartame vs. Zinc Aspartate?",
+            "content": "<p>DripDrop does not contain aspartame, but it does contain an ingredient that looks similar in spelling called “zinc aspartate”. Zinc Aspartate is a common, naturally occurring amino acid.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "faq-heading",
+        "faq-0",
+        "faq-1",
+        "faq-2",
+        "question_mgc8Ap",
+        "question_LVeKCb",
+        "question_hRXCAa",
+        "question_Lt6BFW",
+        "question_EhKcqL",
+        "question_mBYM6e",
+        "question_emVzQN",
+        "question_76e9q3",
+        "question_yaFGHG",
+        "question_BkhXJQ",
+        "question_qPfgYk",
+        "question_PArhKh",
+        "question_Riz6rK",
+        "question_tR77BT",
+        "question_aQtMMz"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "section_accordion_group_RD9eEM": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_fc64dp": {
+          "type": "heading",
+          "settings": {
+            "title": "DripDrop Zero Sugar Plus"
+          }
+        },
+        "question_trGTAw": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What is DripDrop Zero Sugar Plus?",
+            "content": "<p>DripDrop Zero Sugar Plus is a breakthrough formula delivering faster, longer-lasting hydration than water alone.‡ Using the sodium-amino acid co-transport system to accelerate fluid absorption, it delivers an advanced blend of 6 key electrolytes and 15 essential vitamins and nutrients. With no artificial sweeteners, it’s great-tasting and built for clean living.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_FJKhJy": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How is Zero Sugar Plus different from the original DripDrop ORS?",
+            "content": "<p>Zero Sugar Plus is:</p><ul><li>Sugar-free (with no artificial sweetener)</li><li>Provides 15 key vitamins and minerals, including B-complex, Vitamin C, and Zinc</li><li>Designed for 16oz hydration, not 8oz</li><li>Includes an amino acid to accelerate electrolyte absorption</li></ul>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_HG6xLc": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How much water should I mix it with?",
+            "content": "<p>For best results, each stick is formulated to be mixed with approximately 16 oz of water (per 11.2g stick). Please refer to the mixing directions on the back of your specific product packaging, as instruction details may vary by product.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_yYVqUF": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Does it help with immunity?",
+            "content": "<p>Drip Drop Zero Sugar Plus contains Vitamin C and Zinc for added immune support plus 7 B vitamins to promote metabolism.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_LcgRi6": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is it safe to use while intermittent fasting or on the Keto diet?",
+            "content": "<p>With zero sugar and 25 calories per 16 oz serving, DripDrop Zero Sugar Plus can fit into many intermittent fasting and low-carb routines. However, since every individual’s health and nutrition needs are unique, we recommend consulting your physician before making changes to your dietary plan.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_yRgBJT": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can DripDrop Zero Sugar Plus be used for GLP-1 or GLP-1 alternative diet?",
+            "content": "<p>DripDrop Zero Sugar Plus can be a helpful hydration‡ option for those on GLP-1 or GLP-1 alternative regimens, as hydration and electrolyte balance are especially important. That said, it’s always best to consult your doctor regarding any product use alongside prescription treatments or medical protocols.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_Kfk7XA": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can I subscribe to Zero Sugar Plus?",
+            "content": "<p>Yes, you can select Subscribe & Save on our 16 count pouch at checkout for regular deliveries and additional savings.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_fpq7gj": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is Zero Sugar Plus available in stores?",
+            "content": "<p>DripDrop Zero Sugar Plus is currently available online at DripDrop.com and Amazon. Retail availability is coming soon — stay tuned for our rollout in stores in 2026.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_bbhLhA": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Will it replace the original DripDrop formula?",
+            "content": "<p>No, our current DripDrop ORS (containing sugar) formula will remain available. Zero Sugar Plus is a new addition for those who prefer sugar-free hydration.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "text_nhiNJp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>‡These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.<br/>†3X the sodium electrolytes (660mg, 216mg) per 16oz vs leading sports drink.<br/>*Versus DripDrop Zero Sugar</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_fc64dp",
+        "question_trGTAw",
+        "question_FJKhJy",
+        "question_HG6xLc",
+        "question_yYVqUF",
+        "question_LcgRi6",
+        "question_yRgBJT",
+        "question_Kfk7XA",
+        "question_fpq7gj",
+        "question_bbhLhA",
+        "text_nhiNJp"
+      ],
+      "name": "Accordion group",
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "faq-second": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Directions for Use"
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How do I prepare DripDrop?",
+            "content": "<p>Mix one 10g stick of DripDrop or 4.5g of DripDrop Zero into 8oz (or 237ml) of water. Shake or stir and enjoy.</p><p>Mix one 21g packet of DripDrop or 9g of DripDrop Zero into 16oz (or 470ml) of water. Shake or stir and enjoy.</p><p>In other words, rip it, drip it, and go.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can I drink DripDrop daily?",
+            "content": "<p>DripDrop is safe for everyday use, and we recommend following the preparation and usage instructions on the package. Since everyone’s hydration needs are different, we suggest consulting your doctor to determine how many servings are right for you.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can everyone use DripDrop?",
+            "content": "<p>DripDrop is trusted by people from all walks of life — from first responders and athletes to travelers and healthcare professionals — to support effective hydration when it matters most. <br/>Because everyone’s health needs are unique, we recommend consulting your physician before using DripDrop, especially if you have medical conditions such as heart or kidney disease, specific electrolyte or fluid restrictions, or are considering DripDrop for a child. Your healthcare provider can help determine what’s right for you. </p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_4WXUtY": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop safe for kids?",
+            "content": "<p>DripDrop can be an effective way to support hydration for families, but we recommend speaking with your child’s physician before use to ensure it’s appropriate for their age and individual needs.</p><p>Our products use colors derived from natural sources like fruit and vegetable juices, turmeric, spirulina extract, and beta carotene — never synthetic dyes or FD&C colors.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_EYnbXq": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can I drink DripDrop if I am pregnant or nursing?",
+            "content": "<p>Congratulations on your little one! We always recommend consulting with your doctor about specific questions you may have while pregnant or nursing</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "question-1",
+        "question-2",
+        "question-3",
+        "question_4WXUtY",
+        "question_EYnbXq"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#fafafa",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "faq-third": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Storage & Stability"
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What's the best way to store DripDrop?",
+            "content": "<p>We recommend storing DripDrop in a dry, cool, convenient place. If your DripDrop clumps or crystalizes, don't worry. This happens naturally and doesn’t mean your DripDrop is bad. Just make sure to mix the powder thoroughly into water with an extra stir or shake.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "When will my DripDrop expire?",
+            "content": "<p>You'll find a \"best by\" date on DripDrop sticks, cartons, and pouches. We recommend you use the product by the suggested dates. After the \"best by\" date, the flavor may diminish.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can I freeze DripDrop?",
+            "content": "<p>Freezing DripDrop doesn't compromise its effectiveness at all. In fact, making a DripDrop popsicle or slushy is popular for children who may be having a difficult time holding down liquids or for anyone trying to get through a hot day.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "question-1",
+        "question-2",
+        "question-3"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "section_accordion_group_FKNarn": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_YwPxBd": {
+          "type": "heading",
+          "settings": {
+            "title": "Dehydration"
+          }
+        },
+        "question_b46mQD": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What causes dehydration?",
+            "content": "<p>Dehydration is the loss of fluids and electrolytes essential for normal body function. It occurs when your body loses more fluids than it takes in and often happens when we sweat, travel, or experience nausea.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_JmWdcW": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How can I tell if I'm dehydrated?",
+            "content": "<p>Studies show approximately 75% of Americans regularly experience mild to moderate dehydration. Some signs to look out for include dizziness, headaches, muscle cramps, fatigue, dry skin, brain fog, extreme thirst, dry mouth and decreased urine output. In children, you might notice sunken eyes. And in infants, look for a sunken fontanel (the soft spot on the top of a baby's head) and an absence of tears.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_hk6Ph4": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Why can’t I just drink water to rehydrate?",
+            "content": "<p>DripDrop is more effective at defeating dehydration than drinking water and here's why: water doesn't have electrolytes. That means it can replenish lost fluids but won't provide the sodium electrolytes your body needs to rehydrate from dehydration.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading_YwPxBd",
+        "question_b46mQD",
+        "question_JmWdcW",
+        "question_hk6Ph4"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#fafafa",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "section_accordion_group_EQhg9h": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_6rykhU": {
+          "type": "heading",
+          "settings": {
+            "title": "General"
+          }
+        },
+        "question_BdktBW": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Where can I purchase DripDrop?",
+            "content": "<p>DripDrop is available for purchase right here on our website with FREE shipping guaranteed. This is where you'll receive the best value and have access to our largest product offerings. You can also purchase DripDrop on Amazon, or use our <a href=\"https://dripdrop.com/pages/store-locator\" title=\"https://dripdrop.com/pages/store-locator\"><span style=\"text-decoration:underline\">store locator</span></a> to find DripDrop at a variety of retailers near you.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_9bM7c7": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Do you ship internationally?",
+            "content": "<p>We currently only ship within the United States, however, please check back in the future!</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_LK7WaR": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop FDA approved?",
+            "content": "<p>DripDrop meets all the requirements set forth by the U.S. Food and Drug Administration (FDA) in accordance with the Code of Federal Regulations. We adhere to the highest standards to ensure the safety, quality, and integrity of our product.</p><p>The natural colors in DripDrop are derived from sources including fruit and vegetable juices, turmeric, spirulina extract, and beta carotene. No FD&C colors ever (no Red 40).</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_HQ6WxE": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop fizzy or effervescent?",
+            "content": "<p>DripDrop is not fizzy, but we hear it tastes great mixed with sparkling water.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_P38YFp": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop FSA and HSA eligible?",
+            "content": "<p>DripDrop is eligible for both FSA and HSA reimbursement. Some exceptions may apply depending on your personal plan or if the product is brand new to DripDrop, so please verify your coverage before placing your order.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_yyddMx": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Does DripDrop offer a military discount?",
+            "content": "<p>If you are looking to place the order in affiliation with the military or a government agency, contact our government sales team at military@dripdropors.com.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_JcwFgc": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Does DripDrop offer a discount for frontline heroes (medical professionals, teachers, military and first responders)?",
+            "content": "<p>DripDrop would like to thank medical professionals, military personnel, first responders and educators with a discount on all of our products. Please visit: <a href=\"https://www.dripdrop.com/pages/discounts\" title=\"https://www.dripdrop.com/pages/discounts\"><span style=\"text-decoration:underline\">https://www.dripdrop.com/pages/discounts</span></a> to learn more.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading_6rykhU",
+        "question_BdktBW",
+        "question_9bM7c7",
+        "question_LK7WaR",
+        "question_HQ6WxE",
+        "question_P38YFp",
+        "question_yyddMx",
+        "question_JcwFgc"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "section_accordion_group_p4TkQq": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_bEUdq6": {
+          "type": "heading",
+          "settings": {
+            "title": "Shipping and Returns"
+          }
+        },
+        "question_VHM798": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What types of shipping options are available?",
+            "content": "<p>Dripdrop.com offers free ground shipping on orders over $25. If you'd like to expedite your order, you can overnight shipping or 2-day shipping at an additional cost.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_McDMtr": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How long does shipping typically take?",
+            "content": "<p>Most orders arrive within 2 to 5 business days once shipped. Please note all delivery timeframes are estimates and are subject to change. Due to some carrier delays, shipments may take longer than the estimated timeframe to arrive.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_HxmcUd": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What is the return policy?",
+            "content": "<p>DripDrop has a 60-day return window. To be eligible for a return, your item must have been purchased on DripDrop.com within the last 60 days. Please refer to our<a href=\"https://www.dripdrop.com/pages/refund-policy\" title=\"https://www.dripdrop.com/pages/refund-policy\"><span style=\"text-decoration:underline\"> Return Policy</span></a> page for more details.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading_bEUdq6",
+        "question_VHM798",
+        "question_McDMtr",
+        "question_HxmcUd"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#fafafa",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "section_accordion_group_CNBKGC": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_mrAMCg": {
+          "type": "heading",
+          "settings": {
+            "title": "Subscriptions"
+          }
+        },
+        "question_PWgpyA": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Do you offer a subscription program?",
+            "content": "<p>Yes, we do offer a subscription program. When viewing the product pages, look for the “Subscribe & Save” option, or refer to our Subscribe & Save overview <a href=\"https://www.dripdrop.com/pages/subscriptions\" title=\"https://www.dripdrop.com/pages/subscriptions\"><span style=\"text-decoration:underline\">here</span></a>.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_KJQ9gh": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is there an additional discount for Subscribe & Save orders?",
+            "content": "<p>All Subscribe & Save orders receive 25% off — the best discount you'll find on DripDrop.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_Fr8VQp": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "When I sign up for a subscription, do I still need to create an account?",
+            "content": "<p>By creating an account, you'll have the ability to pause, skip or modify your subscription at anytime.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_FqVhYL": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How do I create an account?",
+            "content": "<p>To create an account, follow these simple steps:</p><ol><li>Click <a href=\"https://dripdrop.com/tools/recurring/login\" title=\"https://dripdrop.com/tools/recurring/login\"><span style=\"text-decoration:underline\">here </span></a>and then select \"Get a Login Link.\"</li><li>If you've previously placed orders with Dripdrop.com, use the same email address to link them to your account.</li><li>Alternatively, place an order as a subscription, and you'll receive an email with a link to create your account.</li></ol>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_BQD6XK": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Do I have to make a long term commitment?",
+            "content": "<p>You're free to change your mind anytime. Once you’ve placed your original subscription order, just log-in to your account and manage your subscription. At any time before your next order, you can easily edit what you receive, when you receive it, as well as cancel your subscription altogether.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_87BPTq": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Tell me about the auto-delivery program",
+            "content": "<p>Our Subscribe & Save program is the most convenient way to receive your favorite products regularly. Enjoy automatic deliveries based on your chosen frequency with a 25% discount on all auto-delivery orders.</p><p>It's easy and customizable. Simply select your desired frequency at checkout, and we'll handle the rest. You'll always have full control over your orders, and we'll send a reminder email three days before each shipment. Need to make changes? Just visit the 'Subscribe & Save' section in the menu to adjust your delivery frequency, next order date, or quantity. You can make changes up to 24 hours before the scheduled shipment date and cancel anytime.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_6JCenp": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How do I manage my subscription?",
+            "content": "<p>To manage your subscription, simply click <a href=\"https://dripdrop.com/tools/recurring/login\" title=\"https://dripdrop.com/tools/recurring/login\"><span style=\"text-decoration:underline\">here</span></a> to create or sign into your account. Once you're signed in, click on “subscriptions” in the top menu of your account to make any changes you'd like.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_9MAKMK": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What can I change within my subscription?",
+            "content": "<p>You always have total control over your subscription. Easily adjust shipment frequency, add or swap flavors, skip deliveries, and more. Log into your account or reach out to us at hello@dripdrop.com to manage your preferences effortlessly.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_QkFGEw": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How do I cancel my subscription?",
+            "content": "<p>You can cancel your subscription at any time. You can <a href=\"https://dripdrop.com/tools/recurring/login\" title=\"https://dripdrop.com/tools/recurring/login\"><span style=\"text-decoration:underline\">login to your account</span></a> or contact us at hello@dripdrop.com.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_CLH84z": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "I need to pause my subscription",
+            "content": "<p>You can skip future deliveries or change the date of your next shipment to a time that is more convenient for you. You can do so by <a href=\"https://dripdrop.com/tools/recurring/login\" title=\"https://dripdrop.com/tools/recurring/login\"><span style=\"text-decoration:underline\">logging into your account</span></a> or contacting us at hello@dripdrop.com</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading_mrAMCg",
+        "question_PWgpyA",
+        "question_KJQ9gh",
+        "question_Fr8VQp",
+        "question_FqVhYL",
+        "question_BQD6XK",
+        "question_87BPTq",
+        "question_6JCenp",
+        "question_9MAKMK",
+        "question_QkFGEw",
+        "question_CLH84z"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 9,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "section_accordion_group_4QEiLN": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_XaeDpP": {
+          "type": "heading",
+          "settings": {
+            "title": "HSA/FSA"
+          }
+        },
+        "question_6GyxRL": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can I use my HSA/ FSA at DripDrop?",
+            "content": "<p>Yes, if qualified. Simply select Truemed as your payment option at checkout and use your FSA or HSA card as you would any other credit card. If you do not have sufficient HSA/FSA funds, you can split your payment between your credit card and HSA/FSA card.<br/><br/>Truemed is for qualified customers. HSA/FSA tax savings vary. Learn more at <a href=\"https://docs.google.com/document/d/19Cxl1ZbXTX25_44rZ8Mbj3nKfsuzmHVOXm7uYuVKewk/edit?tab=t.0#heading=h.8fnbt71wtlyg\" target=\"_self\"><span style=\"text-decoration:underline\">truemed.com/disclosures</span></a></p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_axX3MX": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can I use my regular credit card at checkout?",
+            "content": "<p>Yes. If you’d like to use your regular credit card, simply select that in Truemed checkout. After your purchase, Truemed will email you instructions on how to submit the receipt to your HSA/FSA administrator for reimbursement.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_DjJa6q": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What is a Letter of Medical Necessity, and how is this compliant?",
+            "content": "<p>The items in your Truemed Letter of Medical Necessity (“LMN”) are now qualified medical expenses in the same way a visit to the doctor’s office or pharmaceutical product is.</p><p><br/>There are thousands of studies showing food and exercise is often the best medicine to prevent and reverse disease. Exercise qualifies as a qualified medical expense with an LMN. Food, supplements, and other health purchases qualify as medical expenses if they treat or prevent an illness, and a doctor substantiates the need. Your Truemed LMN satisfies all IRS requirements to make your wellness spend fully reimbursable.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_fgke3k": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Are there fees associated with using Truemed's services?",
+            "content": "<p>There is no cost to you, as long as you are shopping with a Truemed partner merchant.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_nQYca7": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How long does it take for me to receive my Letter of Medical Necessity?",
+            "content": "<p>Generally it takes 2-5 hours. In some cases, Truemed’s provider team will require additional time to issue a letter of medical necessity based on the needs associated with an individual qualification survey. If you aren’t seeing your letter in your inbox, check spam, then reach out to us at<a href=\"mailto:support@truemed.com\" target=\"_self\">support@truemed.com</a>for help.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading_XaeDpP",
+        "question_6GyxRL",
+        "question_axX3MX",
+        "question_DjJa6q",
+        "question_fgke3k",
+        "question_nQYca7"
+      ],
+      "name": "Accordion group",
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#fafafa",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 7,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_search_accordion_input_afgbF4",
+    "faq-first",
+    "section_accordion_group_RD9eEM",
+    "faq-second",
+    "faq-third",
+    "section_accordion_group_FKNarn",
+    "section_accordion_group_EQhg9h",
+    "section_accordion_group_p4TkQq",
+    "section_accordion_group_CNBKGC",
+    "section_accordion_group_4QEiLN"
+  ]
+}

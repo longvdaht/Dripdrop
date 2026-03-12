@@ -1,0 +1,999 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_E3Pfwr": {
+      "type": "section-double",
+      "blocks": {
+        "image_RKNPeM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_979.png",
+            "image_width": 100,
+            "padding_bottom": 12
+          }
+        },
+        "heading_KpfAqX": {
+          "type": "heading",
+          "settings": {
+            "title": "<span class=\"before-newline\">Beat the Heat</span> <br>with DripDrop",
+            "text_size": 9,
+            "padding_bottom": 32
+          }
+        },
+        "text_chYjhM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Sweat is a great cooling system, but if you're \"wilting\" from fluid and electrolyte loss on a hot, humid day, it's time to beat the heat with a cold glass of fast hydration.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 48
+          }
+        },
+        "buttons_9GnLPQ": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Shop Now",
+            "button_url": "shopify://collections/all",
+            "button_type": "btn--secondary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_RKNPeM",
+        "heading_KpfAqX",
+        "text_chYjhM",
+        "buttons_9GnLPQ"
+      ],
+      "custom_css": [
+        ".hero__button a {min-width: 232px;}",
+        "@media only screen and (max-width: 749px) {.hero__button a {min-width: 100%; }}"
+      ],
+      "settings": {
+        "class": "banner-meta-object banner-use-cases",
+        "layout": "is-reversed",
+        "height": "seven-fifty-height-hero",
+        "mobile_height": "image-height--mobile",
+        "width": "wrapper--full",
+        "image_1": "{{ shop.metaobjects.use_cases[\"beat-the-heat\"].hero_image.value }}",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_menu_usecases_R4mwMT": {
+      "type": "section-custom-menu-usecases",
+      "settings": {
+        "meta_object": [
+          "beat-the-heat",
+          "travel",
+          "cold-weather",
+          "altitude",
+          "sleep",
+          "exercise",
+          "wellness",
+          "performance"
+        ]
+      }
+    },
+    "section_columns_t6Dj3P": {
+      "type": "section-columns",
+      "blocks": {
+        "image_79F9er": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_978.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Muscle cramps",
+            "heading_size": 6,
+            "text": "<p>Fluid and electrolyte loss causes muscles to seize up and spasm.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_DDyXCf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_2eb7f3b0-18b3-4433-a32e-3f594a5a13ba.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Fatigue",
+            "heading_size": 6,
+            "text": "<p>A drop in blood volume causes you heart to work harder, zapping energy.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_6h7rXP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image22.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Dizziness",
+            "heading_size": 6,
+            "text": "<p>As blood pressure drops, less blood flow to your head causes wooziness.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_rrLbB7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image11.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Extreme Thirst",
+            "heading_size": 6,
+            "text": "<p>The rule of thumb is, if you’re thirsty, you’re already dehydrated.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_79F9er",
+        "image_DDyXCf",
+        "image_6h7rXP",
+        "image_rrLbB7"
+      ],
+      "custom_css": [
+        ".column__image {margin: 0 auto 24px;}",
+        ".column__heading {margin: 0 0 12px;}",
+        ".column__text p {margin-top: 0;}",
+        ".image-wrapper img,.column__image {width: 100px; height: 100px;}",
+        ".grid__heading-holder {margin: 0 0 40px;}",
+        "@media only screen and (max-width: 989px) {.column__image {margin: 0 auto 12px; } .column__image, .image-wrapper img {width: 80px; height: 80px; } .grid__heading-holder {margin: 0 0 24px; }}"
+      ],
+      "settings": {
+        "class": "list-columns-with-text",
+        "max_width": 1680,
+        "title": "<p>DripDrop’s Formula works fast for</p>",
+        "heading_size": 8,
+        "layout": "grid",
+        "grid": 4,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "layout_mobile": "2"
+      }
+    },
+    "section_accordion_group_xUKafh": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_3KtJLB": {
+          "type": "heading",
+          "settings": {
+            "title": "The DripDrop Difference"
+          }
+        },
+        "question_hqhw7j": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Must Have Sodium",
+            "content": "<p>When it comes to dehydration, not all electrolytes are created equal. Sodium is key electrolyte necessary to pull fluids and other electrolytes into your bloodstream. But sodium has a tough time getting through the small intestine on its own. It needs a little glucose to speed absorption.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_qnyY9b": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "A Little Glucose",
+            "content": "<p>Pairing sodium with a little glucose helps fluids and electrolytes pass rapidly from your intestines into your bloodstream via the sodium-glucose cotransport system. With the right ratio of sodium and glucose, water absorption can increase by 2-3x into your body.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_VEHMdn": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Low Osmolarity",
+            "content": "<p>DripDrop keep the particles in our solution (i.e. osmolarity) low. Why? For optimal efficacy and speed. Fewer particles equals speedier absorption, so you can feel better faster.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_8Thi8Q": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Unmatchable Flavor",
+            "content": "<p>Making a rehydration solution that works this well taste this good isn't easy. Without compromising efficacy, DripDrop provides great-tasting dehydration relief.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#ffffff",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "image_dGdEHG": {
+          "type": "image",
+          "settings": {
+            "image_picker": "shopify://shop_images/Gotta_Have_My_Drip_MattChoi_POM_2024_ChristopherKim_IMG20.png",
+            "show_video": false,
+            "autoplay": false,
+            "playsinline": false,
+            "loop": false,
+            "muted": false,
+            "controls": true
+          }
+        },
+        "buttons_WQKibq": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn More",
+            "button_url": "shopify://pages/how-it-works",
+            "button_type": "btn--white",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_top": 20,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_3KtJLB",
+        "question_hqhw7j",
+        "question_qnyY9b",
+        "question_VEHMdn",
+        "question_8Thi8Q",
+        "image_dGdEHG",
+        "buttons_WQKibq"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "border_color": "#eaebef",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 9,
+        "text_size": 3,
+        "show_featured_image": true
+      }
+    },
+    "section_hero_RtrEhG": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_HDBPtJ": {
+          "type": "heading",
+          "settings": {
+            "title": "The DripDrop\n<br>\n<span class=\"before-newline\">Difference</span>",
+            "heading_size": 13
+          }
+        },
+        "text_aW9FDq": {
+          "type": "text",
+          "settings": {
+            "description": "DripDrop provides superior dehydration relief that works faster and more effectively than water alone. And unlike most electrolyte drink mixes, it tastes great.",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "code_CErUdj": {
+          "type": "code",
+          "settings": {
+            "code": "{{ 'custom-image-with-text.css' | asset_url | stylesheet_tag }}\n\n{% assign image_text_array = 'Developed by a doctor,3x the sodium electrolytes of sports drinks,Low osmolarity for rapid absorption,Unmatchable flavor, On a mission from the start' %}\n\n<ul class=\"difference__list\">\n  {% assign items = image_text_array | split: ',' %}\n  {% for item in items %}\n    {% assign parts = item | split: ',' %}\n    <li class=\"difference__item\">\n      <img src=\"{{ 'icon-check.svg' | asset_url }}\" loading=\"lazy\" class=\"difference__icon\">\n      <p class=\"difference__text\">{{ item  }}</p>\n    </li>\n  {% endfor %}\n</ul>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_HDBPtJ",
+        "text_aW9FDq",
+        "code_CErUdj"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/banner_use_cases.png",
+        "link": "",
+        "mobile_height": "image-height--mobile",
+        "flex_align_desktop": "align--middle-left-desktop",
+        "flex_align_mobile": "align--top-left-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ebf3f4",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_product_form_tLXzDC": {
+      "type": "section-product-form",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "subheading_option": "none",
+            "text_size": 9,
+            "padding_bottom": 12
+          }
+        },
+        "star_review_UqRBbj": {
+          "type": "star_review",
+          "settings": {}
+        },
+        "description_QkyFza": {
+          "type": "description",
+          "settings": {
+            "show_read_more": true,
+            "short_description": true,
+            "padding_bottom": 0
+          }
+        },
+        "ingredients_4tyRGd": {
+          "type": "ingredients",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "disabled": true,
+          "settings": {
+            "padding_bottom": 16
+          }
+        },
+        "variant_product_yek8V3": {
+          "type": "variant_product",
+          "settings": {}
+        },
+        "variants": {
+          "type": "variants",
+          "disabled": true,
+          "settings": {
+            "info_page": "",
+            "size_chart_style": "question",
+            "subscriptions_enable_selectors": false,
+            "padding_bottom": 16
+          }
+        },
+        "recharge_zLMzVy": {
+          "type": "recharge",
+          "settings": {}
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "show_quantity": true,
+            "show_payment_button": false,
+            "show_gift_card_recipient": false,
+            "padding_bottom": 32
+          }
+        },
+        "icon_jPRAhD": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "icon-award",
+            "image": "shopify://shop_images/SealCheck.png",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "title": "100% Money-back guarantee",
+            "text_size": 3,
+            "width": "half",
+            "padding_bottom": 16
+          }
+        },
+        "pickup": {
+          "type": "pickup",
+          "disabled": true,
+          "settings": {
+            "padding_bottom": 32
+          }
+        },
+        "accordion_Xk4HBE": {
+          "type": "accordion",
+          "disabled": true,
+          "settings": {
+            "show_description": false,
+            "show_read_more": true,
+            "default_open": false,
+            "heading": "Information",
+            "text": "<p>Doctor-developed DripDrop provides superior rehydration that works faster and more effectively than water alone. And we’re told, unlike most electrolyte drink mixes, it tastes fantastic.</p>",
+            "padding_bottom": 0
+          }
+        },
+        "accordion_Kgitiz": {
+          "type": "accordion",
+          "disabled": true,
+          "settings": {
+            "show_description": false,
+            "show_read_more": true,
+            "default_open": false,
+            "heading": "Ingredients",
+            "text": "<p>This content type will accept <strong>rich text</strong> to help with adding styles and links to additional pages or content. Use this to add supplementary information to help your buyers.</p>",
+            "padding_bottom": 0
+          }
+        },
+        "upsell_Uny3tN": {
+          "type": "upsell",
+          "disabled": true,
+          "settings": {
+            "upsell_product": "dripdrop-water-bottle",
+            "upsell_product_list": [],
+            "show_avaialable_upsell_only": false,
+            "bg_color": "",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "star_review_UqRBbj",
+        "description_QkyFza",
+        "ingredients_4tyRGd",
+        "price",
+        "variant_product_yek8V3",
+        "variants",
+        "recharge_zLMzVy",
+        "buttons",
+        "icon_jPRAhD",
+        "pickup",
+        "accordion_Xk4HBE",
+        "accordion_Kgitiz",
+        "upsell_Uny3tN"
+      ],
+      "settings": {
+        "product": "{{ shop.metaobjects.use_cases[\"beat-the-heat\"].featured_product.value }}",
+        "product_sticky_enable": true,
+        "variant_image_scroll": true,
+        "image_layout": "thumbnails",
+        "image_size": "normal",
+        "show_cart_bar": true,
+        "enable_zoom": true,
+        "enable_video_looping": false,
+        "badge_width": 100,
+        "badge_width_mobile": 60,
+        "badge_align": "position--top-left",
+        "mobile_image_style": "thumbs",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "section_divider_M9BT6W": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full",
+        "border_color": "#eaebef",
+        "bg_color": "#ffffff",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_JX9f4w": {
+      "type": "section-columns",
+      "blocks": {
+        "image_rcUpyc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Group_5173.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "1.Mix one stick with 8 oz of water",
+            "heading_size": 7,
+            "text": "",
+            "text_size": 1,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_MW8NpM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Group_51732.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "2.Shake or stir",
+            "heading_size": 7,
+            "text": "",
+            "text_size": 1,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_DypYdf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Group_51733.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "3.Drink up",
+            "heading_size": 7,
+            "text": "",
+            "text_size": 1,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_rcUpyc",
+        "image_MW8NpM",
+        "image_DypYdf"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".grid__heading-holder {margin: 0 0 60px;}",
+        ".grid__heading {margin: 0;}",
+        ".column__image {margin-bottom: 30px;}",
+        "@media only screen and (max-width: 749px) {.grid__heading-holder {margin: 0 0 24px; } .grid {gap: 12px; } .column__image {margin-bottom: 16px; }}",
+        "@media only screen and (min-width: 1440px) {.grid {gap: 80px; min-width: 1210px; margin: auto; }}"
+      ],
+      "settings": {
+        "class": "",
+        "max_width": 1220,
+        "title": "<p>Rip, Hydrate, Repeat</p>",
+        "heading_size": 9,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 35,
+        "padding_bottom": 35,
+        "layout_mobile": "3"
+      }
+    },
+    "no_list_RBipME": {
+      "type": "no-list",
+      "blocks": {
+        "image_Yjxiaf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/gluten-free.png",
+            "image_width": 150,
+            "padding_bottom": 0
+          }
+        },
+        "image_VGhKrQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/non-gmo.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        },
+        "image_rchiyH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/vegan.png",
+            "image_width": 140,
+            "padding_bottom": 0
+          }
+        },
+        "image_LPaTnb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dairy-free.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        },
+        "image_jqTXbk": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/soy-free.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        },
+        "image_3jMMQq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/u.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_Yjxiaf",
+        "image_VGhKrQ",
+        "image_rchiyH",
+        "image_LPaTnb",
+        "image_jqTXbk",
+        "image_3jMMQq"
+      ],
+      "settings": {
+        "width": "wrapper",
+        "align_text": "text-center",
+        "heading_step_1": "<p>SODIUM +</p><p>GLUCOSE RATIO</p>",
+        "text_step_1": "<p>For faster hydration</p>",
+        "heading_step_2": "<p>LOW</p><p>OSMOLARITY</p>",
+        "text_step_2": "<p>Enables rapid</p><p>absorption</p>",
+        "heading_step_3": "<p>MAGNESIUM</p>",
+        "text_step_3": "<p>Supports optimal</p><p>rehydration</p>",
+        "heading_step_4": "<p>ZINC +</p><p>VITAMIN C</p>",
+        "text_step_4": "<p>Added immune support</p>",
+        "heading_step_5": "<p>POTASSIUM</p>",
+        "text_step_5": "<p>Regulates healthy</p><p>hydration balance</p>",
+        "image": "shopify://shop_images/drug.png",
+        "image_mobile": "shopify://shop_images/drug-mobile.png",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#00263d",
+        "color": "#ffffff",
+        "padding_top": 126,
+        "padding_bottom": 100
+      }
+    },
+    "section_rich_text_8Nq8aD": {
+      "type": "section-rich-text",
+      "blocks": {
+        "image_iRiThJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/111.png",
+            "image_width": 100,
+            "padding_bottom": 50
+          }
+        },
+        "image_NaUjxy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_989.png",
+            "image_width": 100,
+            "padding_bottom": 24
+          }
+        },
+        "heading_gHcWFt": {
+          "type": "heading",
+          "settings": {
+            "title": "The No List",
+            "text_size": 8,
+            "padding_bottom": 0
+          }
+        },
+        "image_KYLpWU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Frame_6276_a.png",
+            "image_width": 100,
+            "padding_bottom": 0
+          }
+        },
+        "image_rbeqXT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Frame_6276.png",
+            "image_width": 100,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_iRiThJ",
+        "image_NaUjxy",
+        "heading_gHcWFt",
+        "image_KYLpWU",
+        "image_rbeqXT"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hero__title {font-size: 48px; font-weight: 700; line-height: 60.72px; text-align: center;}",
+        "@media only screen and (min-width: 750px) {.hero__media:nth-of-type(2) {display: none; } .hero__media:nth-of-type(4) {display: none; }}",
+        "@media only screen and (max-width: 749px) {.hero__media:first-of-type {display: none; } .hero__media:nth-of-type(3) {display: none; } .hero__title {font-size: 32px; line-height: 40.48px; margin: 0; } .section-padding {padding-top: 10px; padding-bottom: 30px; }}"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "padding_top": 100,
+        "padding_bottom": 84
+      }
+    },
+    "section_rich_text_PLwMkh": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_BYjDcH": {
+          "type": "heading",
+          "settings": {
+            "title": "Over 10,000+ 5-Star Reviews",
+            "text_size": 9,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_BYjDcH"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 100,
+        "padding_bottom": 60
+      }
+    },
+    "section_reviews_QAbdqq": {
+      "type": "section-reviews",
+      "blocks": {
+        "review_8h8Vc9": {
+          "type": "review",
+          "settings": {
+            "title": "Scott P.",
+            "subheading": "Verified Buyer",
+            "review_text": "“Helps you recover faster. So much better than any sports drink I’ve ever tried, worth every penny.”",
+            "review_url": ""
+          }
+        },
+        "review_m66iJ4": {
+          "type": "review",
+          "settings": {
+            "title": "Anthony M.",
+            "subheading": "Verified Buyer",
+            "review_text": "\"Won’t use anything else. Excellent for replenishing those minerals your body loses during exercise.\"",
+            "review_url": ""
+          }
+        },
+        "review_37BBLh": {
+          "type": "review",
+          "settings": {
+            "title": "Bill M.",
+            "subheading": "Verified Buyer",
+            "review_text": "\"Better flavor, better hydration. I've tried a lot of hydration products, this one outperforms them all.\"",
+            "review_url": ""
+          }
+        },
+        "review_JP6XtE": {
+          "type": "review",
+          "settings": {
+            "title": "Chad S.",
+            "subheading": "Verified Buyer",
+            "review_text": "\"Keeps me alive in the heat. I've tried other brands, but I feel better drinking DripDrop.\"",
+            "review_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_8h8Vc9",
+        "review_m66iJ4",
+        "review_37BBLh",
+        "review_JP6XtE"
+      ],
+      "settings": {
+        "show_featured_image": false,
+        "show_author_icon": true,
+        "show_rating": true,
+        "image_aspect_ratio": 1.3,
+        "show_quotation_marks": false,
+        "text_align": "text-left",
+        "text_size": 4,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "card_bg_color": "#ebf3f4",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_bUtPEg": {
+      "type": "section-rich-text",
+      "blocks": {
+        "buttons_LbNecM": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "more reviews",
+            "button_url": "shopify://pages/reviews",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "buttons_LbNecM"
+      ],
+      "custom_css": [
+        "a.btn {min-width: 273px;}"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 60,
+        "padding_bottom": 100
+      }
+    },
+    "section_slider_reviews_CtjgMx": {
+      "type": "section-slider-reviews",
+      "disabled": true,
+      "settings": {
+        "logo_image_width": 150,
+        "border_color": "#212121",
+        "padding_top": 75,
+        "padding_bottom": 30
+      }
+    },
+    "section_double_Xi8fMV": {
+      "type": "section-double",
+      "blocks": {
+        "text_UKaqU9": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>On a Mission</strong></h2><p>Last year, we hit a major milestone, with over 10 million servings donated over the last decade, to those in need across the globe. In 2025, we are excited to continue our efforts, with support from you and our core impact partners, by setting a donation goal of over 3 million servings.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 20
+          }
+        },
+        "buttons_cThfTX": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "See Our Impact",
+            "button_url": "shopify://pages/our-mission",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "text_UKaqU9",
+        "buttons_cThfTX"
+      ],
+      "settings": {
+        "class": "",
+        "layout": "is-reversed",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/feelgood.png",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-center",
+        "reverse_blocks": true,
+        "bg_color": "#ebf3f4",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_double_E3Pfwr",
+    "section_custom_menu_usecases_R4mwMT",
+    "section_columns_t6Dj3P",
+    "section_accordion_group_xUKafh",
+    "section_hero_RtrEhG",
+    "section_product_form_tLXzDC",
+    "section_divider_M9BT6W",
+    "section_columns_JX9f4w",
+    "no_list_RBipME",
+    "section_rich_text_8Nq8aD",
+    "section_rich_text_PLwMkh",
+    "section_reviews_QAbdqq",
+    "section_rich_text_bUtPEg",
+    "section_slider_reviews_CtjgMx",
+    "section_double_Xi8fMV"
+  ]
+}

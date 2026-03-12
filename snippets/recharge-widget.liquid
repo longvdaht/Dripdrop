@@ -1,0 +1,197 @@
+<div
+  class="cw-recharge-widget"
+  x-cloak
+  x-data="
+    {
+      show: false,
+      subscriptionType: 'subscription',
+      variantId: '{{ product.selected_or_first_available_variant.id }}',
+      sellingPlanId: '{{ product.selected_or_first_available_selling_plan_allocation.selling_plan.id }}',
+      loading: false,
+      addToCart() {
+        this.loading = true;
+        let formData = {
+          'items': [{
+            'id': this.variantId,
+            'quantity': 1,
+            'selling_plan': this.subscriptionType === 'subscription' ? this.sellingPlanId : '',
+          }]
+        };
+        fetch('/cart/add.js', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(formData)
+        })
+        .then(response => {
+          return response.json();
+        })
+        .then(() => {
+          const cartItems = document.querySelector('cart-items')
+          cartItems && cartItems.getCart();
+          this.show = false;
+          this.loading = false;
+        })
+        .catch((error) => {
+          console.error('Error:', error);
+        });
+      }
+    }
+  "
+  @click.outside="show = false"
+>
+  <div
+    x-show="show"
+    :class="{'activated': show}"
+    class="p-5 absolute bottom-0 left-0 z-10 max-md:z-[10000] bg-white w-full leading-[1.265] max-md:fixed"
+  >
+    <span @click="show = false" class="float-right cursor-pointer">&#x2715;</span>
+    <div class="flex gap-[12px] items-center">
+      <div class="bg-[#F2F6F7]">
+        <img loading="lazy" src="{{ product.featured_image |  image_url: width: '100' }}" width="70" height="70" alt="{{ product.featured_image.alt | default: 'Product feature image' }}">
+      </div>
+      <div class="text-left">
+        <div class="text-base font-bold pr-[10px]">
+          {{ product.title | split: ',' | first }}
+        </div>
+        <span class=" text-base font-normal">
+          {{ product.title | split: ',' | last | handleize }}
+        </span>
+      </div>
+    </div>
+    {% if product.title contains '80 count' %}
+    {% else %}
+      {% if product.selling_plan_groups.size > 0 %}
+        {% assign discount = product.selling_plan_groups.first.selling_plans.first.price_adjustments.first.value %}
+        <div class="purchase-option purchase-option--subscription my-[12px]" id="recharge-options-{{ product.id }}">
+          <label class="flex items-center flex-wrap gap-1 cursor-pointer">
+            <input
+              class="w-6 h-6 accent-[#003b5c]"
+              x-ref="subscriptionBox"
+              type="radio"
+              name="purchase-option-{{ product.id }}"
+              value="subscription"
+              x-model="subscriptionType"
+            >
+            <div>
+              <span class="text-[16px] font-bold"> Subscription & Save </span>
+              <span class="bg-[#F8485D] text-white uppercase font-bold text-[12px] py-[6px] px-[12px] rounded-2xl">
+                {{ discount }}% off
+              </span>
+              <div class="cw-pricing flex gap-1">
+                <s class="text-[#5b6770] font-normal">
+                  {{ product.price | money }}
+                </s>
+                <span>
+                  {{
+                    product.price
+                    | times: discount
+                    | divided_by: 100.0
+                    | round: 2
+                    | minus: product.price
+                    | abs
+                    | money
+                  }}
+                </span>
+              </div>
+            </div>
+          </label>
+
+          {% for plan in product.selling_plan_groups %}
+            <div
+              x-data="{ open: false, selected: '{{ plan.selling_plans.first.name | replace: 'Delivery','' }}'}"
+              class="relative rounded-[20px] bg-white mt-[10px] border-[1px] border-solid border-[#a2aaad]"
+            >
+              <button
+                @click="open = !open"
+                class="selected-option gap-[8px] px-[20px] py-[10px] w-full border border-gray-300 flex items-center rounded focus:outline-none"
+              >
+                <b>Delivery: </b><span x-text="selected" class="capitalize"></span>
+                <svg class="inline-block w-4 h-4 ml-auto" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4 4a.75.75 0 01-1.06 0l-4-4a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                </svg>
+              </button>
+
+              <div
+                x-show="open"
+                @click.outside="open = false"
+                class="absolute w-full bg-white border border-gray-300 mt-1 rounded shadow-md z-10 bottom-0 left-0 capitalize"
+              >
+                {% for option in plan.selling_plans %}
+                  <div
+                    @click="selected = '{{ option.name | replace: 'Delivery','' }}'; sellingPlanId = '{{ option.id }}'; open = false"
+                    class="p-1 hover:bg-gray-200 cursor-pointer"
+                  >
+                    {{ option.name | replace: 'Delivery', '' }}
+                  </div>
+                {% endfor %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endif %}
+
+    <div class="purchase-option purchase-option--onetime" id="recharge-options-{{ product.id }}">
+      <label class="flex items-center flex-wrap gap-1 cursor-pointer">
+        <input
+          class="w-6 h-6 accent-[#003b5c]"
+          type="radio"
+          name="purchase-option-{{ product.id }}"
+          value="one-time"
+          x-model="subscriptionType"
+        >
+        <div class="text-left">
+          <span>One-time Purchase</span>
+          <div>
+            {{ product.price | money }}
+            {%- if product.compare_at_price -%}
+              <del>{{- product.compare_at_price | money -}}</del>
+            {%- endif -%}
+          </div>
+        </div>
+      </label>
+    </div>
+    <div
+      class="recharge-add-to-cart text-white bg-[#003B5C] font-bold xl:text-[24px] text-[20px] leading-[25px] xl:leading-[30px] p-[16px] mt-[24px] rounded-full uppercase hover:opacity-75 cursor-pointer"
+      @click="addToCart()"
+    >
+      {{ 'products.product.add_to_cart' | t }}
+      <span x-show="loading" class="pt-1">
+        <svg
+          version="1.1"
+          id="L1"
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          x="0px"
+          y="0px"
+          width="20px"
+          height="20px"
+          viewBox="0 0 50 50"
+          xml:space="preserve"
+        >
+          <path fill="#ffffff" d="M43.935,25.145c0-10.493-8.501-18.994-18.994-18.994c-10.493,0-18.994,8.501-18.994,18.994h4.068c0-8.232,6.693-14.926,14.926-14.926s14.926,6.693,14.926,14.926H43.935z"><animateTransform attributeType="xml" attributeName="transform" type="rotate" from="0 25 25" to="360 25 25" dur="0.6s" repeatCount="indefinite"/></path>
+        </svg>
+      </span>
+    </div>
+  </div>
+  {%- if product.available -%}
+    <div
+      @click="show = true; $refs.subscriptionBox.checked = true"
+      class="add-to-cart-btn text-white bg-[#003B5C] font-bold text-[20px] xl:text-[24px] leading-[25px] xl:leading-[30px] p-[16px] mt-[16px] max-md:p-[10px] md:mt-5 rounded-full uppercase hover:opacity-75 cursor-pointer"
+    >
+      {{ 'products.product.add_to_cart' | t }}
+    </div>
+  {%- else -%}
+    <div
+      x-data="{ hover: false }"
+      @mouseenter="hover = true"
+      @mouseleave="hover = false"
+      :style="{ backgroundColor: hover ? '#5b7a8a' : '#7f9dad' }"
+      class="text-white font-bold text-[20px] xl:text-[24px] leading-[25px] xl:leading-[30px] p-[16px] mt-[16px] max-md:p-[10px] md:mt-5 rounded-full uppercase cursor-not-allowed"
+    >
+      {{ 'products.product.sold_out' | t }}
+    </div>
+  {%- endif -%}
+</div>

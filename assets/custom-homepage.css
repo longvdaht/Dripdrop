@@ -1,0 +1,51 @@
+.main-content.index .section-columns .btn {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 25.3px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 24px;
+}
+.main-content.index .section-columns .column__btn {
+  margin: 0;
+}
+.main-content.index .section-columns .btn svg {
+  height: 24px;
+  margin-left: 0;
+}
+.main-content.index .section-columns .btn span {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 25.3px;
+  padding: 0;
+  height: 100%;
+}
+@media only screen and (max-width: 1500px) {
+  .main-content.index .section-columns .btn span {
+    font-size: 16px;
+    line-height: 22.77px;
+  }
+  .main-content.index .section-columns .btn {
+    font-size: 16px;
+    line-height: 22.77px;
+    gap: 3px;
+  }
+  .main-content.index .section-columns .btn svg {
+    height: 16px;
+  }
+}
+@media only screen and (max-width: 1024px) {
+  .main-content.index .section-columns .btn {
+    font-size: 13px;
+    line-height: 16.44px;
+  }
+  .main-content.index .section-columns .btn span {
+    font-size: 13px;
+    line-height: 16.44px;
+  }
+  .main-content.index .section-columns .btn svg {
+    display: none;
+  }
+}

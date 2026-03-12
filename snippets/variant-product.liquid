@@ -1,0 +1,543 @@
+{% assign product_32_count = block.settings.list_product_1 %}
+{% assign product_16_count = block.settings.list_product_2 %}
+{% assign product_8_count  = block.settings.list_product_3 %}
+{% assign product_80_count = block.settings.list_product_4 %}
+
+{%- comment -%}
+  Admin setting: how the label(s) should render.
+  - title_only (default)
+  - flavors_only
+  - title_and_flavors
+{%- endcomment -%}
+{% assign label_display = block.settings.variant_picker_label_display | default: 'title_only' %}
+
+{% assign current_product = product %}
+{% assign selected_id = current_product.id %}
+
+{%- comment -%} Trimmed title used in picker labels {%- endcomment -%}
+{% assign title = current_product.title
+  | split: 'DripDrop'
+  | last
+  | split: 'Electrolyte Powder'
+  | first
+  | split: ','
+  | first
+  | strip
+%}
+
+{%- comment -%} Determine the count label (last comma segment) {%- endcomment -%}
+{% assign count_text = current_product.title | split: ',' | last | strip %}
+
+{%- comment -%}
+  Main text for size grouping: remove trailing ", X count" from the title
+{%- endcomment -%}
+{% assign main_text = current_product.title
+  | replace: ', 8 count', ''
+  | replace: ', 16 count', ''
+  | replace: ', 32 count', ''
+  | replace: ', 80 count', ''
+  | strip
+%}
+
+{%- comment -%}
+  Build flavors from the product title parts after the first comma,
+  excluding segments that look like size/count/oz/sticks.
+{%- endcomment -%}
+{% assign current_flavors = '' %}
+{% assign current_parts = current_product.title | split: ',' %}
+{% for part in current_parts %}
+  {% unless forloop.first %}
+    {% assign p = part | strip %}
+    {% if p != blank %}
+      {% unless p contains 'count' %}
+        {% unless p contains 'oz' %}
+          {% unless p contains 'stick' %}
+            {% if current_flavors != '' %}
+              {% assign current_flavors = current_flavors | append: ' • ' %}
+            {% endif %}
+            {% assign current_flavors = current_flavors | append: p %}
+          {% endunless %}
+        {% endunless %}
+      {% endunless %}
+    {% endif %}
+  {% endunless %}
+{% endfor %}
+
+{%- comment -%} Decide what the selected (legend + toggle) should show {%- endcomment -%}
+{% assign selected_show_title = true %}
+{% assign selected_show_flavors = false %}
+
+{% if label_display == 'flavors_only' %}
+  {% if current_flavors != '' %}
+    {% assign selected_show_title = false %}
+    {% assign selected_show_flavors = true %}
+  {% endif %}
+{% elsif label_display == 'title_and_flavors' %}
+  {% if current_flavors != '' %}
+    {% assign selected_show_title = true %}
+    {% assign selected_show_flavors = true %}
+  {% endif %}
+{% endif %}
+
+{% unless product_32_count == blank and product_16_count == blank and product_8_count == blank %}
+  <div class="product__block product__form__holder block-padding dd-variant-product" style="--block-padding-bottom: 16px;">
+    <div class="product__form__outer">
+      <div class="product__selectors" data-product-variants="">
+
+        {%- comment -%} ===== Flavor selector ===== {%- endcomment -%}
+        <div class="selector-wrapper" data-option-position="1">
+          <fieldset>
+            <div class="select__fieldset dd-vp__fieldset dd-vp__fieldset--flavor">
+              <legend class="radio__legend">
+                <span class="radio__legend__label" id="template--{{ current_product.id }}-flavor-label">
+                  <span class="radio__legend__option-name">Choose Flavor:</span>
+
+                  <div class="radio__legend__value">
+                      <span class="dd-vp__title dd-vp__legend-title">{{ title }}</span>
+                  </div>
+                </span>
+              </legend>
+
+              <popout-select class="select-popout">
+                <button
+                  type="button"
+                  class="select-popout__toggle"
+                  aria-expanded="false"
+                  aria-controls="template--{{ current_product.id }}-flavor"
+                  aria-labelledby="template--{{ current_product.id }}-flavor-label"
+                  data-popout-toggle
+                >
+                  <div data-popout-toggle-text class="dd-vp__toggle-text">
+                    <img
+                      src="{{ current_product.metafields.custom.thumbnail.value | image_url: width: 100 }}"
+                      width="20"
+                      height="20"
+                      class="dd-vp__thumb"
+                      alt="{{ current_product.metafields.custom.thumbnail.value.alt | default: 'Icon alt' }}"
+                      loading="lazy"
+                    >
+
+                    <div class="dd-vp__pill-wrapper">
+                      {%- if selected_show_title -%}
+                        <span class="dd-vp__title dd-vp__toggle-title">{{ title }}</span>
+                      {%- endif -%}
+
+                      {%- if selected_show_flavors -%}
+                        <div class="dd-vp__pill" title="{{ current_flavors }}">
+                          <div class="dd-vp__pill-text">{{ current_flavors }}</div>
+                        </div>
+                      {%- endif -%}
+                    </div>
+                  </div>
+
+                  {%- render 'icon-nav-arrow-down' -%}
+                </button>
+
+                <ul
+                  id="template--{{ current_product.id }}-flavor"
+                  class="select-popout__list"
+                  data-popout-list
+                  data-scroll-lock-scrollable
+                  position="bottom"
+                >
+                  {%- comment -%}
+                    Base list for flavor options:
+                    - prefer 32 count
+                    - fallback to 16 count
+                    - fallback to 8 count
+                  {%- endcomment -%}
+                  {% assign flavor_products = product_32_count %}
+                  {% if flavor_products == blank and product_16_count != blank %}
+                    {% assign flavor_products = product_16_count %}
+                  {% endif %}
+                  {% if flavor_products == blank and product_8_count != blank %}
+                    {% assign flavor_products = product_8_count %}
+                  {% endif %}
+
+                  {% assign grouped_products = '' %}
+                  {% assign delimiter = '|' %}
+
+                  {% for option_product in flavor_products %}
+                    {% for tag in option_product.tags %}
+                      {% if tag contains 'products:' %}
+                        {% assign tag_name = tag | remove: 'products:' | strip %}
+                        {% unless grouped_products contains tag_name %}
+                          {% capture grouped_products %}{{ grouped_products }}{{ delimiter }}{{ tag_name }}:{% endcapture %}
+                        {% endunless %}
+
+                        {% capture current_group %}{{ grouped_products | split: delimiter | map: tag_name | join: '' | replace: tag_name, '' }}{{ option_product.handle }}, {% endcapture %}
+                        {% assign text1 = tag_name | append: ':' %}
+                        {% assign text2 = tag_name | append: ':' | append: current_group %}
+                        {% assign grouped_products = grouped_products | replace: text1, text2 %}
+                      {% endif %}
+                    {% endfor %}
+                  {% endfor %}
+
+                  {% assign groups = grouped_products | split: delimiter | reverse %}
+
+                  {% for group in groups %}
+                    {% if group contains ':' %}
+                      {% assign group_name = group | split: ':' | first %}
+                      {% assign product_ids = group | split: ':' | last | split: ',' %}
+
+                      <span class="uppercase px-3 pt-4 text-xl">{{ group_name }}</span>
+
+                      {% for product_id in product_ids %}
+                        {% assign id = product_id | strip %}
+                        {% if product_id != ' ' %}
+                          {% assign option_product = all_products[id] %}
+
+                          {% assign item_title = option_product.title
+                            | split: 'DripDrop'
+                            | last
+                            | split: 'Electrolyte Powder'
+                            | first
+                            | split: ','
+                            | first
+                            | strip
+                          %}
+
+                          {%- comment -%} Build item flavors {%- endcomment -%}
+                          {% assign item_flavors = '' %}
+                          {% assign parts = option_product.title | split: ',' %}
+                          {% for part in parts %}
+                            {% unless forloop.first %}
+                              {% assign p = part | strip %}
+                              {% if p != blank %}
+                                {% unless p contains 'count' %}
+                                  {% unless p contains 'oz' %}
+                                    {% unless p contains 'stick' %}
+                                      {% if item_flavors != '' %}
+                                        {% assign item_flavors = item_flavors | append: ' • ' %}
+                                      {% endif %}
+                                      {% assign item_flavors = item_flavors | append: p %}
+                                    {% endunless %}
+                                  {% endunless %}
+                                {% endunless %}
+                              {% endif %}
+                            {% endunless %}
+                          {% endfor %}
+
+                          {%- comment -%} Decide what each option shows {%- endcomment -%}
+                          {% assign option_show_title = true %}
+                          {% assign option_show_flavors = false %}
+
+                          {% if label_display == 'flavors_only' %}
+                            {% if item_flavors != '' %}
+                              {% assign option_show_title = false %}
+                              {% assign option_show_flavors = true %}
+                            {% endif %}
+                          {% elsif label_display == 'title_and_flavors' %}
+                            {% if item_flavors != '' %}
+                              {% assign option_show_title = true %}
+                              {% assign option_show_flavors = true %}
+                            {% endif %}
+                          {% endif %}
+
+                          {% assign option_value = item_title %}
+                          {% if label_display == 'flavors_only' and item_flavors != '' %}
+                            {% assign option_value = item_flavors %}
+                          {% endif %}
+
+                          <li class="select-popout__item">
+                            <a class="select-popout__option" href="{{ option_product.handle }}" data-value="{{ option_value }}">
+                              <div class="flex justify-between dd-vp__option-row">
+                                <span class="dd-vp__option-left">
+                                  <img
+                                    src="{{ option_product.metafields.custom.thumbnail.value | image_url: width: 100 }}"
+                                    width="16"
+                                    height="16"
+                                    class="dd-vp__thumb"
+                                    alt="{{ option_product.metafields.custom.thumbnail.value.alt | default: 'Icon alt' }}"
+                                    loading="lazy"
+                                  >
+
+                                  {%- if option_show_title -%}
+                                    <span class="dd-vp__title dd-vp__option-title">{{ item_title }}</span>
+                                  {%- endif -%}
+
+                                  {%- if option_show_flavors -%}
+                                    <span class="dd-vp__pill" title="{{ item_flavors }}">
+                                      <span class="dd-vp__pill-text">{{ item_flavors }}</span>
+                                    </span>
+                                  {%- endif -%}
+                                </span>
+
+                                {% if option_product.id == selected_id %}
+                                  {% render 'icon-check' %}
+                                {% endif %}
+                              </div>
+                            </a>
+                          </li>
+                        {% endif %}
+                      {% endfor %}
+                    {% endif %}
+                  {% endfor %}
+
+                  {% if grouped_products == blank %}
+                    {% for option_product in flavor_products %}
+                      {% assign item_title = option_product.title
+                        | split: 'DripDrop'
+                        | last
+                        | split: 'Electrolyte Powder'
+                        | first
+                        | split: ','
+                        | first
+                        | strip
+                      %}
+
+                      {% assign item_flavors = '' %}
+                      {% assign parts = option_product.title | split: ',' %}
+                      {% for part in parts %}
+                        {% unless forloop.first %}
+                          {% assign p = part | strip %}
+                          {% if p != blank %}
+                            {% unless p contains 'count' %}
+                              {% unless p contains 'oz' %}
+                                {% unless p contains 'stick' %}
+                                  {% if item_flavors != '' %}
+                                    {% assign item_flavors = item_flavors | append: ' • ' %}
+                                  {% endif %}
+                                  {% assign item_flavors = item_flavors | append: p %}
+                                {% endunless %}
+                              {% endunless %}
+                            {% endunless %}
+                          {% endif %}
+                        {% endunless %}
+                      {% endfor %}
+
+                      {% assign option_show_title = true %}
+                      {% assign option_show_flavors = false %}
+
+                      {% if label_display == 'flavors_only' %}
+                        {% if item_flavors != '' %}
+                          {% assign option_show_title = false %}
+                          {% assign option_show_flavors = true %}
+                        {% endif %}
+                      {% elsif label_display == 'title_and_flavors' %}
+                        {% if item_flavors != '' %}
+                          {% assign option_show_title = true %}
+                          {% assign option_show_flavors = true %}
+                        {% endif %}
+                      {% endif %}
+
+                      {% assign option_value = item_title %}
+                      {% if label_display == 'flavors_only' and item_flavors != '' %}
+                        {% assign option_value = item_flavors %}
+                      {% endif %}
+
+                      <li class="select-popout__item">
+                        <a class="select-popout__option" href="{{ option_product.handle }}" data-value="{{ option_value }}">
+                          <div class="flex justify-between dd-vp__option-row">
+                            <span class="dd-vp__option-left">
+                              <img
+                                src="{{ option_product.metafields.custom.thumbnail.value | image_url: width: 100 }}"
+                                width="16"
+                                height="16"
+                                class="dd-vp__thumb"
+                                alt="{{ option_product.metafields.custom.thumbnail.value.alt | default: 'Icon alt' }}"
+                                loading="lazy"
+                              >
+
+                              {%- if option_show_title -%}
+                                <span class="dd-vp__title dd-vp__option-title">{{ item_title }}</span>
+                              {%- endif -%}
+
+                              {%- if option_show_flavors -%}
+                                <span class="dd-vp__pill" title="{{ item_flavors }}">
+                                  <span class="dd-vp__pill-text">{{ item_flavors }}</span>
+                                </span>
+                              {%- endif -%}
+                            </span>
+
+                            {% if option_product.id == selected_id %}
+                              {% render 'icon-check' %}
+                            {% endif %}
+                          </div>
+                        </a>
+                      </li>
+                    {% endfor %}
+                  {% endif %}
+                </ul>
+              </popout-select>
+            </div>
+          </fieldset>
+        </div>
+
+        {%- comment -%} ===== Size selector (UNCHANGED layout) ===== {%- endcomment -%}
+        {% if count_text == '8 count' or count_text == '16 count' or count_text == '32 count' or count_text == '80 count' %}
+           <div class="selector-wrapper" data-option-position="1">
+            <fieldset>
+              <div class="select__fieldset">
+                <legend class="radio__legend">
+                  <span class="radio__legend__label" id="template--Size-label">
+                    <span class="radio__legend__option-name">Choose Size:</span>
+                    <span class="radio__legend__value">{{ count_text }}</span>
+                  </span>
+                </legend>
+
+                <div class="list__size">
+                  {%- comment -%}
+                    Helper pattern:
+                    - For Zero Sugar Plus: only show sizes whose Product Flavor metafield
+                      (joined list) matches the current product's joined list.
+                    - For all other products: fall back to title match (size_title contains main_text).
+                  {%- endcomment -%}
+
+                  {%- comment -%} 8-count sizes {%- endcomment -%}
+                  {% for size_product in product_8_count %}
+                    {%- assign size_title = size_product.title -%}
+                    {%- assign count_text = size_title | split: ',' | last | strip -%}
+                    {%- assign show_size = false -%}
+
+                    {%- assign size_flavor_key = '' -%}
+                    {%- if size_product.metafields.custom.product_flavor
+                          and size_product.metafields.custom.product_flavor.value != blank -%}
+                      {%- assign size_flavor_key = size_product.metafields.custom.product_flavor.value | join: '|' -%}
+                    {%- endif -%}
+
+                    {%- if is_zero_sugar_plus and flavor_identifier != '' -%}
+                      {%- if size_flavor_key == flavor_identifier -%}
+                        {%- assign show_size = true -%}
+                      {%- endif -%}
+                    {%- elsif size_title contains main_text -%}
+                      {%- assign show_size = true -%}
+                    {%- endif -%}
+
+                    {%- if show_size -%}
+                      <a
+                        class="select-size__item {% if size_product.id == selected_id %}is-active{% endif %}"
+                        href="{{ size_product.handle }}"
+                        data-value="{{ count_text }}"
+                        style="
+                          {% if count_text == '8 count' %}order:1;{% endif %}
+                          {% if count_text == '16 count' %}order:2;{% endif %}
+                          {% if count_text == '32 count' %}order:3;{% endif %}
+                          {% if count_text == '80 count' %}order:4;{% endif %}
+                        "
+                      >
+                        <span>{{ count_text }}</span>
+                      </a>
+                    {%- endif -%}
+                  {% endfor %}
+
+                  {%- comment -%} 16-count sizes {%- endcomment -%}
+                  {% for size_product in product_16_count %}
+                    {%- assign size_title = size_product.title -%}
+                    {%- assign count_text = size_title | split: ',' | last | strip -%}
+                    {%- assign show_size = false -%}
+
+                    {%- assign size_flavor_key = '' -%}
+                    {%- if size_product.metafields.custom.product_flavor
+                          and size_product.metafields.custom.product_flavor.value != blank -%}
+                      {%- assign size_flavor_key = size_product.metafields.custom.product_flavor.value | join: '|' -%}
+                    {%- endif -%}
+
+                    {%- if is_zero_sugar_plus and flavor_identifier != '' -%}
+                      {%- if size_flavor_key == flavor_identifier -%}
+                        {%- assign show_size = true -%}
+                      {%- endif -%}
+                    {%- elsif size_title contains main_text -%}
+                      {%- assign show_size = true -%}
+                    {%- endif -%}
+
+                    {%- if show_size -%}
+                      <a
+                        class="select-size__item {% if size_product.id == selected_id %}is-active{% endif %}"
+                        href="{{ size_product.handle }}"
+                        data-value="{{ count_text }}"
+                        style="
+                          {% if count_text == '8 count' %}order:1;{% endif %}
+                          {% if count_text == '16 count' %}order:2;{% endif %}
+                          {% if count_text == '32 count' %}order:3;{% endif %}
+                          {% if count_text == '80 count' %}order:4;{% endif %}
+                        "
+                      >
+                        <span>{{ count_text }}</span>
+                      </a>
+                    {%- endif -%}
+                  {% endfor %}
+
+                  {%- comment -%} 32-count sizes {%- endcomment -%}
+                  {% for size_product in product_32_count %}
+                    {%- assign size_title = size_product.title -%}
+                    {%- assign count_text = size_title | split: ',' | last | strip -%}
+                    {%- assign show_size = false -%}
+
+                    {%- assign size_flavor_key = '' -%}
+                    {%- if size_product.metafields.custom.product_flavor
+                          and size_product.metafields.custom.product_flavor.value != blank -%}
+                      {%- assign size_flavor_key = size_product.metafields.custom.product_flavor.value | join: '|' -%}
+                    {%- endif -%}
+
+                    {%- if is_zero_sugar_plus and flavor_identifier != '' -%}
+                      {%- if size_flavor_key == flavor_identifier -%}
+                        {%- assign show_size = true -%}
+                      {%- endif -%}
+                    {%- elsif size_title contains main_text -%}
+                      {%- assign show_size = true -%}
+                    {%- endif -%}
+
+                    {%- if show_size -%}
+                      <a
+                        class="select-size__item {% if size_product.id == selected_id %}is-active{% endif %}"
+                        href="{{ size_product.handle }}"
+                        data-value="{{ count_text }}"
+                        style="
+                          {% if count_text == '8 count' %}order:1;{% endif %}
+                          {% if count_text == '16 count' %}order:2;{% endif %}
+                          {% if count_text == '32 count' %}order:3;{% endif %}
+                          {% if count_text == '80 count' %}order:4;{% endif %}
+                        "
+                      >
+                        <span>{{ count_text }}</span>
+                      </a>
+                    {%- endif -%}
+                  {% endfor %}
+
+                  {%- comment -%} 80-count sizes {%- endcomment -%}
+                  {% for size_product in product_80_count %}
+                    {%- assign size_title = size_product.title -%}
+                    {%- assign count_text = size_title | split: ',' | last | strip -%}
+                    {%- assign show_size = false -%}
+
+                    {%- assign size_flavor_key = '' -%}
+                    {%- if size_product.metafields.custom.product_flavor
+                          and size_product.metafields.custom.product_flavor.value != blank -%}
+                      {%- assign size_flavor_key = size_product.metafields.custom.product_flavor.value | join: '|' -%}
+                    {%- endif -%}
+
+                    {%- if is_zero_sugar_plus and flavor_identifier != '' -%}
+                      {%- if size_flavor_key == flavor_identifier -%}
+                        {%- assign show_size = true -%}
+                      {%- endif -%}
+                    {%- elsif size_title contains main_text -%}
+                      {%- assign show_size = true -%}
+                    {%- endif -%}
+
+                    {%- if show_size -%}
+                      <a
+                        class="select-size__item {% if size_product.id == selected_id %}is-active{% endif %}"
+                        href="{{ size_product.handle }}"
+                        data-value="{{ count_text }}"
+                        style="
+                          {% if count_text == '8 count' %}order:1;{% endif %}
+                          {% if count_text == '16 count' %}order:2;{% endif %}
+                          {% if count_text == '32 count' %}order:3;{% endif %}
+                          {% if count_text == '80 count' %}order:4;{% endif %}
+                        "
+                      >
+                        <span>{{ count_text }}</span>
+                      </a>
+                    {%- endif -%}
+                  {% endfor %}
+                </div>
+              </div>
+            </fieldset>
+          </div>
+        {% endif %}
+
+      </div>
+    </div>
+  </div>
+{% endunless %}

@@ -1,0 +1,825 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_zr9ED3": {
+      "type": "section-double",
+      "blocks": {
+        "image_MfxbxJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Mask_group_cb8bb297-e922-49b6-ae2a-96538d0e2f7e.png",
+            "image_width": 100,
+            "padding_bottom": 12
+          }
+        },
+        "heading_Vmz6mC": {
+          "type": "heading",
+          "settings": {
+            "title": "<span class=\"before-newline\">Hydration</span> \n<br> for Medical Professionals",
+            "text_size": 9,
+            "padding_bottom": 32
+          }
+        },
+        "text_R6FmLW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>DripDrop helps medical professionals stave off performance inhibiting dehydration during long, challenging shifts.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 48
+          }
+        }
+      },
+      "block_order": [
+        "image_MfxbxJ",
+        "heading_Vmz6mC",
+        "text_R6FmLW"
+      ],
+      "custom_css": [
+        ".hero__button a {min-width: 232px;}",
+        "@media only screen and (max-width: 749px) {.hero__button a {min-width: 100%; }}"
+      ],
+      "settings": {
+        "class": "banner-meta-object banner-professional",
+        "layout": "is-reversed",
+        "height": "image-height",
+        "mobile_height": "image-height--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/DripDropDr.DolhunFilm2023KaylaSchmahPhoto47_2.jpg",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_menu_professional_JqHBHF": {
+      "type": "section-custom-menu-professional",
+      "disabled": true,
+      "settings": {
+        "meta_object": []
+      }
+    },
+    "section_hero_GeHBhy": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_QrLAEM": {
+          "type": "heading",
+          "settings": {
+            "title": "Bulk Purchasing Requests",
+            "heading_size": 9
+          }
+        },
+        "text_r7UePB": {
+          "type": "text",
+          "settings": {
+            "description": "Looking to place an order for your hospital or medical facility?",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "button_hNgCw3": {
+          "type": "button",
+          "settings": {
+            "link_text": "contact us",
+            "link": "mailto:medical@dripdrop.com",
+            "button_type": "btn--secondary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": ""
+          }
+        },
+        "text_PFhGbE": {
+          "type": "text",
+          "settings": {
+            "description": "Not finding the right place for your request? <br>Send your general inquiries to <a href=\"mailto:hello@dripdrop.com\"><span>hello@dripdrop.com</span></a>",
+            "text_size": 3,
+            "text_style": "font-body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QrLAEM",
+        "text_r7UePB",
+        "button_hNgCw3",
+        "text_PFhGbE"
+      ],
+      "custom_css": [
+        ".hero__button {margin: 0 0 24px;}",
+        ".hero__button a {min-width: 250px;}",
+        "@media only screen and (min-width: 990px) {.index-hero .hero__content {max-width: 700px; padding: 34px 0; }}",
+        "@media only screen and (max-width: 989px) {.hero__button a {min-width: 100%; }}"
+      ],
+      "settings": {
+        "height": "four-fifty-height-hero",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/Mask_group12.png",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_p44rCX": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_tKiF7D": {
+          "type": "heading",
+          "settings": {
+            "title": "Why DripDrop Matters to Medical Professionals",
+            "text_size": 9,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_tKiF7D"
+      ],
+      "custom_css": [],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_text_row_wrWEKh": {
+      "type": "section-text-row",
+      "blocks": {
+        "icon_XxyAM4": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-shield",
+            "icon_size": 0,
+            "icon_color": "#05c3dd",
+            "title": "30%",
+            "heading_size": 15,
+            "text": "<p>Fluid depletion of just 5% can reduce your physical capacity by as much as 30%.</p>",
+            "text_size": 4
+          }
+        },
+        "icon_bT3pwG": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-trophy",
+            "icon_size": 0,
+            "icon_color": "#545454",
+            "title": "2%",
+            "heading_size": 15,
+            "text": "<p>Just 2% dehydration causes short term memory loss and trouble with math computations.</p>",
+            "text_size": 4
+          }
+        },
+        "icon_pQJyEP": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-chat",
+            "icon_size": 0,
+            "icon_color": "#545454",
+            "title": "45%",
+            "heading_size": 15,
+            "text": "<p>45% of medical staff are dehydrated at the end of their shift.</p>",
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "icon_XxyAM4",
+        "icon_bT3pwG",
+        "icon_pQJyEP"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 1400px) {.grid {gap: 80px; }}",
+        ".column__heading {margin-bottom: 12px; color: #05c3dd;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 5,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "icon_alignment": "icon--top",
+        "align_columns": "flex-align-top",
+        "width": "wrapper",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "layout_mobile": "slider"
+      }
+    },
+    "section_timeline_4jFnQC": {
+      "type": "section-timeline",
+      "blocks": {
+        "timeline_XPKb9w": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/MISSION_CAMPECHE_MEXICO_2021_IMG25.jpg",
+            "subheading": "",
+            "subheading_size": 3,
+            "title": "The real athletes",
+            "heading_size": 8,
+            "text": "<p>Who are the real endurance athletes? Medical professionals working overtime to keep people healthy and save lives—which means they can’t afford to get slowed down by dehydration.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "timeline_6DqET7": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/image5_2.jpg",
+            "subheading": "",
+            "subheading_size": 3,
+            "title": "Water isn’t enough",
+            "heading_size": 8,
+            "text": "<p>Medical professionals experience substantial fluid  electrolyte losses during long stressful shifts, which is why DripDrop is the better choice for rehydration than water alone. Our precise ratio of electrolytes and glucose delivers fast hydration.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "timeline_WErXc4": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/image.png",
+            "subheading": "",
+            "subheading_size": 3,
+            "title": "A proven solution",
+            "heading_size": 8,
+            "text": "<p>A 2000 study - - evaluating the efficacy of ORS during post-exercise recovery and performance - concluded that Drip Drop is significantly more effective than water or sports drinks.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "timeline_XPKb9w",
+        "timeline_6DqET7",
+        "timeline_WErXc4"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "",
+        "heading_size": 3,
+        "text": "",
+        "text_size": 1,
+        "text_alignment": "text-left",
+        "show_images": true,
+        "bg_color": "#ebf3f4",
+        "color": "#003b5c",
+        "dot_background": "#05c3dd",
+        "width": "wrapper--full-padded",
+        "mobile_height": "screen-height-one-half--mobile",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_YpnpWH": {
+      "type": "section-columns",
+      "blocks": {
+        "image_98MeWT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image1.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Fatigue",
+            "heading_size": 6,
+            "text": "<p>A drop in blood volume causes your heart to work harder, zapping energy.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_RntREX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image2_e4659d0d-0d07-4b5e-b4a9-1cff37ca2cf2.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Dizziness",
+            "heading_size": 6,
+            "text": "<p>As blood pressure drops, less blood flow to your head causes wooziness.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_nxDYfC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image3_cf636990-19c7-4e48-90cf-12e684cc7b97.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Brain fog",
+            "heading_size": 6,
+            "text": "<p>Without fluid, brain cells shrink, impairing mental clarity.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_68BMka": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image4_70a3254c-ff7e-42ad-8db6-5fb6baaa957b.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Muscle cramps",
+            "heading_size": 6,
+            "text": "<p>Fluid and electrolyte loss causes muscles to seize up and spasm.</p>",
+            "text_size": 4,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_98MeWT",
+        "image_RntREX",
+        "image_nxDYfC",
+        "image_68BMka"
+      ],
+      "custom_css": [
+        ".column__image {margin: 0 auto 24px;}",
+        ".column__heading {margin: 0 0 12px;}",
+        ".column__text p {margin-top: 0;}",
+        ".image-wrapper img,.column__image {width: 100px; height: 100px;}",
+        ".grid__heading-holder {margin: 0 0 40px;}",
+        "@media only screen and (max-width: 989px) {.column__image {margin: 0 auto 12px; } .column__image, .image-wrapper img {width: 80px; height: 80px; } .grid__heading-holder {margin: 0 0 24px; }}"
+      ],
+      "settings": {
+        "class": "list-columns-with-text",
+        "max_width": 1680,
+        "title": "<p>Signs of performance inhibiting dehydration</p>",
+        "heading_size": 9,
+        "layout": "grid",
+        "grid": 4,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "layout_mobile": "2"
+      }
+    },
+    "section_divider_HhECTW": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full",
+        "border_color": "#eaebef",
+        "bg_color": "#eaebef",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_p4Hc7k": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_Tn9z8K": {
+          "type": "heading",
+          "settings": {
+            "title": "Over 2,500 5-Star Reviews",
+            "text_size": 9,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_Tn9z8K"
+      ],
+      "disabled": true,
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 100,
+        "padding_bottom": 60
+      }
+    },
+    "section_press_logos_zrxfM6": {
+      "type": "section-press-logos",
+      "blocks": {
+        "logo_item_bidpFU": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify://shop_images/Mask_group1.png",
+            "logo_width": 250,
+            "link": "",
+            "heading": "",
+            "heading_size": 4
+          }
+        },
+        "logo_item_JwNpMY": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify://shop_images/Mask_group2.png",
+            "logo_width": 170,
+            "link": "",
+            "heading": "",
+            "heading_size": 4
+          }
+        },
+        "logo_item_3CXcaB": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify://shop_images/Mask_group3.png",
+            "logo_width": 270,
+            "link": "",
+            "heading": "",
+            "heading_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "logo_item_bidpFU",
+        "logo_item_JwNpMY",
+        "logo_item_3CXcaB"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "DripDrop is used by",
+        "title_size": 8,
+        "enable_heading_slider": true,
+        "enable_image_slider": false,
+        "text_style": "font-heading",
+        "logo_opacity": 100,
+        "bg_color": "#00263e",
+        "color": "#ffffff",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_jpY8cW": {
+      "type": "section-double",
+      "blocks": {
+        "heading_3pKwib": {
+          "type": "heading",
+          "settings": {
+            "title": "Discount for Medical Professionals",
+            "text_size": 9,
+            "padding_bottom": 32
+          }
+        },
+        "text_BUC4Jg": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a token of appreciation for your dedication, we're pleased to offer a special discount on DripDrop for all medical professionals.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 48
+          }
+        },
+        "buttons_icUxiM": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "shopify://pages/discounts",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_3pKwib",
+        "text_BUC4Jg",
+        "buttons_icUxiM"
+      ],
+      "custom_css": [
+        ".hero__button a {min-width: 330px;}",
+        "@media only screen and (max-width: 749px) {.hero__button a {min-width: 100%; } .hero__title {margin-bottom: 16px; } .hero__button {margin-top: 0; } .hero__content {padding-bottom: 0; }}",
+        "@media only screen and (min-width: 1400px) {.brick__block__text {padding-right: 0; }}"
+      ],
+      "settings": {
+        "class": "",
+        "layout": "",
+        "height": "image-height",
+        "mobile_height": "image-height--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/MONDAY_3_2.jpg",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_ALN7m6": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_fnRYhX": {
+          "type": "heading",
+          "settings": {
+            "title": "REVIEWS FROM THE FIELD",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_fnRYhX"
+      ],
+      "custom_css": [
+        "a.btn {min-width: 273px;}"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    },
+    "section_reviews_RxybRD": {
+      "type": "section-reviews",
+      "blocks": {
+        "review_WzRiDR": {
+          "type": "review",
+          "settings": {
+            "title": "",
+            "subheading": "International Medical Corps",
+            "review_text": "“DripDrop’s generous donations has helped International Medical Corps’ team respond to two Ebola outbreaks in the DRC and provide ongoing healthcare during the current COVID-19 pandemic.”",
+            "review_url": ""
+          }
+        },
+        "review_RwLPjB": {
+          "type": "review",
+          "settings": {
+            "title": "",
+            "subheading": "Mary",
+            "review_text": "“I’m a nurse and often so busy during my shift that I know I get dehydrated to the point of feeling weak and tired. Using this drink is so easy, quick and refreshing during a quick pause at work. I am able to keep going on the job and not feel so exhausted and spent.”",
+            "review_url": ""
+          }
+        },
+        "review_ma9Mwt": {
+          "type": "review",
+          "settings": {
+            "title": "",
+            "subheading": "Tara",
+            "review_text": "“I absolutely love these. I’m an ER nurse frontline in New Brunswick NJ and I’m in a triage tent in full suit for 4 hours straight and then I drink what I can and go for another 8 hours nonstop in PPE. This is such an amazing product and I always carry them in case I have time to drink! THANK YOU!!!”",
+            "review_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_WzRiDR",
+        "review_RwLPjB",
+        "review_ma9Mwt"
+      ],
+      "settings": {
+        "show_featured_image": false,
+        "show_author_icon": true,
+        "show_rating": true,
+        "image_aspect_ratio": 1,
+        "show_quotation_marks": false,
+        "text_align": "text-left",
+        "text_size": 5,
+        "bg_color": "#003b5c",
+        "color": "#003b5c",
+        "card_bg_color": "#ebf3f4",
+        "padding_top": 0,
+        "padding_bottom": 43
+      }
+    },
+    "section_accordion_group_Y7mT9e": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_FhUyPN": {
+          "type": "heading",
+          "settings": {
+            "title": "The DripDrop Difference"
+          }
+        },
+        "question_hbUEJ9": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Must Have Sodium",
+            "content": "<p>When it comes to dehydration, not all electrolytes are created equal. Sodium is key electrolyte necessary to pull fluids and other electrolytes into your bloodstream. But sodium has a tough time getting through the small intestine on its own. It needs a little glucose to speed absorption.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_mmyeqh": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "A Little Glucose",
+            "content": "<p>Pairing sodium with a little glucose helps fluids and electrolytes pass rapidly from your intestines into your bloodstream via the sodium-glucose cotransport system. With the right ratio of sodium and glucose, water absorption can increase by 2-3x into your body.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_3UBiAJ": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Low Osmolarity",
+            "content": "<p>DripDrop keep the particles in our solution (i.e. osmolarity) low. Why? For optimal efficacy and speed. Fewer particles equals speedier absorption, so you can feel better faster.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_YcGDjB": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Unmatchable Flavor",
+            "content": "<p>Making a rehydration solution that works this well taste this good isn't easy. Without compromising efficacy, DripDrop provides great-tasting dehydration relief.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#ffffff",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "image_MEPPib": {
+          "type": "image",
+          "settings": {
+            "image_picker": "shopify://shop_images/Gotta_Have_My_Drip_MattChoi_POM_2024_ChristopherKim_IMG20.png",
+            "show_video": false,
+            "autoplay": false,
+            "playsinline": false,
+            "loop": false,
+            "muted": false,
+            "controls": true
+          }
+        },
+        "buttons_WG7hcJ": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn More",
+            "button_url": "shopify://pages/how-it-works",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_top": 20,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_FhUyPN",
+        "question_hbUEJ9",
+        "question_mmyeqh",
+        "question_3UBiAJ",
+        "question_YcGDjB",
+        "image_MEPPib",
+        "buttons_WG7hcJ"
+      ],
+      "custom_css": [
+        "a.btn {min-width: 395px;}",
+        "@media only screen and (max-width: 749px) {a.btn {min-width: 100%; }}"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "border_color": "#eaebef",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 9,
+        "text_size": 3,
+        "show_featured_image": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_double_zr9ED3",
+    "section_custom_menu_professional_JqHBHF",
+    "section_hero_GeHBhy",
+    "section_rich_text_p44rCX",
+    "section_text_row_wrWEKh",
+    "section_timeline_4jFnQC",
+    "section_columns_YpnpWH",
+    "section_divider_HhECTW",
+    "section_rich_text_p4Hc7k",
+    "section_press_logos_zrxfM6",
+    "section_double_jpY8cW",
+    "section_rich_text_ALN7m6",
+    "section_reviews_RxybRD",
+    "section_accordion_group_Y7mT9e"
+  ]
+}

@@ -1,0 +1,24 @@
+.btn .btn--primary .btn-teal-add-to-cart a {
+    background: #00a8e1;
+    border: none;
+    transition: background .6s ease-out;
+    transform: translateZ(0);
+}
+
+.btn .btn--primary .btn-teal-add-to-cart a:before {
+    background-image: url(https://cdn.shopify.com/s/files/1/0267/6839/files/download.svg?v=1738042030);
+    background-size: contain;
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+    transform: translate(-50%, -100%);
+    transition: all .54s ease-out;
+}
+.btn .btn--primary .btn-teal-add-to-cart a:hover {
+    background: #003b5c;
+}
+.btn .btn--primary .btn-teal-add-to-cart a:hover:before {
+    transform: translate(-50%, -55%);
+}

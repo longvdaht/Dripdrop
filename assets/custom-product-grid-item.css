@@ -1,0 +1,117 @@
+/* Custom Styles applied to product-grid-item.liquid for PLP Items */
+
+/* Card wrapper */
+.grid-item.product-item {
+  border: 2px solid #f2f6f7;
+  border-radius: 20px;
+  background: #ffffff;
+  padding: 0;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Top half – image section */
+.grid-item.product-item .product-item__image {
+  background: #f2f6f7;
+  padding: 1.25rem 1.25rem 0;
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+
+  /* responsive height instead of hard 250px */
+  min-height: clamp(190px, 22vw, 260px);
+}
+
+/* Make sure the image actually fills the blue panel */
+.grid-item.product-item .product-item__bg,
+.grid-item.product-item .product-item__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Bottom half – product info */
+.grid-item.product-item .product-information {
+  background: #ffffff;
+  padding: 0 10px;
+  border-top: 2px solid #f2f6f7;
+  border-radius: 0 0 20px 20px;
+    flex: 1 1 auto;
+  display: flex;
+}
+
+.grid-item.product-item .product-item__info {
+     display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.grid-item.product-item .product-item__cta {
+  margin-top: auto;
+  text-align: center;  /* center inline/inline-block content */
+}
+
+/* If the Recharge button uses a .button class, this will center it even if it's display:block */
+.grid-item.product-item .product-item__cta .button,
+.grid-item.product-item .product-item__cta button,
+.grid-item.product-item .product-item__cta a {
+  display: inline-flex;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.title-count-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.title-count-wrapper--other {
+  margin-bottom: 9px;
+}
+
+.title-count-wrapper .count-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+}
+
+.count-text {
+  font-size: 1rem;
+  margin-bottom: -5px;
+}
+
+.product-item__stick-size {
+  font-size: .85rem;
+  line-height: 1;
+}
+
+.grid-price, .plp-price-text {
+    color: #4d768d;
+    font-size: 1.1rem;
+    margin-bottom: .5rem;
+}
+
+.product-info-plp {
+    padding-bottom: 10px !important;
+}
+
+.product-type__wrapper {
+
+}
+
+.product-type__label {
+
+}
+
+.product-type__flavors {
+
+}
+
+.product-item__cta {
+
+}

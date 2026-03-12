@@ -1,0 +1,567 @@
+{%- liquid
+  assign heading = heading | default: 'You may also like'
+  assign max_products = max_products | default: 12
+  assign owner_id = owner_id | default: section.id
+
+  if featured_collection == blank and collection_handle != blank
+    assign featured_collection = collections[collection_handle]
+  endif
+
+  assign is_free_gifts_collection = false
+  assign free_gift_min_subtotal = 25 | times: 100
+
+  if featured_collection and featured_collection.title == 'Free Gifts'
+    assign is_free_gifts_collection = true
+  endif
+-%}
+
+<section
+  id="CartDrawerUpsell--{{ owner_id }}"
+  class="cart-drawer-upsell section-padding{% if is_free_gifts_collection %} cart-drawer-upsell--hidden{% endif %}"
+  data-section-type="cart-drawer-upsell"
+  {% if is_free_gifts_collection %}
+    data-upsell-free-gift="true"
+    data-min-subtotal="{{ free_gift_min_subtotal }}"
+  {% endif %}
+>
+
+  <div class="cart__widget cart__widget--products cart-drawer-upsell-wrapper">
+    <h3 class="cart__widget__title">
+      {{ heading }}
+    </h3>
+
+    <div class="cart-drawer-upsell__wrap">
+      <button class="cart-drawer-upsell__nav cart-drawer-upsell__nav--prev" type="button" aria-label="Previous" data-upsell-prev>
+        {%- render 'icon-nav-arrow-left' -%}
+      </button>
+
+      <div class="cart-drawer-upsell__viewport" data-upsell-viewport>
+        {%- if featured_collection and featured_collection.products_count > 0 -%}
+          {%- liquid
+            assign cart_base_names = ''
+            for item in cart.items
+              assign product_title = item.product.title
+              assign base_name = product_title | split: ',' | first | strip
+              assign cart_base_names = cart_base_names | append: base_name | append: '|||'
+            endfor
+            
+            assign visible_count = 0
+          -%}
+
+          {%- for product in featured_collection.products limit: max_products -%}
+            {%- liquid
+              assign is_in_cart = false
+              assign upsell_title = product.title
+              assign upsell_base_name = upsell_title | split: ',' | first | strip
+              
+              assign cart_names_array = cart_base_names | split: '|||'
+              for cart_name in cart_names_array
+                if cart_name != blank
+                  if upsell_base_name contains cart_name or cart_name contains upsell_base_name
+                    assign is_in_cart = true
+                    break
+                  endif
+                endif
+              endfor
+            -%}
+            
+            {%- unless is_in_cart -%}
+              {%- liquid
+                assign is_first_visible = false
+                if visible_count == 0
+                  assign is_first_visible = true
+                endif
+                assign visible_count = visible_count | plus: 1
+              -%}
+              <div class="cart-drawer-upsell__item{% unless is_first_visible %} cart-drawer-upsell__item--hidden{% endunless %}" data-upsell-item data-index="{{ forloop.index0 }}">
+                {%- render 'upsell-product', upsell_product: product, is_cart: true, is_cart_drawer: true -%}
+              </div>
+            {%- endunless -%}
+          {%- endfor -%}
+
+          {%- if visible_count == 0 -%}
+            <div class="cart-drawer-upsell__empty">
+              All products from this collection are already in your cart!
+            </div>
+          {%- endif -%}
+        {%- else -%}
+          <div class="cart-drawer-upsell__empty">
+            {{ 'collections.general.no_matches' | t }}
+          </div>
+        {%- endif -%}
+      </div>
+
+      <button class="cart-drawer-upsell__nav cart-drawer-upsell__nav--next" type="button" aria-label="Next" data-upsell-next>
+        {%- render 'icon-nav-arrow-right' -%}
+      </button>
+    </div>
+  </div>
+
+  <style>
+    #CartDrawerUpsell--{{ owner_id }}.cart-drawer-upsell--hidden {
+      display: none !important;
+    }
+
+    #CartDrawerUpsell--{{ owner_id }} {
+      --upsell-bg: var(--color-bg, #f5f7fa);
+      --upsell-radius: 14px;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart__widget__title {
+      border-top: 1px solid #ebf4f5;
+      text-align: center;
+      font-weight: 500;
+      margin-bottom: 0;
+      padding: 10px 0 3px 0;
+      font-size: 22px;
+      text-transform: uppercase;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell-wrapper {
+      background: #ebf4f5;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__wrap{
+      position: relative;
+      display: grid;
+      grid-template-columns: 36px 1fr 36px;
+      align-items: center;
+      gap: 0;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__viewport{
+      background: #ebf4f5;
+      border-radius: var(--upsell-radius);
+      padding: 12px;
+      margin-bottom: 0;
+      position: relative;
+      min-height: 115px;  
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__item {
+      position: absolute;
+      top: 42%;
+      left: 3px;
+      right: 3px;
+      transform: translateY(-50%);
+      transition: transform 0.4s ease, opacity 0.4s ease;
+      opacity: 1;
+      padding: 0px 8px 0px 8px;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__item--hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__item--slide-left {
+      transform: translate(-100%, -50%);
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__item--slide-right {
+      transform: translate(100%, -50%);
+    }
+     #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__empty {
+      font-size: 14px;
+      text-align: center;
+      padding: 50px;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__nav{
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 9999px;
+      border: 1px solid var(--hairline, #e2e8f0);
+      background: #fff;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .cart-drawer-upsell__nav[disabled]{
+      opacity: .35;
+      pointer-events: none;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .product-upsell {
+      display: flex;
+      align-items: center;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .product-upsell__image {
+      height: 90px;
+      width: 90px;
+      flex-shrink: 0;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .product-upsell__image__thumb {
+      height: 100%;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .product-upsell__content {
+      width: calc(100% - 130px);
+    }
+    #CartDrawerUpsell--{{ owner_id }} .product-upsell {
+    }
+    #CartDrawerUpsell--{{ owner_id }} .product-upsell__actions--cart-drawer {
+      position: absolute;
+      right: 0;
+      bottom: 45%;
+      transform: translateY(50%);
+    }
+    #CartDrawerUpsell--{{ owner_id }} .btn {
+      font-size: 14px;
+      line-height: 16px;
+      text-transform: none;
+      padding: 10px;
+      font-weight: 500;
+    }
+    #CartDrawerUpsell--{{ owner_id }} .btn:hover {
+      transform: none !important;
+      padding: 10px !important;
+    }
+  </style>
+
+<script>
+(function() {
+  var root = document.getElementById('CartDrawerUpsell--{{ owner_id }}');
+  if (!root) return;
+
+  var itemsNodeList = root.querySelectorAll('[data-upsell-item]');
+  var prevBtn = root.querySelector('[data-upsell-prev]');
+  var nextBtn = root.querySelector('[data-upsell-next]');
+  var viewport = root.querySelector('[data-upsell-viewport]');
+  var allItems = Array.prototype.slice.call(itemsNodeList);
+  var visibleItems = [];
+  var i = 0;
+
+  // Free Gifts gating flags
+  var isFreeGiftUpsell = root.getAttribute('data-upsell-free-gift') === 'true';
+  var minSubtotalCents = parseInt(root.getAttribute('data-min-subtotal') || '0', 10);
+  var freeGiftHandles = [];
+
+  // Collect product handles from the upsell DOM (/products/handle)
+  if (isFreeGiftUpsell) {
+    for (var idx = 0; idx < allItems.length; idx++) {
+      var itemEl = allItems[idx];
+      var link = itemEl.querySelector('.product-upsell__link');
+      if (!link) continue;
+
+      var href = link.getAttribute('href') || '';
+      var match = href.match(/\/products\/([^/?]+)/);
+      if (match && freeGiftHandles.indexOf(match[1]) === -1) {
+        freeGiftHandles.push(match[1]);
+      }
+    }
+  }
+
+  function getBaseName(title) {
+    if (!title) return '';
+    return title.split(',')[0].trim();
+  }
+
+  /**
+   * Enable/disable "Add" buttons on Free Gifts upsell items
+   * When at least one free gift is in the cart, we disable them.
+   */
+  function setUpsellAddButtonsEnabled(enabled) {
+    if (!isFreeGiftUpsell) return;
+    var buttons = root.querySelectorAll('.product-upsell [data-add-to-cart], .product-upsell button.btn');
+    for (var b = 0; b < buttons.length; b++) {
+      var btn = buttons[b];
+      if (enabled) {
+        btn.removeAttribute('disabled');
+        btn.classList.remove('is-disabled');
+        btn.setAttribute('aria-disabled', 'false');
+      } else {
+        btn.setAttribute('disabled', 'disabled');
+        btn.classList.add('is-disabled');
+        btn.setAttribute('aria-disabled', 'true');
+      }
+    }
+  }
+
+  /**
+   * Remove any "free gift" line items from the cart DOM:
+   * - Either the product handle is in freeGiftHandles, OR
+   * - Title contains "free gift" AND price is actually 0.
+   */
+  function removeFreeGifts(cart) {
+    if (!isFreeGiftUpsell) return;
+    if (!cart || !cart.items || !cart.items.length) return;
+
+    for (var j = 0; j < cart.items.length; j++) {
+      var item = cart.items[j];
+
+      var title = (item.product_title || item.title || '').toLowerCase();
+      var isFromUpsellCollection = freeGiftHandles.indexOf(item.handle) !== -1;
+      var isFreeGiftTitle = title.indexOf('free gift') !== -1;
+      var isZeroPrice = item.price === 0 || item.line_price === 0;
+
+      if (!(isFromUpsellCollection || (isFreeGiftTitle && isZeroPrice))) {
+        continue;
+      }
+
+      // Match DOM line items by data-item="<line_item.key>"
+      var key = item.key;
+      if (!key) continue;
+
+      var nodes = document.querySelectorAll('[data-item="' + key + '"]');
+      for (var k = 0; k < nodes.length; k++) {
+        var node = nodes[k];
+        var removeBtn = node.querySelector('[data-item-remove], .cart__item__remove');
+        if (removeBtn && !removeBtn.__freeGiftAutoClicked) {
+          // Avoid infinite loops if observers trigger multiple times
+          removeBtn.__freeGiftAutoClicked = true;
+          removeBtn.click();
+        }
+      }
+    }
+  }
+
+  // Ensure there is at most ONE free gift in the cart
+  // and each free-gift line has quantity 1.
+  function enforceSingleFreeGift(cart) {
+    if (!isFreeGiftUpsell) return;
+
+    if (!cart || !cart.items || !cart.items.length) {
+      setUpsellAddButtonsEnabled(true);
+      return;
+    }
+
+    var freeGiftItems = [];
+
+    // Collect all items that qualify as "free gifts"
+    for (var j = 0; j < cart.items.length; j++) {
+      var item = cart.items[j];
+
+      var title = (item.product_title || item.title || '').toLowerCase();
+      var isFromUpsellCollection = freeGiftHandles.indexOf(item.handle) !== -1;
+      var isFreeGiftTitle = title.indexOf('free gift') !== -1;
+      var isZeroPrice = item.price === 0 || item.line_price === 0;
+
+      if (isFromUpsellCollection || (isFreeGiftTitle && isZeroPrice)) {
+        freeGiftItems.push(item);
+      }
+    }
+
+    var hasFreeGift = freeGiftItems.length > 0;
+    // Disable "Add" buttons when a free gift is already in the cart
+    setUpsellAddButtonsEnabled(!hasFreeGift);
+
+    // Ensure each free-gift line has quantity max 1
+    for (var h = 0; h < freeGiftItems.length; h++) {
+      var giftItem = freeGiftItems[h];
+      if (giftItem.quantity && giftItem.quantity > 1) {
+        var giftNodes = document.querySelectorAll('[data-item="' + giftItem.key + '"]');
+        for (var g = 0; g < giftNodes.length; g++) {
+          var node = giftNodes[g];
+          var qtyInput = node.querySelector('.cart__quantity-field');
+          if (qtyInput) {
+            qtyInput.value = '1';
+            var evt = new Event('change', { bubbles: true });
+            qtyInput.dispatchEvent(evt);
+          }
+        }
+      }
+    }
+
+    // 0 or 1 free gifts (by line) is fine
+    if (freeGiftItems.length <= 1) return;
+
+    // Keep the first, remove all additional free-gift line items
+    for (var idx = 1; idx < freeGiftItems.length; idx++) {
+      var itemToRemove = freeGiftItems[idx];
+      var key = itemToRemove.key;
+      if (!key) continue;
+
+      var nodes = document.querySelectorAll('[data-item="' + key + '"]');
+      for (var k = 0; k < nodes.length; k++) {
+        var node = nodes[k];
+        var removeBtn = node.querySelector('[data-item-remove], .cart__item__remove');
+        if (removeBtn && !removeBtn.__freeGiftAutoClicked) {
+          removeBtn.__freeGiftAutoClicked = true;
+          removeBtn.click();
+        }
+      }
+    }
+  }
+
+  function filterItemsByCart() {
+    fetch('/cart.js', { credentials: 'same-origin' })
+      .then(function(response) { return response.json(); })
+      .then(function(cart) {
+        // --- Free gift gating by cart subtotal ---
+        if (isFreeGiftUpsell && minSubtotalCents > 0) {
+          var subtotalCents = cart.items_subtotal_price || cart.total_price || 0;
+          var qualifies = subtotalCents >= minSubtotalCents;
+
+          if (!qualifies) {
+            // Hide upsell and remove any free gifts
+            root.classList.add('cart-drawer-upsell--hidden');
+            removeFreeGifts(cart);
+
+            visibleItems = [];
+            if (prevBtn) prevBtn.setAttribute('disabled', 'disabled');
+            if (nextBtn) nextBtn.setAttribute('disabled', 'disabled');
+            return;
+          } else {
+            // Customer qualifies – show upsell and enforce max 1 free gift
+            root.classList.remove('cart-drawer-upsell--hidden');
+            enforceSingleFreeGift(cart);
+          }
+        }
+
+        // --- Existing base-name duplicate filtering ---
+        var cartBaseNames = cart.items.map(function(item) {
+          return getBaseName(item.product_title);
+        });
+
+        visibleItems = [];
+        for (var idx2 = 0; idx2 < allItems.length; idx2++) {
+          var upsellItem = allItems[idx2];
+          var productLink = upsellItem.querySelector('.product-upsell__link');
+
+          if (!productLink) {
+            visibleItems.push(upsellItem);
+            upsellItem.style.display = '';
+            continue;
+          }
+
+          var productTitleEl = productLink.querySelector('.product-upsell__title');
+          if (!productTitleEl) {
+            visibleItems.push(upsellItem);
+            upsellItem.style.display = '';
+            continue;
+          }
+
+          var upsellBaseName = getBaseName(productTitleEl.textContent);
+          var inCart = cartBaseNames.some(function(cartName) {
+            return upsellBaseName.indexOf(cartName) !== -1 || cartName.indexOf(upsellBaseName) !== -1;
+          });
+
+          if (inCart) {
+            upsellItem.style.display = 'none';
+            upsellItem.classList.add('cart-drawer-upsell__item--hidden');
+          } else {
+            upsellItem.style.display = '';
+            visibleItems.push(upsellItem);
+          }
+        }
+
+        if (!visibleItems.length) {
+          viewport.innerHTML = '<div class="cart-drawer-upsell__empty">All products from this collection are already in your cart!</div>';
+          if (prevBtn) prevBtn.setAttribute('disabled', 'disabled');
+          if (nextBtn) nextBtn.setAttribute('disabled', 'disabled');
+          return;
+        }
+
+        visibleItems.forEach(function(el, index) {
+          if (index === 0) {
+            el.classList.remove('cart-drawer-upsell__item--hidden');
+          } else {
+            el.classList.add('cart-drawer-upsell__item--hidden');
+          }
+        });
+
+        i = 0;
+
+        if (visibleItems.length <= 1) {
+          if (prevBtn) prevBtn.setAttribute('disabled', 'disabled');
+          if (nextBtn) nextBtn.setAttribute('disabled', 'disabled');
+        } else {
+          if (prevBtn) prevBtn.removeAttribute('disabled');
+          if (nextBtn) nextBtn.removeAttribute('disabled');
+        }
+      })
+      .catch(function(err) {
+        console.error('Free gifts upsell – filterItemsByCart error:', err);
+      });
+  }
+
+  function next() {
+    if (visibleItems.length <= 1) return;
+    var currentIdx = i;
+    var nextIdx = (i + 1) % visibleItems.length;
+
+    visibleItems[currentIdx].classList.add('cart-drawer-upsell__item--hidden');
+    visibleItems[nextIdx].classList.remove('cart-drawer-upsell__item--hidden');
+    visibleItems[nextIdx].classList.add('cart-drawer-upsell__item--slide-right');
+
+    void visibleItems[nextIdx].offsetWidth;
+    visibleItems[nextIdx].classList.remove('cart-drawer-upsell__item--slide-right');
+
+    i = nextIdx;
+  }
+
+  function prev() {
+    if (visibleItems.length <= 1) return;
+    var currentIdx = i;
+    var prevIdx = (i - 1 + visibleItems.length) % visibleItems.length;
+
+    visibleItems[currentIdx].classList.add('cart-drawer-upsell__item--hidden');
+    visibleItems[prevIdx].classList.remove('cart-drawer-upsell__item--hidden');
+    visibleItems[prevIdx].classList.add('cart-drawer-upsell__item--slide-left');
+
+    void visibleItems[prevIdx].offsetWidth;
+    visibleItems[prevIdx].classList.remove('cart-drawer-upsell__item--slide-left');
+
+    i = prevIdx;
+  }
+
+  if (prevBtn) prevBtn.addEventListener('click', prev);
+  if (nextBtn) nextBtn.addEventListener('click', next);
+
+  // Initial run
+  filterItemsByCart();
+
+  // Re-run whenever cart is updated by theme
+  document.addEventListener('cart:updated', filterItemsByCart);
+  document.addEventListener('cart:refresh', filterItemsByCart);
+  document.addEventListener('product:added', filterItemsByCart);
+
+  var cartItemsEl = document.querySelector('cart-items');
+  if (cartItemsEl) {
+    var observer = new MutationObserver(function() {
+      setTimeout(filterItemsByCart, 100);
+    });
+    observer.observe(cartItemsEl, { childList: true, subtree: true, attributes: true, characterData: true });
+  }
+
+  var cartDrawer = document.querySelector('[data-cart-drawer-inner]');
+  if (cartDrawer) {
+    var drawerObserver = new MutationObserver(function() {
+      if (cartDrawer.offsetParent !== null) {
+        filterItemsByCart();
+      }
+    });
+    drawerObserver.observe(cartDrawer, { attributes: true, attributeFilter: ['class', 'style'] });
+  }
+
+  // Click hooks – using your theme's selectors
+  document.body.addEventListener('click', function(event) {
+    var addBtn = event.target.closest('[data-add-to-cart]');
+    var removeBtn = event.target.closest('[data-item-remove], .cart__item__remove');
+    var quantityBtn = event.target.closest('.cart__quantity-minus, .cart__quantity-plus, [data-qty-change]');
+
+    if (addBtn || removeBtn || quantityBtn) {
+      setTimeout(filterItemsByCart, 500);
+    }
+  });
+
+  var cartCountEl = document.querySelector('[data-cart-count]');
+  if (cartCountEl) {
+    var lastCartCount = cartCountEl.textContent;
+    var countObserver = new MutationObserver(function() {
+      var newCount = cartCountEl.textContent;
+      if (newCount !== lastCartCount) {
+        lastCartCount = newCount;
+        setTimeout(filterItemsByCart, 300);
+      }
+    });
+    countObserver.observe(cartCountEl, { childList: true, characterData: true, subtree: true });
+  }
+
+  var containers = document.querySelectorAll('.drawer__items, .cart__items, [data-items-holder]');
+  if (containers.length) {
+    var cartObserver = new MutationObserver(function() {
+      setTimeout(filterItemsByCart, 200);
+    });
+    containers.forEach(function(el) {
+      cartObserver.observe(el, { childList: true, subtree: true });
+    });
+  }
+})();
+</script>
+
+</section>

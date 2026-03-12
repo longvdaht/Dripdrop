@@ -1,0 +1,53 @@
+.hero__button-group {
+  margin: 0;
+  gap: 16px;
+}
+
+.hero__button-group .hero__button {
+  margin: 0;
+}
+
+.hero__button-group .hero__button a {
+  min-height: 60px;
+}
+
+.hero__button-group .hero__button:first-child a {
+  padding: 10px 60px;
+}
+
+.fn-mark {
+  font-size: 0.65em;
+  line-height: 0;
+  vertical-align: super;
+}
+
+@media only screen and (max-width: 989px) {
+  .hero__button-group .hero__button:first-child a {
+    padding: 5px 25px;
+  }
+  .btn.btn--primary, .btn.btn--secondary {
+      font-size: 15px;
+  }
+
+  .hero__button-group .hero__button a {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero__video video-background.mobile-hidden {
+    display: none;
+  }
+
+  .hero__video video-background.desktop-hidden {
+    display: block;
+  }
+}
+
+video-background.mobile-hidden {
+    display: block;
+}
+
+video-background.desktop-hidden {
+    display: none;
+}

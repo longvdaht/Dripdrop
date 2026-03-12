@@ -1,0 +1,552 @@
+{{ 'flickity.css' | asset_url | stylesheet_tag }}
+{{ 'custom-slider-reviews.css' | asset_url | stylesheet_tag }}
+
+<div class="slider-reviews">
+  <div class="wrapper--full-padded">
+    <h1 class="slider-review__title">Over 2,500 5-Star Reviews</h1>
+    <div
+      class="carousel"
+      data-flickity='{ "pageDots": false, "wrapAround": true, "cellAlign": "left" }'
+    >
+      <div class="carousel-cell">
+        <div
+          class="slider-review__card"
+          data-aos="hero"
+          data-aos-order="1"
+          data-aos-duration="800"
+        >
+          <div class="slider-review__content">
+            <div class="slider-review__rating">
+              {% for i in (1..5) %}
+                {% render 'icon-blue-star' %}
+              {% endfor %}
+            </div>
+            <p class="slider-review__quote">
+              “Helps you recover faster. So much better than any sports drink I’ve ever tried, worth every penny.”
+            </p>
+            <div class="slider-review__author">Scott P.</div>
+            <div class="slider-review__author-sub">
+              {% render 'icon-circle-check' %}
+              Verified Buyer
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-cell">
+        <div
+          class="slider-review__card"
+          data-aos="hero"
+          data-aos-order="1"
+          data-aos-duration="800"
+        >
+          <div class="slider-review__content">
+            <div class="slider-review__rating">
+              {% for i in (1..5) %}
+                {% render 'icon-blue-star' %}
+              {% endfor %}
+            </div>
+            <p class="slider-review__quote">
+              “Helps you recover faster. So much better than any sports drink I’ve ever tried, worth every penny.”
+            </p>
+            <div class="slider-review__author">Scott P.</div>
+            <div class="slider-review__author-sub">
+              {% render 'icon-circle-check' %}
+              Verified Buyer
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-cell">
+        <div
+          class="slider-review__card"
+          data-aos="hero"
+          data-aos-order="1"
+          data-aos-duration="800"
+        >
+          <div class="slider-review__content">
+            <div class="slider-review__rating">
+              {% for i in (1..5) %}
+                {% render 'icon-blue-star' %}
+              {% endfor %}
+            </div>
+            <p class="slider-review__quote">
+              “Won’t use anything else. Excellent for replenishing those minerals your body loses during exercise.”
+            </p>
+            <div class="slider-review__author">Anthony M.</div>
+            <div class="slider-review__author-sub">
+              {% render 'icon-circle-check' %}
+              Verified Buyer
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-cell">
+        <div
+          class="slider-review__card"
+          data-aos="hero"
+          data-aos-order="1"
+          data-aos-duration="800"
+        >
+          <div class="slider-review__content">
+            <div class="slider-review__rating">
+              {% for i in (1..5) %}
+                {% render 'icon-blue-star' %}
+              {% endfor %}
+            </div>
+            <p class="slider-review__quote">
+              “Better flavor, better hydration. I've tried a lot of hydration products, this one outperforms them all.”
+            </p>
+            <div class="slider-review__author">Chad S.</div>
+            <div class="slider-review__author-sub">
+              {% render 'icon-circle-check' %}
+              Verified Buyer
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-cell">
+        <div
+          class="slider-review__card"
+          data-aos="hero"
+          data-aos-order="1"
+          data-aos-duration="800"
+        >
+          <div class="slider-review__content">
+            <div class="slider-review__rating">
+              {% for i in (1..5) %}
+                {% render 'icon-blue-star' %}
+              {% endfor %}
+            </div>
+            <p class="slider-review__quote">
+              “Better flavor, better hydration. I've tried a lot of hydration products, this one outperforms them all.”
+            </p>
+            <div class="slider-review__author">Chad S.</div>
+            <div class="slider-review__author-sub">
+              {% render 'icon-circle-check' %}
+              Verified Buyer
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-review__button">
+      <a href="/pages/reviews" class="btn btn--solid btn--primary"> <span>more reviews</span></a>
+    </div>
+  </div>
+</div>
+
+{% comment %} <script src="{{ 'flickity.pkgd.min.js' | asset_url }}" defer="defer"></script> {% endcomment %}
+
+{% schema %}
+{
+  "name": "Section Slider Reviews",
+  "tag": "section",
+  "class": "section section-slider-review",
+  "settings": [
+    {
+      "label": "Logo",
+      "type": "image_picker",
+      "id": "logo"
+    },
+    {
+      "type": "range",
+      "id": "logo_image_width",
+      "label": "Logo width (in pixels)",
+      "min": 50,
+      "max": 400,
+      "step": 5,
+      "unit": "px",
+      "default": 150
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "header",
+      "content": "Color"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Borders and lines",
+      "default": "#212121",
+      "info": "Applies to Divider and Newsletter"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 75
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 30
+    }
+  ],
+  "blocks": [
+    {
+      "type": "linklist",
+      "name": "Link list",
+      "settings": [
+        {
+          "type": "link_list",
+          "id": "linklist",
+          "label": "Link list",
+          "default": "footer",
+          "info": "This menu won't show dropdown items."
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "range",
+          "id": "column_width",
+          "label": "Column width",
+          "unit": "%",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 33,
+          "info": "Desktop only"
+        },
+        {
+          "type": "header",
+          "content": "Mobile"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_accordion",
+          "label": "Enable accordion",
+          "info": "Transform block into accordion element",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Subscribers are under 'Accepts Marketing' in your [customer admin](/admin/customers)."
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Newsletter"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_name",
+          "label": "Show name field",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button text",
+          "default": "Join"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_arrow",
+          "label": "Show arrow",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "terms",
+          "label": "Show reCAPTCHA terms",
+          "default": true,
+          "info": "Recommended if your online store preferences have spam protection enabled."
+        },
+        {
+          "type": "header",
+          "content": "Button",
+          "info": "Applies if \"Show name field\" is enabled."
+        },
+        {
+          "type": "select",
+          "id": "button_type",
+          "label": "Color",
+          "default": "btn--black",
+          "info": "Full width button only",
+          "options": [
+            { "value": "btn--primary", "label": "Primary" },
+            { "value": "btn--secondary", "label": "Secondary" },
+            { "value": "btn--white", "label": "White" },
+            { "value": "btn--black", "label": "Black" }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "button_size",
+          "label": "Size",
+          "default": "",
+          "options": [
+            { "label": "Small", "value": "btn--small" },
+            { "label": "Medium", "value": "" },
+            { "label": "Large", "value": "btn--large" }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": "Style",
+          "default": "btn--solid",
+          "options": [
+            { "label": "Solid", "value": "btn--solid" },
+            { "label": "Outline", "value": "btn--outline" },
+            { "label": "Text", "value": "btn--text" }
+          ]
+        },
+        {
+          "type": "header",
+          "content": "Social media icons"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_social_links",
+          "label": "Show social icons",
+          "info": "Edit your social settings and accounts in [Theme settings](/admin/themes/current/editor?context=theme)",
+          "default": false
+        },
+        {
+          "type": "range",
+          "id": "column_width",
+          "label": "Column width",
+          "unit": "%",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 33,
+          "info": "Desktop only"
+        }
+      ]
+    },
+    {
+      "type": "social",
+      "name": "Social",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Edit your social settings and accounts in [Theme settings](/admin/themes/current/editor?context=theme)"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Social"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "range",
+          "id": "column_width",
+          "label": "Column width",
+          "unit": "%",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 33,
+          "info": "Desktop only"
+        },
+        {
+          "type": "header",
+          "content": "Follow on Shop",
+          "info": "Display follow button for your storefront on the Shop app. [Learn more](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_follow_on_shop",
+          "default": false,
+          "label": "Enable Follow on Shop"
+        },
+        {
+          "type": "header",
+          "content": "Mobile"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_accordion",
+          "label": "Enable accordion",
+          "info": "Transform block into accordion element",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "range",
+          "id": "image_width",
+          "label": "Image width (in pixels)",
+          "min": 50,
+          "max": 400,
+          "step": 5,
+          "unit": "px",
+          "default": 150
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Text"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Share store details, promotions, or brand content with your customers.</p>"
+        },
+        {
+          "type": "range",
+          "id": "column_width",
+          "label": "Column width",
+          "unit": "%",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 33,
+          "info": "Desktop only"
+        },
+        {
+          "type": "header",
+          "content": "Mobile"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_accordion",
+          "label": "Enable accordion",
+          "info": "Transform block into accordion element",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "name": "Page",
+      "settings": [
+        {
+          "id": "page",
+          "type": "page",
+          "label": "Page"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "range",
+          "id": "column_width",
+          "label": "Column width",
+          "unit": "%",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 33,
+          "info": "Desktop only"
+        },
+        {
+          "type": "header",
+          "content": "Mobile"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_accordion",
+          "label": "Enable accordion",
+          "info": "Transform block into accordion element",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "divider",
+      "name": "Divider",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_line",
+          "label": "Show line",
+          "default": true
+        },
+        {
+          "type": "range",
+          "id": "column_width",
+          "label": "Column width",
+          "unit": "%",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "default": 1,
+          "info": "Desktop only"
+        },
+        {
+          "type": "header",
+          "content": "Mobile"
+        },
+        {
+          "type": "range",
+          "id": "padding_top",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding top",
+          "default": 20
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "unit": "px",
+          "label": "Padding bottom",
+          "default": 20
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "presets": [
+    {
+      "name": "Section Slider Review"
+    }
+  ]
+}
+{% endschema %}

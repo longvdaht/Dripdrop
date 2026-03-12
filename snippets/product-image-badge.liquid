@@ -1,0 +1,22 @@
+{% if bagde_image %}
+  {% if badge_width_mobile and id %}
+    {% style %}
+      @media only screen and (max-width: 749px) {
+        .badge-image-{{ id }} img {
+          width: {{ badge_width_mobile }}px;
+          height: {{ badge_width_mobile }}px;
+        }
+      }
+    {% endstyle %}
+  {% endif %}
+  <div class="{{ badge_width_mobile }} badge-image-{{ id }} badge-image w-fit h-fit absolute z-[5] {{ badge_align }} rounded-full">
+    <img
+      src="{{ bagde_image | file_url }}"
+      alt="{{ bagde_image.alt | default: 'badge image' }}"
+      width="{{ badge_width }}"
+      height="{{ badge_width }}"
+      class="rounded-full"
+      loading="lazy"
+    >
+  </div>
+{% endif %}

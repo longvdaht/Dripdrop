@@ -1,0 +1,85 @@
+{{ 'custom-section-menu.css' | asset_url | stylesheet_tag }}
+{{ 'swiper-bundle.min.css' | asset_url | stylesheet_tag }}
+
+<script data-section-menu type="application/json">
+  [
+    {% for metaobject in section.settings.meta_object %}
+      {
+        "description": {% if metaobject.description %}"{{ metaobject.description | escape }}"{% else %}null{% endif %},
+        "heading": {% if metaobject.heading %}{{ metaobject.heading | json }}{% else %}null{% endif %},
+        "name": {% if metaobject.name %}"{{ metaobject.name | escape }}"{% else %}null{% endif %},
+        "hero_image": {% if metaobject.hero_image %}{{ metaobject.hero_image | image_url | json }}{% else %}null{% endif %},
+        "featured_product": {% if metaobject.featured_product %}{{ metaobject.featured_product | image_url | json }}{% else %}null{% endif %},
+        "icon": {% if metaobject.icon %}{{ metaobject.icon | image_url | json }}{% else %}null{% endif %}
+      }{% if forloop.last == false %},{% endif %}
+    {% endfor %}
+  ]
+</script>
+
+{% assign list_menu = section.settings.meta_object %}
+
+<ul class="section-menu__quicklinks section-menu__quicklinks--pc">
+  {%- for menu in list_menu -%}
+    {% assign menu_name = menu.name %}
+    {% assign menu_data = menu_name | downcase | replace: ' ', '-' %}
+    <li data-id="{{ menu_data }}">
+      <a href="#{{ menu_data }}">{{ menu_name }}</a>
+    </li>
+  {%- endfor -%}
+</ul>
+<div class="section-menu__quicklinks section-menu__quicklinks--sp">
+  <div class="swiper mySwiper">
+    <ul class="swiper-wrapper">
+      {%- for menu in list_menu -%}
+        {% assign menu_name = menu.name %}
+        {% assign menu_data = menu_name | downcase | replace: ' ', '-' %}
+        <li class="swiper-slide" data-id="{{ menu_data }}">
+          <a href="#{{ menu_data }}">{{ menu_name }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</div>
+
+<script src="{{ 'section-custom-menu.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'swiper-bundle.min.js' | asset_url }}" defer="defer"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    var swiper = new Swiper('.mySwiper', {
+      slidesPerView: 3,
+      spaceBetween: 10,
+      pagination: false,
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Menu Professionals",
+  "tag": "section",
+  "class": "section section-menu",
+  "settings": [
+    {
+      "label": "Menu",
+      "type": "metaobject_list",
+      "id": "meta_object",
+      "metaobject_type": "professionals"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "presets": [
+    {
+      "name": "Section Menu Professionals"
+    }
+  ]
+}
+{% endschema %}

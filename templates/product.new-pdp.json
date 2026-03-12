@@ -1,0 +1,1518 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "subheading_option": "none",
+            "text_size": 9,
+            "padding_bottom": 12
+          }
+        },
+        "star_review_UqRBbj": {
+          "type": "star_review",
+          "settings": {}
+        },
+        "description_QkyFza": {
+          "type": "description",
+          "settings": {
+            "show_read_more": true,
+            "short_description": true,
+            "padding_bottom": 0
+          }
+        },
+        "ingredients_4tyRGd": {
+          "type": "ingredients",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "disabled": true,
+          "settings": {
+            "padding_bottom": 16
+          }
+        },
+        "variant_product_yek8V3": {
+          "type": "variant_product",
+          "settings": {
+            "variant_picker_label_display": "flavors_only",
+            "list_product_3": "{{ metaobjects.products[\"zero-sugar-plus-8-count\"].products.value }}",
+            "list_product_2": "{{ metaobjects.products[\"zero-sugar-plus-16-count\"].products.value }}",
+            "list_product_1": [],
+            "list_product_4": []
+          }
+        },
+        "variants": {
+          "type": "variants",
+          "disabled": true,
+          "settings": {
+            "info_page": "",
+            "size_chart_style": "text",
+            "subscriptions_enable_selectors": false,
+            "padding_bottom": 16
+          }
+        },
+        "recharge_subscriptions_subscription_widget_ggkWHD": {
+          "type": "shopify://apps/recharge-subscriptions/blocks/subscription-widget/371eed76-0b44-4869-9813-730372ea378e",
+          "settings": {
+            "product": "{{ product }}"
+          }
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "show_quantity": false,
+            "show_payment_button": false,
+            "show_gift_card_recipient": true,
+            "amazon_variant": "default",
+            "padding_bottom": 20
+          }
+        },
+        "icon_WbkBB4": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "icon-recycle",
+            "image": "shopify://shop_images/Package.png",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "title": "Free shipping on orders $25+",
+            "text_size": 3,
+            "width": "half",
+            "padding_bottom": 16
+          }
+        },
+        "icon_jPRAhD": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "icon-award",
+            "image": "shopify://shop_images/SealCheck.png",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "title": "100% Money-back guarantee",
+            "text_size": 3,
+            "width": "half",
+            "padding_bottom": 16
+          }
+        },
+        "pickup": {
+          "type": "pickup",
+          "disabled": true,
+          "settings": {
+            "padding_bottom": 32
+          }
+        },
+        "upsell_Uny3tN": {
+          "type": "upsell",
+          "disabled": true,
+          "settings": {
+            "upsell_product": "",
+            "upsell_product_list": [
+              "zero-passion-fruit-8-32"
+            ],
+            "show_avaialable_upsell_only": false,
+            "bg_color": "",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "star_review_UqRBbj",
+        "description_QkyFza",
+        "ingredients_4tyRGd",
+        "price",
+        "variant_product_yek8V3",
+        "variants",
+        "recharge_subscriptions_subscription_widget_ggkWHD",
+        "buttons",
+        "icon_WbkBB4",
+        "icon_jPRAhD",
+        "pickup",
+        "upsell_Uny3tN"
+      ],
+      "settings": {
+        "product_sticky_enable": true,
+        "variant_image_scroll": true,
+        "image_layout": "thumbnails",
+        "image_size": "normal",
+        "show_cart_bar": true,
+        "enable_zoom": true,
+        "enable_video_looping": false,
+        "badge_width": 100,
+        "badge_width_mobile": 60,
+        "badge_align": "position--top-left",
+        "mobile_image_style": "thumbs",
+        "padding_top": 44,
+        "padding_bottom": 30
+      }
+    },
+    "section_accordion_group_d4kUPg": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "question_EyiyXE": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Product Description",
+            "content": "{{ product.description }}",
+            "show_icon": true,
+            "icon_name": "icon-droplet",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_KUQq6L": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Nutrition and Ingredients",
+            "content": "<p>{{ product.metafields.custom.ingredients_text | metafield_tag }}</p>",
+            "show_icon": true,
+            "icon_name": "icon-info-empty",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "accordion_where_to_buy_dfW6h9": {
+          "type": "accordionWhereToBuy",
+          "settings": {
+            "title": "Where To Buy",
+            "show_icon": true,
+            "icon_name": "icon-location",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5
+          }
+        },
+        "accordion_link_CmxUaW": {
+          "type": "accordionLink",
+          "settings": {
+            "title": "100% Money-back Guarantee",
+            "button_url": "",
+            "show_icon": true,
+            "icon_name": "icon-smile",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5
+          }
+        },
+        "accordion_link_NYhyVz": {
+          "type": "accordionLink",
+          "settings": {
+            "title": "Free Shipping on Orders $25+",
+            "button_url": "",
+            "show_icon": true,
+            "icon_name": "icon-box",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5
+          }
+        }
+      },
+      "block_order": [
+        "question_EyiyXE",
+        "question_KUQq6L",
+        "accordion_where_to_buy_dfW6h9",
+        "accordion_link_CmxUaW",
+        "accordion_link_NYhyVz"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 3,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "section_columns_7JKfTb": {
+      "type": "section-columns",
+      "blocks": {
+        "image_68htPW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZSP_RTB_Faster-Absorbing_500x500_Static_2025_1.png",
+            "image_aspect_ratio": 0.9,
+            "mobile_image_aspect_ratio": 0.9,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 1,
+            "text": "",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_cdrGTX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZSP_RTB_3X_500x500_Static_2025_1.png",
+            "image_aspect_ratio": 0.9,
+            "mobile_image_aspect_ratio": 0.9,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_dhjTdU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ZSP_RTB_15-Vitamins-Nutrients_500x500_Static_2025_1.png",
+            "image_aspect_ratio": 0.9,
+            "mobile_image_aspect_ratio": 0.9,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_68htPW",
+        "image_cdrGTX",
+        "image_dhjTdU"
+      ],
+      "settings": {
+        "class": "icons_row",
+        "max_width": 1300,
+        "title": "",
+        "heading_size": 5,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "#eaeef1",
+        "color": "",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "layout_mobile": "3"
+      }
+    },
+    "section_hero_ykq9iR": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_dieFbk": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Doctor-Developed &amp; Award winning",
+            "heading_size": 9
+          }
+        },
+        "text_TpkafR": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "description": "DripDrop isn't your typical rehydration it's a groundbreaking innovation developed by a \n humanitarian doctor who recognized the crucial role flavor  plays in life-saving hydration",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "button_rkp7bR": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_text": "trusted by professionals",
+            "link": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_dieFbk",
+        "text_TpkafR",
+        "button_rkp7bR"
+      ],
+      "custom_css": [
+        ".section-image-banner .hero__images {display: flex;}",
+        "@media screen and (max-width: 768px) {.section-image-banner .hero__wrapper {padding: 0; }}"
+      ],
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/Website-ZSP_Comparison_2025_Desktop_v2.jpg",
+        "link": "",
+        "mobile_height": "image-height--mobile",
+        "mobile_image": "shopify://shop_images/Website-ZSP_Comparison_2025_Mobile_v2.jpg",
+        "flex_align_desktop": "align--middle-left-desktop",
+        "flex_align_mobile": "align--middle-left-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "rgba(0,0,0,0)",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 32
+      }
+    },
+    "175745548859235124": {
+      "type": "apps",
+      "blocks": {
+        "okendo_reviews_carousel_f7ABPH": {
+          "type": "shopify://apps/okendo/blocks/reviews-carousel/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "show_heading": true,
+            "heading": "What Our Customers Say",
+            "badge_link": "",
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "okendo_reviews_carousel_f7ABPH"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "1757455503f990a220": {
+      "type": "apps",
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "section_double_UtVfHR": {
+      "type": "section-double",
+      "blocks": {
+        "text_pJFfVz": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Doctor-Developed</h2><p>Developed by Eduardo Dolhun, a disaster relief doctor, while on humanitarian aid missions where IV therapy was not available.</p><h2>Award-winning</h2><p>Our precise formula was such a breakthrough, it earned Dr. Dolhun a Mayo Clinic Humanitarian Award.</p><h2>Trusted by the pros</h2><p>The go-to rehydration for medical professionals, elite athletes, firefighters, the U.S. military, and weekend warriors alike.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "text_pJFfVz"
+      ],
+      "settings": {
+        "class": "",
+        "layout": "is-reversed",
+        "height": "five-fifty-height-hero",
+        "mobile_height": "image-height--mobile",
+        "width": "wrapper--full-padded",
+        "video": "shopify://files/videos/hughes-brothers_1x1.mp4",
+        "enable_loop": true,
+        "enable_controls": true,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_hero_MQNnep": {
+      "type": "section-hero",
+      "custom_css": [
+        ".section-image-banner .hero__images {display: flex;}",
+        "@media screen and (max-width: 768px) {.section-image-banner .hero__wrapper {padding: 0; }}"
+      ],
+      "name": "Image banner",
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/Amazon_ZSP_BTF-3-WWMOM_vFINAL_1.jpg",
+        "link": "",
+        "mobile_height": "image-height--mobile",
+        "mobile_image": "shopify://shop_images/ZSP_Specs_Mobile.png",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#ffffff",
+        "show_placeholder": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "no_list_KzVPPQ": {
+      "type": "no-list",
+      "blocks": {
+        "subheading_3bpRiA": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "The No List",
+            "text_size": 8,
+            "padding_bottom": 50
+          }
+        },
+        "image_6H8Tgn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/gluten-free.png",
+            "image_width": 160,
+            "padding_bottom": 0
+          }
+        },
+        "image_8gcnD9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/non-gmo.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        },
+        "image_MhDjp8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/vegan.png",
+            "image_width": 140,
+            "padding_bottom": 0
+          }
+        },
+        "image_h6KTPw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dairy-free.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        },
+        "image_EmfN6F": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/soy-free.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        },
+        "image_zjjUbB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/u.png",
+            "image_width": 120,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "subheading_3bpRiA",
+        "image_6H8Tgn",
+        "image_8gcnD9",
+        "image_MhDjp8",
+        "image_h6KTPw",
+        "image_EmfN6F",
+        "image_zjjUbB"
+      ],
+      "disabled": true,
+      "settings": {
+        "width": "wrapper",
+        "align_text": "text-center",
+        "heading_step_1": "",
+        "text_step_1": "",
+        "heading_step_2": "",
+        "text_step_2": "",
+        "heading_step_3": "",
+        "text_step_3": "",
+        "heading_step_4": "",
+        "text_step_4": "",
+        "heading_step_5": "",
+        "text_step_5": "",
+        "image": "shopify://shop_images/ZSP_Specs_Desktop.png",
+        "image_mobile": "shopify://shop_images/drug-mobile.png",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#00263d",
+        "color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_PVXemP": {
+      "type": "section-columns",
+      "blocks": {
+        "image_wgRztX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_963.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "excercise",
+            "button_url": "https://www.dripdrop.com/uses/individual/exercise",
+            "button_type": "btn--primary",
+            "button_size": "btn--small",
+            "button_style": "btn--text",
+            "show_arrow": true
+          }
+        },
+        "image_EqiL67": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "heat",
+            "button_url": "https://www.dripdrop.com/uses/individual/heat",
+            "button_type": "btn--primary",
+            "button_size": "btn--small",
+            "button_style": "btn--text",
+            "show_arrow": true
+          }
+        },
+        "image_YtHabm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "wellness",
+            "button_url": "https://www.dripdrop.com/uses/individual/wellness",
+            "button_type": "btn--primary",
+            "button_size": "btn--small",
+            "button_style": "btn--text",
+            "show_arrow": true
+          }
+        },
+        "image_cV9CLN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/4.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "travel",
+            "button_url": "https://www.dripdrop.com/uses/individual/travel",
+            "button_type": "btn--primary",
+            "button_size": "btn--small",
+            "button_style": "btn--text",
+            "show_arrow": true
+          }
+        },
+        "image_T37X6U": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "sleep",
+            "button_url": "https://www.dripdrop.com/uses/individual/sleep",
+            "button_type": "btn--primary",
+            "button_size": "btn--small",
+            "button_style": "btn--text",
+            "show_arrow": true
+          }
+        },
+        "image_QeyDFp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/6.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "performance",
+            "button_url": "https://www.dripdrop.com/uses/individual/performance",
+            "button_type": "btn--primary",
+            "button_size": "btn--small",
+            "button_style": "btn--text",
+            "show_arrow": true
+          }
+        }
+      },
+      "block_order": [
+        "image_wgRztX",
+        "image_EqiL67",
+        "image_YtHabm",
+        "image_cV9CLN",
+        "image_T37X6U",
+        "image_QeyDFp"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "class": "hydration",
+        "max_width": 1680,
+        "title": "",
+        "heading_size": 5,
+        "layout": "grid",
+        "grid": 6,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "#ffffff",
+        "color": "",
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "layout_mobile": "3"
+      }
+    },
+    "section_rich_text_Cgw4rh": {
+      "type": "section-rich-text",
+      "blocks": {
+        "buttons_3QtzGQ": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "dripdrop use cases",
+            "button_url": "shopify://pages/hydration-for-seniors",
+            "button_type": "btn--primary",
+            "button_size": "btn--small",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 12
+          }
+        }
+      },
+      "block_order": [
+        "buttons_3QtzGQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_tab_collections_89CaK4": {
+      "type": "section-tab-collections",
+      "blocks": {
+        "collection_7JcUQj": {
+          "type": "collection",
+          "settings": {
+            "title": "First collection",
+            "featured_collection": "dripdrop",
+            "show_image": false,
+            "align_with_product_images": false,
+            "show_pricing": false,
+            "badge_width": 100,
+            "badge_width_mobile": 60,
+            "badge_align": "position--top-left",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "description": "",
+            "color": "#ffffff",
+            "link_text": "View products",
+            "link": "",
+            "button_type": "btn--white",
+            "button_size": "",
+            "button_style": "btn--outline",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_7JcUQj"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Also available in original formula",
+        "heading_size": 9,
+        "text": "",
+        "text_size": 3,
+        "layout": "stacked",
+        "show_product_count": false,
+        "tab_size": 8,
+        "layout_desktop": "slider",
+        "layout_mobile": "slider",
+        "product_limit": 6,
+        "slider_columns": 4,
+        "grid": 4,
+        "rows": 3,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "section_columns_izCKjK": {
+      "type": "section-columns",
+      "blocks": {
+        "image_YVd9Fg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5c968ff89d55c9d3d35fa3f5ea829fa1.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "1.Mix one stick with8 oz of water",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_taKJFb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/e1b42da6b5c775442026811d607af1b9.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "2.Shake or stir",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_m439mV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/def70600b1295951f6041a75951832a6.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "3.Drink up",
+            "heading_size": 4,
+            "text": "",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_YVd9Fg",
+        "image_taKJFb",
+        "image_m439mV"
+      ],
+      "disabled": true,
+      "settings": {
+        "class": "user_manual",
+        "max_width": 1300,
+        "title": "<p>Rip, Hydrate, Repeat</p>",
+        "heading_size": 9,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 32,
+        "padding_bottom": 33,
+        "layout_mobile": "3"
+      }
+    },
+    "section_ingredients_information_QigUYx": {
+      "type": "section-ingredients-information",
+      "disabled": true,
+      "settings": {
+        "title": "Ingredients Information",
+        "btn_text": "view full nutrition fact",
+        "btn_url": "",
+        "image": "shopify://shop_images/67a819500bd449b96439e8062152b242.png",
+        "list_title": "The No List",
+        "image_1": "shopify://shop_images/Group_5161.png",
+        "image_2": "shopify://shop_images/Group_5161_1.png",
+        "image_3": "shopify://shop_images/Group_5161_2.png",
+        "image_4": "shopify://shop_images/Group_5161_3.png",
+        "image_5": "shopify://shop_images/Group_5161_4.png",
+        "image_6": "shopify://shop_images/Group_5161_5.png",
+        "padding_top": 100,
+        "padding_bottom": 60
+      }
+    },
+    "section_rich_text_7kRFCF": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_NrDgyU": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Frequently Asked Q",
+            "text_size": 9,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_NrDgyU"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "section_reviews_nDH7jP": {
+      "type": "section-reviews",
+      "blocks": {
+        "review_JyqkiB": {
+          "type": "review",
+          "settings": {
+            "title": "Scott P.",
+            "subheading": "Verified Buyer",
+            "review_text": "“Helps you recover faster. So much better than any sports drink I’ve ever tried, worth every penny.”",
+            "review_url": ""
+          }
+        },
+        "review_bqNXq9": {
+          "type": "review",
+          "settings": {
+            "title": "Anthony M.",
+            "subheading": "Verified Buyer",
+            "review_text": "\"Won’t use anything else. Excellent for replenishing those minerals your body loses during exercise.\"",
+            "review_url": ""
+          }
+        },
+        "review_gMFUpd": {
+          "type": "review",
+          "settings": {
+            "title": "Chad S.",
+            "subheading": "Verified Buyer",
+            "review_text": "\"Better flavor, better hydration. I've tried a lot of hydration products, this one outperforms them all.\"",
+            "review_url": ""
+          }
+        },
+        "review_9tR7PH": {
+          "type": "review",
+          "settings": {
+            "title": "Chad S.",
+            "subheading": "Verified Buyer",
+            "review_text": "\"Better flavor, better hydration. I've tried a lot of hydration products, this one outperforms them all.\"",
+            "review_url": ""
+          }
+        },
+        "review_xTbig8": {
+          "type": "review",
+          "settings": {
+            "title": "Example Customer",
+            "subheading": "Verified Buyer",
+            "review_text": "\"Better flavor, better hydration. I've tried a lot of hydration products, this one outperforms them all.\"",
+            "review_url": ""
+          }
+        },
+        "review_tme3Tt": {
+          "type": "review",
+          "settings": {
+            "title": "Example Customer",
+            "subheading": "Industry Expert",
+            "review_text": "Use this text to showcase a review from one of your customers. A great review is honest and speaks to the concerns of your customers.",
+            "review_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_JyqkiB",
+        "review_bqNXq9",
+        "review_gMFUpd",
+        "review_9tR7PH",
+        "review_xTbig8",
+        "review_tme3Tt"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "show_featured_image": false,
+        "show_author_icon": true,
+        "show_rating": true,
+        "image_aspect_ratio": 1,
+        "show_quotation_marks": false,
+        "text_align": "text-left",
+        "text_size": 4,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "card_bg_color": "#f2f6f7",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "related": {
+      "type": "related",
+      "blocks": {
+        "related": {
+          "type": "related",
+          "settings": {
+            "product_recommendations_heading": "Try our Sugarless Options",
+            "limit": 4
+          }
+        }
+      },
+      "block_order": [
+        "related"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_tabs": true,
+        "heading_alignment": "text-center",
+        "heading_size": 9,
+        "layout_mobile": "slider",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 22,
+        "padding_bottom": 33
+      }
+    },
+    "section_double_HjWfhf": {
+      "type": "section-double",
+      "blocks": {
+        "text_Gtjkgr": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>On a Mission</strong></h2><p>Last year, we hit a major milestone, with over 10 million servings donated over the last decade, to those in need across the globe. In 2025, we are excited to continue our efforts, with support from you and our core impact partners, by setting a donation goal of over 3 million servings.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 40
+          }
+        },
+        "buttons_xBLCeH": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "See our impact",
+            "button_url": "shopify://pages/our-mission",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "text_Gtjkgr",
+        "buttons_xBLCeH"
+      ],
+      "settings": {
+        "class": "",
+        "layout": "is-reversed",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/feelgood.png",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-center",
+        "reverse_blocks": true,
+        "bg_color": "",
+        "color": "",
+        "show_placeholder": true,
+        "padding_top": 26,
+        "padding_bottom": 26
+      }
+    },
+    "section_accordion_group_rLC3en": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "text_RGg3Qx": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>How to Prepare DripDrop</h2><p>For best results, each stick is formulated to be mixed with approximately 16 oz of water. Shake or stir well, and enjoy!</p>"
+          }
+        },
+        "question_WLa4GB": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is DripDrop Zero Sugar Plus safe for every day use?",
+            "content": "<p>DripDrop is safe for everyday use, and we recommend following the preparation and usage instructions on the package. Since everyone’s hydration needs are different, we suggest consulting your doctor to determine how many servings are right for you.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_xRizaU": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can DripDrop Zero Sugar Plus be used for all ages?",
+            "content": "<p>DripDrop can be an effective way to support hydration for families, but we recommend speaking with your child’s physician before use to ensure it’s appropriate for their age and individual needs.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_EAQW6D": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Does DripDrop Zero Sugar Plus contain artificial sweeteners or dyes?",
+            "content": "<p>Zero Sugar Plus does not contain artificial sweeteners. Our colors are derived from natural sources, including fruit and vegetable juices, turmeric, spirulina extract, and beta carotene — <strong>never synthetic dyes or FD&C colors (no Red 40).</strong></p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "image_wAxNaq": {
+          "type": "image",
+          "settings": {
+            "image_picker": "shopify://shop_images/howtoplaceholder_596ee035-e555-487b-8650-da57634a152b.png",
+            "show_video": false,
+            "video": "shopify://files/videos/eComm_How-To-Video_1080x1080_Animated_vFINAL (1).mp4",
+            "autoplay": true,
+            "playsinline": true,
+            "loop": true,
+            "muted": true,
+            "controls": true
+          }
+        }
+      },
+      "block_order": [
+        "text_RGg3Qx",
+        "question_WLa4GB",
+        "question_xRizaU",
+        "question_EAQW6D",
+        "image_wAxNaq"
+      ],
+      "custom_css": [
+        "h3 {text-align: left; color: #ffffff;}"
+      ],
+      "settings": {
+        "width": "wrapper",
+        "columns": "1",
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "border_color": "#eaebef",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "title_size": 9,
+        "text_size": 4,
+        "show_featured_image": true
+      }
+    },
+    "section_lookbook_kpjc4c": {
+      "type": "section-lookbook",
+      "blocks": {
+        "image_block_PdxMJa": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/1_kirsten.jpg",
+            "text": "@iamkirstenferguson",
+            "link": "https://www.instagram.com/iamkirstenferguson/?hl=en",
+            "product1": "zero-variety-pack-8-32",
+            "position_x1": 50,
+            "position_y1": 50,
+            "product2": "",
+            "position_x2": 50,
+            "position_y2": 50
+          }
+        },
+        "image_block_KCaGQR": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/hughes-bros_opt1_1x1_226bc85d-c27f-471a-a30f-17b3be12dfc2.jpg",
+            "text": "@jackhughes",
+            "link": "https://www.instagram.com/jackhughes/?hl=en",
+            "product1": "bold-variety-pack-8-32",
+            "position_x1": 50,
+            "position_y1": 50,
+            "product2": "",
+            "position_x2": 50,
+            "position_y2": 50
+          }
+        },
+        "image_block_3QEJXH": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/aaron-jones_1x1_b54b170d-3c9e-4caf-8daa-5d70769d0dd7.jpg",
+            "text": "@showtyme_33",
+            "link": "https://www.instagram.com/showtyme_33/?hl=en",
+            "product1": "juicy-variety-pack-8-32",
+            "position_x1": 50,
+            "position_y1": 50,
+            "product2": "",
+            "position_x2": 50,
+            "position_y2": 50
+          }
+        },
+        "image_block_aF3gVa": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/kate-martin_1x1_113f01fa-ab37-49c7-925b-c0637f26a63a.jpg",
+            "text": "@katemartin",
+            "link": "https://www.instagram.com/katemartin/?hl=en",
+            "product1": "bold-variety-pack",
+            "position_x1": 50,
+            "position_y1": 50,
+            "product2": "",
+            "position_x2": 50,
+            "position_y2": 50
+          }
+        }
+      },
+      "block_order": [
+        "image_block_PdxMJa",
+        "image_block_KCaGQR",
+        "image_block_3QEJXH",
+        "image_block_aF3gVa"
+      ],
+      "settings": {
+        "background": "",
+        "title": "DripDrop in Action",
+        "text_size": 8,
+        "subtitle": "Trusted by the best for a reason, perform at your peak with doctor-developed hydration that works faster than water alone.",
+        "subtitle_size": 4,
+        "items_to_show": 3
+      }
+    },
+    "section_accordion_group_yNWEkM": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_iw6WNU": {
+          "type": "heading",
+          "settings": {
+            "title": "Frequently Asked Questions"
+          }
+        },
+        "text_NiaQRT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Have more questions? Visit our <a href=\"/pages/faq\" title=\"DripDrop FAQ\">FAQ page</a> or reach out to us <a href=\"/pages/contact\" title=\"Contact Us\">directly</a>.</p>"
+          }
+        },
+        "question_JkyKc3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What is DripDrop Zero Sugar Plus?",
+            "content": "<p>DripDrop Zero Sugar Plus is a breakthrough formula delivering faster, longer-lasting hydration than water alone.‡ Using the sodium-amino acid co-transport system to accelerate fluid absorption, it delivers an advanced blend of 6 key electrolytes and 15 essential vitamins and nutrients. With no artificial sweeteners, it’s great-tasting and built for clean living.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_bdQ4H3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How is Zero Sugar Plus different from the original DripDrop ORS?",
+            "content": "<p>Zero Sugar Plus is:</p><ul><li>Sugar-free (with no artificial sweetener)</li><li>Provides 15 key vitamins and minerals, including B-complex, Vitamin C, and Zinc</li><li>Designed for 16oz hydration, not 8oz</li><li>Includes an amino acid to accelerate electrolyte absorption</li></ul>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_yaFGHG": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How much water should I mix Zero Sugar Plus with?",
+            "content": "<p>For best results, each stick is formulated to be mixed with approximately 16 oz of water (per 11.2g stick). Please refer to the mixing directions on the back of your specific product packaging, as instruction details may vary by product.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_Riz6rK": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Does it help with immunity?",
+            "content": "<p>Drip Drop Zero Sugar Plus contains Vitamin C and Zinc for added immune support plus 7 B vitamins to promote metabolism.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is it safe to use while intermittent fasting or on the Keto diet?",
+            "content": "<p>With zero sugar and 25 calories per 16 oz serving, DripDrop Zero Sugar Plus can fit into many intermittent fasting and low-carb routines. However, since every individual’s health and nutrition needs are unique, we recommend consulting your physician before making changes to your dietary plan.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_4WXUtY": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can DripDrop Zero Sugar Plus be used for GLP-1 or GLP-1 alternative diet?",
+            "content": "<p>DripDrop Zero Sugar Plus can be a helpful hydration‡ option for those on GLP-1 or GLP-1 alternative regimens, as hydration and electrolyte balance are especially important. That said, it’s always best to consult your doctor regarding any product use alongside prescription treatments or medical protocols.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_EYnbXq": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Can I subscribe to Zero Sugar Plus?",
+            "content": "<p>Yes, you can select Subscribe & Save on our 16 count pouch at checkout for regular deliveries and additional savings.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_HQ6WxE": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Is Zero Sugar Plus available in stores?",
+            "content": "<p>DripDrop Zero Sugar Plus is currently available online at DripDrop.com and Amazon. Retail availability is coming soon — stay tuned for our rollout in stores in 2026.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_JcwFgc": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Will it replace the original DripDrop formula?",
+            "content": "<p>No, our current DripDrop ORS (containing sugar) formula will remain available. Zero Sugar Plus is a new addition for those who prefer sugar-free hydration.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading_iw6WNU",
+        "text_NiaQRT",
+        "question_JkyKc3",
+        "question_bdQ4H3",
+        "question_yaFGHG",
+        "question_Riz6rK",
+        "question-2",
+        "question_4WXUtY",
+        "question_EYnbXq",
+        "question_HQ6WxE",
+        "question_JcwFgc"
+      ],
+      "custom_css": [
+        "h3 {padding-top: 50px;}",
+        ".accordion__text {text-align: center;}"
+      ],
+      "settings": {
+        "width": "wrapper",
+        "columns": "1",
+        "bg_color": "",
+        "color": "",
+        "border_color": "",
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "title_size": 9,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    },
+    "173208733787c53b69": {
+      "type": "apps",
+      "blocks": {
+        "okendo_media_grid_mzAdAK": {
+          "type": "shopify://apps/okendo/blocks/media-grid/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "product": ""
+          }
+        },
+        "okendo_reviews_widget_VJj7zN": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "zero-sugar-plus-variety-pack-2-16-16",
+            "widget_type": "reviews_widget"
+          }
+        }
+      },
+      "block_order": [
+        "okendo_media_grid_mzAdAK",
+        "okendo_reviews_widget_VJj7zN"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "section_rich_text_3bjjXp": {
+      "type": "section-rich-text",
+      "blocks": {
+        "text_3tycU4": {
+          "type": "text",
+          "settings": {
+            "text": "<sup class=\"fn-mark\">‡</sup>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.<br>†3X the sodium electrolytes (660mg, 216mg) per 16oz vs leading sports drink.<br>*Versus DripDrop Zero Sugar",
+            "text_size": 2,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "text_3tycU4"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_accordion_group_d4kUPg",
+    "section_columns_7JKfTb",
+    "section_hero_ykq9iR",
+    "175745548859235124",
+    "1757455503f990a220",
+    "section_double_UtVfHR",
+    "section_hero_MQNnep",
+    "no_list_KzVPPQ",
+    "section_columns_PVXemP",
+    "section_rich_text_Cgw4rh",
+    "section_tab_collections_89CaK4",
+    "section_columns_izCKjK",
+    "section_ingredients_information_QigUYx",
+    "section_rich_text_7kRFCF",
+    "section_reviews_nDH7jP",
+    "related",
+    "section_double_HjWfhf",
+    "section_accordion_group_rLC3en",
+    "section_lookbook_kpjc4c",
+    "section_accordion_group_yNWEkM",
+    "173208733787c53b69",
+    "section_rich_text_3bjjXp"
+  ]
+}

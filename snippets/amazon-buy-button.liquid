@@ -1,0 +1,81 @@
+
+{% liquid
+  assign is_light_variant = false
+  if variant == 'light'
+    assign is_light_variant = true
+  endif
+%}
+
+  <div class="amazon_buy-text{% if is_light_variant %} amazon_buy-text--light{% endif %}">
+    <a href="{{ product.metafields.custom.amazon_product_link }}" target="blank">
+     {% if is_light_variant %}
+      <span>Shop now</span>
+    {% else %}
+      <span>SHOP NOW</span>
+    {% endif %}
+    {% if is_light_variant %}
+<img src="https://cdn.shopify.com/s/files/1/0267/6839/files/available_at_amazon_logo_DARK.png?v=1759275714&w=60&h=29&fit=max&auto=format&auto=compress" width="60" height="29" loading="lazy" alt="Available at Amazon" />
+    {% else %}
+      <img src="https://drip-drop.imgix.net/available_at_amazon_US_EN_logo_stacked_RGB_WHITE.png?w=60&fit=max&auto=format&auto=compress" width="60" height="29" loading="lazy" alt="Available at Amazon" />
+    {% endif %}
+    </a>
+  </div>
+  
+  <style>
+    .amazon_buy-text a span,.amazon_buy-text a img{
+      z-index:7;
+    }
+.amazon_buy-text a {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 25px;
+    min-height: 60px;
+    position: relative;
+    border-radius: 40px;
+    overflow: hidden;
+    color: white;
+    gap: 20px;
+    z-index: 9;
+    width: 100%;
+    display: flex;
+    background: #00a8e1;
+    justify-content: center;
+    align-items: center;
+    transition: background .6s ease-out;
+    transform: translateZ(0);
+}
+ .amazon_buy-text a:before {        
+    content: "";
+    width: 463px;
+    height: 220px;
+    display: block;
+    background-image: url(https://cdn.shopify.com/s/files/1/0267/6839/files/download.svg?v=1738042030);
+    background-size: contain;
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+    transform: translate(-50%, -100%);
+    transition: all .54s ease-out;
+ }
+.amazon_buy-text a:hover {
+    background: #003b5c;
+}
+  .amazon_buy-text a:hover:before {
+    transform: translate(-50%, -55%);
+  }  
+
+  /* Light variant styles */
+.amazon_buy-text--light a {
+    background: white;
+    color: #003b5c;
+}
+.amazon_buy-text--light a:hover {
+    background: white;
+}
+.amazon_buy-text--light a:before {
+    display: none;
+}
+  </style>
+

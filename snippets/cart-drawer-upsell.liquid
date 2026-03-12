@@ -1,0 +1,13 @@
+{%- comment -%}
+  Wrapper snippet to render the cart drawer upsell UI.
+  Usage:
+  {% render 'cart-drawer-upsell', heading: 'Try a New Variety Pack', collection_handle: collection_handle_or_string, max_products: 10, owner_id: some_id %}
+
+  Parameters:
+  - heading: string
+  - collection_handle: string (handle) or pass featured_collection via caller and let content snippet resolve)
+  - max_products: number
+  - owner_id: unique id to scope DOM (block.id or section.id)
+{%- endcomment -%}
+
+{%- render 'cart-drawer-upsell-content', heading: heading, collection_handle: collection_handle, max_products: max_products, owner_id: owner_id -%}

@@ -1,0 +1,1076 @@
+<!-- /sections/section-accordion-group.liquid -->
+{{ 'custom-section-accordion-group.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign bg_color = section.settings.bg_color
+  assign text_color = section.settings.color
+  assign border_color = section.settings.border_color
+  assign columns = section.settings.columns
+  assign animation_anchor = '#AccordionGroup--' | append: section.id
+  assign animation_order = 0
+-%}
+{%- style -%}
+  #AccordionGroup--{{ section.id }} {
+    --PT: {{ section.settings.padding_top }}px;
+    --PB: {{ section.settings.padding_bottom }}px;
+    --accordion-columns: {{ columns }};
+    {%- unless bg_color == 'rgba(0,0,0,0)' or bg_color == blank -%}
+      --bg: {{ bg_color }};
+    {%- endunless -%}
+    {%- unless text_color == 'rgba(0,0,0,0)' or text_color == blank -%}
+      --text: {{ text_color }};
+    {%- endunless -%}
+    {%- unless border_color == 'rgba(0,0,0,0)' or border_color == blank -%}
+      --border: {{ border_color }};
+    {%- endunless -%}
+  }
+{%- endstyle -%}
+
+{%- liquid
+  assign show_featured_image = section.settings.show_featured_image
+-%}
+
+<div id="AccordionGroup--{{ section.id }}" class="accordion-group section-padding">
+  {%- if section.blocks.size > 0 -%}
+    <div
+      class="faq wrapper--full-padded {% if section.settings.show_featured_image %}faq-grid{% endif %}"
+      data-section-id="{{ section.id }}"
+      data-section-type="faq"
+    >
+      <collapsible-elements>
+        <div class="accordion-group__items">
+          {%- for block in section.blocks -%}
+            {%- liquid
+              capture block_style
+                echo 'padding-bottom:' | append: block.settings.padding_bottom | append: 'px;'
+                echo 'padding-top:' | append: block.settings.padding_top | append: 'px;'
+              endcapture
+            -%}
+            {%- liquid
+              assign title = block.settings.title
+              assign content = block.settings.content
+              assign default_open = block.settings.default_open
+              assign text = block.settings.text
+              assign button_text = block.settings.button_text
+            -%}
+            {%- if block.type == 'heading' and title != blank -%}
+              {%- assign animation_order = animation_order | plus: 1 -%}
+              {%- assign title_size = 'heading-size-' | append: section.settings.title_size -%}
+              <h3
+                class="accordion__heading h4 {{ title_size }}"
+                data-aos="hero"
+                data-aos-anchor="{{ animation_anchor }}"
+                data-aos-order="{{ animation_order }}"
+                {{ block.shopify_attributes }}
+              >
+                {{ title }}
+              </h3>
+            {%- endif -%}
+
+            {%- if block.type == 'text' and text != blank -%}
+              {%- assign animation_order = animation_order | plus: 1 -%}
+              {%- assign text_size = 'body-size-' | append: section.settings.text_size -%}
+              <div class="rte accordion__text {{ text_size }}">{{ text }}</div>
+              {%- if block.settings.enable_howto_schema %}
+                <script type="application/ld+json">
+                  {
+                    "@context": "https://schema.org",
+                    "@type": "HowTo",
+                    {% if block.settings.title %}
+                    "name": "{{ block.settings.title }}",
+                    {% endif %}
+                    "step": [
+                      {% if block.settings.step_1_name and block.settings.step_1_text %}
+                      {
+                        "@type": "HowToStep",
+                        "position": 1,
+                        "name": "{{ block.settings.step_1_name }}",
+                        "text": "{{ block.settings.step_1_text }}"
+                      },
+                      {% endif %}
+                      {% if block.settings.step_2_name and block.settings.step_2_text %}
+                      {
+                        "@type": "HowToStep",
+                        "position": 2,
+                        "name": "{{ block.settings.step_2_name }}",
+                        "text": "{{ block.settings.step_2_text }}"
+                      },
+                      {% endif %}
+                      {% if block.settings.step_3_name and block.settings.step_3_text %}
+                      {
+                        "@type": "HowToStep",
+                        "position": 3,
+                        "name": "{{ block.settings.step_3_name }}",
+                        "text": "{{ block.settings.step_3_text }}"
+                      }
+                      {% endif %}
+                    ]
+                  }
+                </script>
+              {%- endif -%}
+            {%- endif -%}
+
+            {%- if button_text != blank -%}
+              {%- liquid
+                assign button_style = block.settings.button_style
+                if button_style == 'btn--text' and block.settings.show_arrow
+                  assign button_style = button_style | append: ' btn--text-no-underline'
+                endif
+              -%}
+
+              <div
+                class="hero__button block-padding"
+                data-aos="hero"
+                data-aos-anchor="{{ animation_anchor }}"
+                data-aos-order="{{ animation_order }}"
+                {{ block.shopify_attributes }}
+                style="{{ block_style }}"
+              >
+                <a
+                  href="{{ block.settings.button_url | default: '#!' }}"
+                  class="btn {{ button_style }} {{ block.settings.button_size }} {{ block.settings.button_type }}"
+                >
+                  <span>{{ button_text }}</span>
+
+                  {%- if block.settings.show_arrow -%}
+                    {%- render 'icon-arrow-right' -%}
+                  {%- endif -%}
+                </a>
+              </div>
+            {%- endif -%}
+
+            {%- if block.type == 'accordionLink' and title != blank -%}
+              {%- if title != blank -%}
+                {%- assign animation_order = animation_order | plus: 1 -%}
+                <details
+                  class="accordion"
+                  {{ block.shopify_attributes }}
+                >
+                  {%- assign heading_size = 'heading-size-' | append: block.settings.heading_size -%}
+                  <summary class="accordion__title h6 {{ heading_size }}">
+                    {%- if block.settings.show_icon -%}
+                      {%- liquid
+                        assign icon_size = block.settings.icon_size
+                        assign icon_color = block.settings.icon_color
+                        assign icon_image = block.settings.icon_image
+                        capture icon_style
+                          echo 'style="'
+                          echo '--icon-size: ' | append: icon_size | append: 'px;'
+                          if icon_color != blank and icon_color != 'rgba(0,0,0,0)'
+                            echo ' --text: ' | append: icon_color | append: ';'
+                          endif
+                          echo '"'
+                        endcapture
+                      -%}
+
+                      <div
+                        class="icon__animated icon__animated--{{ block.id }}{% if icon_image != blank %} icon__animated--image{% endif %}"
+                        {{ icon_style }}
+                      >
+                        {%- liquid
+                          if icon_image
+                            assign icon_width = icon_size
+                            assign icon_width_retina = icon_width | times: 2
+                            assign icon_sizes = icon_width | append: 'px'
+                            assign icon_widths = icon_width | append: ', ' | append: icon_width_retina
+
+                            render 'image', image: icon_image, width: icon_width_retina, sizes: icon_sizes, widths: icon_widths
+                          else
+                            render 'animated-icon', filename: block.settings.icon_name
+                          endif
+                        -%}
+                      </div>
+                    {%- endif -%}
+                    {%- if block.settings.button_url != blank -%}
+                      <a
+                        href="{{ block.settings.button_url | default: '#!' }}"
+                      >
+                    {% endif %}
+                    {{ title }}
+                    {%- if block.settings.button_url != blank -%}
+                      </a>
+                    {% endif %}
+                  </summary>
+                </details>
+              {%- endif -%}
+            {%- endif -%}
+
+            {%- if block.type == 'accordionWhereToBuy' and title != blank -%}
+              {%- if title != blank -%}
+                {%- assign animation_order = animation_order | plus: 1 -%}
+                <details
+                  class="accordion"
+                  {{ block.shopify_attributes }}
+                >
+                  {%- assign heading_size = 'heading-size-' | append: block.settings.heading_size -%}
+                  <summary class="accordion__title h6 {{ heading_size }}" style="cursor:pointer;">
+                    {%- if block.settings.show_icon -%}
+                      {%- liquid
+                        assign icon_size = block.settings.icon_size
+                        assign icon_color = block.settings.icon_color
+                        assign icon_image = block.settings.icon_image
+                        capture icon_style
+                          echo 'style="'
+                          echo '--icon-size: ' | append: icon_size | append: 'px;'
+                          if icon_color != blank and icon_color != 'rgba(0,0,0,0)'
+                            echo ' --text: ' | append: icon_color | append: ';'
+                          endif
+                          echo '"'
+                        endcapture
+                      -%}
+
+                      <div
+                        class="icon__animated icon__animated--{{ block.id }}{% if icon_image != blank %} icon__animated--image{% endif %}"
+                        {{ icon_style }}
+                      >
+                        {%- liquid
+                          if icon_image
+                            assign icon_width = icon_size
+                            assign icon_width_retina = icon_width | times: 2
+                            assign icon_sizes = icon_width | append: 'px'
+                            assign icon_widths = icon_width | append: ', ' | append: icon_width_retina
+
+                            render 'image', image: icon_image, width: icon_width_retina, sizes: icon_sizes, widths: icon_widths
+                          else
+                            render 'animated-icon', filename: block.settings.icon_name
+                          endif
+                        -%}
+                      </div>
+                    {%- endif -%}
+                    <div class="ps-widget" ps-sku="{{ product.variants[0].sku }}"></div>
+                  </summary>
+                </details>
+              {%- endif -%}
+            {%- endif -%}
+
+            {%- if block.type == 'question' and title != blank and content != blank -%}
+              {%- if title != blank -%}
+                {%- assign animation_order = animation_order | plus: 1 -%}
+                <details
+                  class="accordion"
+                  data-collapsible
+                  {% if default_open %}
+                    open="true"
+                  {% endif %}
+                  {{ block.shopify_attributes }}
+                >
+                  {%- assign heading_size = 'heading-size-' | append: block.settings.heading_size -%}
+                  <summary class="accordion__title h6 {{ heading_size }}" data-collapsible-trigger>
+                    {%- if block.settings.show_icon -%}
+                      {%- liquid
+                        assign icon_size = block.settings.icon_size
+                        assign icon_color = block.settings.icon_color
+                        assign icon_image = block.settings.icon_image
+                        capture icon_style
+                          echo 'style="'
+                          echo '--icon-size: ' | append: icon_size | append: 'px;'
+                          if icon_color != blank and icon_color != 'rgba(0,0,0,0)'
+                            echo ' --text: ' | append: icon_color | append: ';'
+                          endif
+                          echo '"'
+                        endcapture
+                      -%}
+
+                      <div
+                        class="icon__animated icon__animated--{{ block.id }}{% if icon_image != blank %} icon__animated--image{% endif %}"
+                        {{ icon_style }}
+                      >
+                        {%- liquid
+                          if icon_image
+                            assign icon_width = icon_size
+                            assign icon_width_retina = icon_width | times: 2
+                            assign icon_sizes = icon_width | append: 'px'
+                            assign icon_widths = icon_width | append: ', ' | append: icon_width_retina
+
+                            render 'image', image: icon_image, width: icon_width_retina, sizes: icon_sizes, widths: icon_widths
+                          else
+                            render 'animated-icon', filename: block.settings.icon_name
+                          endif
+                        -%}
+                      </div>
+                    {%- endif -%}
+
+                    {{ title }}
+
+                    {% render 'icon-accordion-plus' %}
+                    {% render 'icon-accordion-minus' %}
+                  </summary>
+                  {%- assign font_size_class = 'body-size-' | append: block.settings.text_size -%}
+                  <div
+                    class="accordion__body rte"
+                    {% if default_open != blank %}
+                      style="height: auto;"
+                    {% endif %}
+                    data-collapsible-body
+                  >
+                    <div class="accordion__content {{ font_size_class }}" data-collapsible-content>
+                      {{ content | replace: '‡', '<sup class="fn-mark">‡</sup>' }}
+                    </div>
+                  </div>
+                </details>
+              {%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </collapsible-elements>
+
+      {%- if show_featured_image -%}
+        <div class="accordion__image">
+          {%- for block in section.blocks -%}
+            {%- liquid
+              assign image_picker = block.settings.image_picker
+              assign image_alt = block.settings.image_picker.alt | default: 'Image alt'
+            -%}
+            {%- if block.type == 'image' and image_picker != blank -%}
+              <div class="accordion__thumnail">
+                {% if block.settings.show_video and block.settings.video %}
+                  <div class="video-block">
+                    <video
+                      class="w-full max-w-3xl rounded shadow-lg js-lazy-video"
+                      {% if block.settings.loop %}loop{% endif %}
+                      {% if block.settings.muted %}muted{% endif %}
+                      {% if block.settings.controls %}controls{% endif %}
+                      {% if block.settings.playsinline %}playsinline{% endif %}
+                      preload="none"
+                      loading="lazy"
+                      data-autoplay="{{ block.settings.autoplay }}"
+                      poster="{{ block.settings.video.preview_image | image_url }}"
+                    >
+                      {% for source in block.settings.video.sources %}
+                        <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                      {% endfor %}
+                    </video>
+                  </div>
+                {% else %}
+                  {%- render 'image', image: image_picker, sizes: '(min-width: 750px) 50vw, calc(100vw - 32px)', alt: image_alt -%}
+                {% endif %}
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+  const lazyVideos = document.querySelectorAll("video.js-lazy-video");
+
+  if ("IntersectionObserver" in window) {
+    let observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          let video = entry.target;
+
+          video.querySelectorAll("source").forEach(source => {
+            if (source.dataset.src) {
+              source.src = source.dataset.src;
+            }
+          });
+
+          video.load();
+
+          if (video.dataset.autoplay === "true") {
+            video.play().catch(err => {
+              console.log("Autoplay is prevented:", err);
+            });
+          }
+
+          observer.unobserve(video);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    lazyVideos.forEach(video => observer.observe(video));
+  }
+});
+</script>
+{% if section.settings.enable_faq_schema and template.name == 'product' %}
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {%- for block in section.blocks -%}
+            {%- liquid
+              assign title = block.settings.title
+              assign content = block.settings.content | strip_html
+            -%}
+            {%- if block.type == 'question' and title != blank and content != blank -%}
+              {
+                "@type": "Question",
+                "name": "{{ title }}",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "{{ content }}"
+                }
+              }{% unless forloop.last %},{% endunless %} 
+            {%- endif -%}
+          {%- endfor -%}
+        ]
+      }
+  </script>
+{% endif %}
+{% schema %}
+{
+  "name": "Accordion group",
+  "settings": [
+    {
+      "type": "select",
+      "id": "width",
+      "label": "Width",
+      "default": "wrapper--narrow",
+      "options": [
+        { "value": "wrapper", "label": "Normal" },
+        { "value": "wrapper--narrow", "label": "Narrow" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "columns",
+      "label": "Columns",
+      "default": "1",
+      "options": [
+        { "value": "1", "label": "One" },
+        { "value": "2", "label": "Two" }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background"
+    },
+    {
+      "type": "color",
+      "id": "color",
+      "label": "Text"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 50
+    },
+    {
+      "type":  "range",
+      "id":    "title_size",
+      "label": "Title size",
+      "min": 1,
+      "max": 15,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type":  "range",
+      "id":    "text_size",
+      "label": "Text size",
+      "min": 1,
+      "max": 15,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "checkbox",
+      "id": "show_featured_image",
+      "label": "Show featured media",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_faq_schema",
+      "label": "Enable FAQ schema (only for PDP)",
+      "default": false
+    },
+  ],
+  "blocks": [
+    {
+      "name": "Heading",
+      "type": "heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "FAQ"
+        }
+      ]
+    },
+    {
+      "name": "Text",
+      "type": "text",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>FQA description</p>"
+        },
+        {
+          "type": "header",
+          "content": "For How to schema"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_howto_schema",
+          "label": "Enable How To schema",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "header",
+          "content": "Step 1"
+        },
+        {
+           "type": "text",
+          "id": "step_1_name",
+          "label": "Name"
+        },
+        {
+           "type": "text",
+          "id": "step_1_text",
+          "label": "Text"
+        },
+        {
+          "type": "header",
+          "content": "Step 2"
+        },
+        {
+           "type": "text",
+          "id": "step_2_name",
+          "label": "Name"
+        },
+        {
+           "type": "text",
+          "id": "step_2_text",
+          "label": "Text"
+        },
+        {
+          "type": "header",
+          "content": "Step 3"
+        },
+        {
+           "type": "text",
+          "id": "step_3_name",
+          "label": "Name"
+        },
+        {
+           "type": "text",
+          "id": "step_3_text",
+          "label": "Text"
+        }
+      ]
+    },
+    {
+      "type": "buttons",
+      "name": "Button",
+      "settings": [
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Text",
+          "default": "Learn more"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": "Link"
+        },
+        {
+          "type": "select",
+          "id": "button_type",
+          "label": "Color",
+          "default": "btn--primary",
+          "options": [
+            {"value": "btn--primary", "label": "Primary"},
+            {"value": "btn--secondary", "label": "Secondary"},
+            {"value": "btn--white", "label": "White"},
+            {"value": "btn--black", "label": "Black"}
+          ]
+        },
+        {
+          "type": "select",
+          "id": "button_size",
+          "label": "Size",
+          "default": "",
+          "options": [
+            { "label": "Small", "value": "btn--small" },
+            { "label": "Medium", "value": "" },
+            { "label": "Large", "value": "btn--large" }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": "Style",
+          "default": "btn--solid",
+          "options": [
+            { "label": "Solid", "value": "btn--solid" },
+            { "label": "Outline", "value": "btn--outline" },
+            { "label": "Text", "value": "btn--text" }
+          ]
+        },
+        {
+          "type": "checkbox",
+          "id": "show_arrow",
+          "label": "Show arrow",
+          "default": false
+        },
+        {
+          "type": "header",
+          "content": "Block spacing"
+        },
+        {
+          "type": "range",
+          "id": "padding_top",
+          "min": 0,
+          "max": 50,
+          "step": 2,
+          "unit": "px",
+          "label": "Padding top",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom",
+          "min": 0,
+          "max": 50,
+          "step": 2,
+          "unit": "px",
+          "label": "Padding bottom",
+          "default": 16
+        }
+      ]
+    },
+    {
+      "type": "accordionLink",
+      "name": "Accordion Link",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "info": "Block will not be visible if left empty.",
+          "default": "Link Text"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "info": "Block will not link if left empty.",
+          "label": "Link"
+        },
+        {
+          "type": "header",
+          "content": "Icon"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_icon",
+          "label": "Show icon",
+          "default": false
+        },
+        {
+          "type": "select",
+          "id": "icon_name",
+          "label": "Icon",
+          "default": "icon-award",
+          "options": [
+            { "label": "Award", "value": "icon-award" },
+            { "label": "Box", "value": "icon-box" },
+            { "label": "Chat", "value": "icon-chat" },
+            { "label": "Cloud", "value": "icon-cloud" },
+            { "label": "Diameter", "value": "icon-diameter" },
+            { "label": "Discount", "value": "icon-discount" },
+            { "label": "Donation", "value": "icon-donation" },
+            { "label": "Droplet", "value": "icon-droplet" },
+            { "label": "Info", "value": "icon-info-empty" },
+            { "label": "Email", "value": "icon-email" },
+            { "label": "Fast shipment", "value": "icon-fast-shipment" },
+            { "label": "Flare", "value": "icon-flare" },
+            { "label": "Flower", "value": "icon-flower" },
+            { "label": "Gift", "value": "icon-gift" },
+            { "label": "Green shipment", "value": "icon-green-shipment" },
+            { "label": "Heart", "value": "icon-heart" },
+            { "label": "Leaf", "value": "icon-leaf" },
+            { "label": "Lightning", "value": "icon-lightning" },
+            { "label": "Location", "value": "icon-location" },
+            { "label": "Mail", "value": "icon-mail" },
+            { "label": "Notes", "value": "icon-notes" },
+            { "label": "Pants", "value": "icon-pants" },
+            { "label": "Peace", "value": "icon-peace" },
+            { "label": "Pin", "value": "icon-pin" },
+            { "label": "Planet", "value": "icon-planet" },
+            { "label": "Phone", "value": "icon-phone" },
+            { "label": "Recycle", "value": "icon-recycle" },
+            { "label": "Ruler", "value": "icon-ruler" },
+            { "label": "Shield", "value": "icon-shield" },
+            { "label": "Smile", "value": "icon-smile" },
+            { "label": "Star", "value": "icon-star" },
+            { "label": "Tree", "value": "icon-tree" },
+            { "label": "Trophy", "value": "icon-trophy" },
+            { "label": "Truck", "value": "icon-truck" },
+            { "label": "Vegan", "value": "icon-vegan" },
+            { "label": "Wash", "value": "icon-wash" },
+            { "label": "Washing machine", "value": "icon-washing-machine" }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_image",
+          "label": "Alternative icon/image"
+        },
+        {
+          "type": "range",
+          "id": "icon_size",
+          "label": "Size",
+          "unit": "px",
+          "min": 20,
+          "max": 80,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "color",
+          "id": "icon_color",
+          "label": "Icon color",
+          "default": "#545454"
+        },
+        {
+          "type":  "range",
+          "id":    "heading_size",
+          "label": "Heading size",
+          "min": 1,
+          "max": 15,
+          "step": 1,
+          "default": 5
+        },
+      ]
+    },
+    {
+      "type": "accordionWhereToBuy",
+      "name": "Accordion Where To Buy",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "info": "Block will not be visible if left empty.",
+          "default": "Where To Buy"
+        },
+        {
+          "type": "header",
+          "content": "Icon"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_icon",
+          "label": "Show icon",
+          "default": false
+        },
+        {
+          "type": "select",
+          "id": "icon_name",
+          "label": "Icon",
+          "default": "icon-award",
+          "options": [
+            { "label": "Award", "value": "icon-award" },
+            { "label": "Box", "value": "icon-box" },
+            { "label": "Chat", "value": "icon-chat" },
+            { "label": "Cloud", "value": "icon-cloud" },
+            { "label": "Diameter", "value": "icon-diameter" },
+            { "label": "Discount", "value": "icon-discount" },
+            { "label": "Donation", "value": "icon-donation" },
+            { "label": "Droplet", "value": "icon-droplet" },
+            { "label": "Info", "value": "icon-info-empty" },
+            { "label": "Email", "value": "icon-email" },
+            { "label": "Fast shipment", "value": "icon-fast-shipment" },
+            { "label": "Flare", "value": "icon-flare" },
+            { "label": "Flower", "value": "icon-flower" },
+            { "label": "Gift", "value": "icon-gift" },
+            { "label": "Green shipment", "value": "icon-green-shipment" },
+            { "label": "Heart", "value": "icon-heart" },
+            { "label": "Leaf", "value": "icon-leaf" },
+            { "label": "Lightning", "value": "icon-lightning" },
+            { "label": "Location", "value": "icon-location" },
+            { "label": "Mail", "value": "icon-mail" },
+            { "label": "Notes", "value": "icon-notes" },
+            { "label": "Pants", "value": "icon-pants" },
+            { "label": "Peace", "value": "icon-peace" },
+            { "label": "Pin", "value": "icon-pin" },
+            { "label": "Planet", "value": "icon-planet" },
+            { "label": "Phone", "value": "icon-phone" },
+            { "label": "Recycle", "value": "icon-recycle" },
+            { "label": "Ruler", "value": "icon-ruler" },
+            { "label": "Shield", "value": "icon-shield" },
+            { "label": "Smile", "value": "icon-smile" },
+            { "label": "Star", "value": "icon-star" },
+            { "label": "Tree", "value": "icon-tree" },
+            { "label": "Trophy", "value": "icon-trophy" },
+            { "label": "Truck", "value": "icon-truck" },
+            { "label": "Vegan", "value": "icon-vegan" },
+            { "label": "Wash", "value": "icon-wash" },
+            { "label": "Washing machine", "value": "icon-washing-machine" }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_image",
+          "label": "Alternative icon/image"
+        },
+        {
+          "type": "range",
+          "id": "icon_size",
+          "label": "Size",
+          "unit": "px",
+          "min": 20,
+          "max": 80,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "color",
+          "id": "icon_color",
+          "label": "Icon color",
+          "default": "#545454"
+        },
+        {
+          "type":  "range",
+          "id":    "heading_size",
+          "label": "Heading size",
+          "min": 1,
+          "max": 15,
+          "step": 1,
+          "default": 5
+        },
+      ]
+    },
+    {
+      "name": "Question",
+      "type": "question",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "default_open",
+          "label": "Open by default",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Question",
+          "info": "Block will not be visible if left empty.",
+          "default": "Frequently asked question"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Answer",
+          "default": "<p>Share details about your shipping policies, item returns, or customer service.<\/p>"
+        },
+        {
+          "type": "header",
+          "content": "Icon"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_icon",
+          "label": "Show icon",
+          "default": false
+        },
+        {
+          "type": "select",
+          "id": "icon_name",
+          "label": "Icon",
+          "default": "icon-award",
+          "options": [
+            { "label": "Award", "value": "icon-award" },
+            { "label": "Box", "value": "icon-box" },
+            { "label": "Chat", "value": "icon-chat" },
+            { "label": "Cloud", "value": "icon-cloud" },
+            { "label": "Diameter", "value": "icon-diameter" },
+            { "label": "Discount", "value": "icon-discount" },
+            { "label": "Donation", "value": "icon-donation" },
+            { "label": "Droplet", "value": "icon-droplet" },
+            { "label": "Info", "value": "icon-info-empty" },
+            { "label": "Email", "value": "icon-email" },
+            { "label": "Fast shipment", "value": "icon-fast-shipment" },
+            { "label": "Flare", "value": "icon-flare" },
+            { "label": "Flower", "value": "icon-flower" },
+            { "label": "Gift", "value": "icon-gift" },
+            { "label": "Green shipment", "value": "icon-green-shipment" },
+            { "label": "Heart", "value": "icon-heart" },
+            { "label": "Leaf", "value": "icon-leaf" },
+            { "label": "Lightning", "value": "icon-lightning" },
+            { "label": "Location", "value": "icon-location" },
+            { "label": "Mail", "value": "icon-mail" },
+            { "label": "Notes", "value": "icon-notes" },
+            { "label": "Pants", "value": "icon-pants" },
+            { "label": "Peace", "value": "icon-peace" },
+            { "label": "Pin", "value": "icon-pin" },
+            { "label": "Planet", "value": "icon-planet" },
+            { "label": "Phone", "value": "icon-phone" },
+            { "label": "Recycle", "value": "icon-recycle" },
+            { "label": "Ruler", "value": "icon-ruler" },
+            { "label": "Shield", "value": "icon-shield" },
+            { "label": "Smile", "value": "icon-smile" },
+            { "label": "Star", "value": "icon-star" },
+            { "label": "Tree", "value": "icon-tree" },
+            { "label": "Trophy", "value": "icon-trophy" },
+            { "label": "Truck", "value": "icon-truck" },
+            { "label": "Vegan", "value": "icon-vegan" },
+            { "label": "Wash", "value": "icon-wash" },
+            { "label": "Washing machine", "value": "icon-washing-machine" }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_image",
+          "label": "Alternative icon/image"
+        },
+        {
+          "type": "range",
+          "id": "icon_size",
+          "label": "Size",
+          "unit": "px",
+          "min": 20,
+          "max": 80,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "color",
+          "id": "icon_color",
+          "label": "Icon color",
+          "default": "#545454"
+        },
+        {
+          "type":  "range",
+          "id":    "heading_size",
+          "label": "Heading size",
+          "min": 1,
+          "max": 15,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type":  "range",
+          "id":    "text_size",
+          "label": "Text size",
+          "min": 1,
+          "max": 15,
+          "step": 1,
+          "default": 4
+        },
+      ]
+    },
+    {
+      "name": "Media",
+      "type": "image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image_picker",
+          "label": "Image"
+        },
+        {
+          "type": "header",
+          "content": "Video"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_video",
+          "label": "Shows video"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "type": "checkbox",
+          "id": "autoplay",
+          "label": "Autoplay",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "playsinline",
+          "label": "Plays inline",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "loop",
+          "label": "Loop",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "muted",
+          "label": "Muted",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "controls",
+          "label": "Show Controls",
+          "default": true
+        }
+      ]
+    },
+
+  ],
+  "presets": [
+    {
+      "name": "Accordion group",
+      "blocks": [
+        {
+          "type": "heading"
+        },
+        {
+          "type": "question"
+        },
+        {
+          "type": "question"
+        },
+        {
+          "type": "question"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "aside", "custom.pre_footer", "footer"]
+  }
+}
+{% endschema %}

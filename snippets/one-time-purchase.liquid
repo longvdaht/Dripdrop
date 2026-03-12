@@ -1,0 +1,37 @@
+<div
+  class="shopify-block shopify-app-block recharge-subscription-widget"
+  style="margin-top: 32px;"
+>
+  <div id="RechargeWidget_7152804593769" data-v-app="">
+    <div class="rc-widget" data-v-ec7f103a="">
+      <div class="rc-template__radio flex w-full items-center justify-center" data-v-283da5f2="" data-v-ec7f103a="">
+        <label
+          class="rc-radio rc-radio--active onetime-radio px-3 py-2 flex w-full items-center justify-center gap-3"
+          for="rc-radio2"
+          data-v-3d41861e=""
+          data-v-283da5f2=""
+          style="gap:12px; margin:0px;"
+          ><input
+            id="rc-radio2"
+            class="rc-radio__input m-0"
+            type="radio"
+            name="purchaseOption"
+            value="onetime"
+            data-v-3d41861e=""
+            style="margin:0px;"
+            checked
+          >
+          <span class="rc-radio__label" data-v-3d41861e=""
+            >One - time Purchase
+            <span>
+              {%- if product.selected_or_first_available_variant.compare_at_price -%}
+                <span class="old__price">{{- product.selected_or_first_available_variant.compare_at_price | money -}}</span>
+              {%- endif -%}
+              {{- product.selected_or_first_available_variant.price | money }}
+            </span>
+          </span>
+        </label>
+      </div>
+    </div>
+  </div>
+</div>

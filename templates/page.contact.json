@@ -1,0 +1,303 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "Contact Us for General Wholesale/Bulk Requests",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "#f7f7f7",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_columns_GFYakL": {
+      "type": "section-columns",
+      "blocks": {
+        "image_gpePEW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Jobsite.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Job Site Safety",
+            "heading_size": 4,
+            "text": "<p>Keep your whole team hydrated and ready for their next shift.</p><p><a href=\"mailto:industrial@dripdrop.com\" target=\"_blank\">industrial@dripdrop.com</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_XAKUWw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/military.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Military",
+            "heading_size": 4,
+            "text": "<p>Place a bulk order in affiliation with the military or a government agency.</p><p><a href=\"mailto:military@dripdrop.com\" target=\"_blank\">military@dripdrop.com</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_XaMRxQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Male-Football-Watermelon.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Sports",
+            "heading_size": 4,
+            "text": "<p>Bulk purchasing options for your professional, collegiate or high school program</p><p><a href=\"mailto:sport@dripdrop.com\" target=\"_blank\">sport@dripdrop.com</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_RHgDQ7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/first-responder.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Firefighters",
+            "heading_size": 4,
+            "text": "<p>Keep your whole team hydrated and ready for their next shift.</p><p><a href=\"mailto:fire@dripdrop.com\" target=\"_blank\">fire@dripdrop.com</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_RVjrYm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Arisman-IMG_7557-1.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Independent Wholesale",
+            "heading_size": 4,
+            "text": "<p>Bulk purchasing options for independent retailers and small businesses.<br/><br/><a href=\"mailto:bulksales@dripdrop.com\" title=\"mailto:bulksales@dripdrop.com\">bulksales@dripdrop.com</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_8fbmfP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/MONDAY_3_2.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Medical",
+            "heading_size": 4,
+            "text": "<p>Keep your whole team hydrated and ready for their next shift.</p><p><a href=\"mailto:medical@dripdrop.com\" target=\"_blank\">medical@dripdrop.com</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_gpePEW",
+        "image_XAKUWw",
+        "image_XaMRxQ",
+        "image_RHgDQ7",
+        "image_RVjrYm",
+        "image_8fbmfP"
+      ],
+      "settings": {
+        "class": "",
+        "max_width": 1300,
+        "title": "<h1>General Wholesale and Bulk Requests</h1><h1></h1><p>We’re proud to partner with a diverse range of organizations that rely on DripDrop for effective, doctor-developed dehydration relief. DripDrop offers bulk purchasing and wholesale programs for qualified partners across a variety of industries. If you believe your organization is a fit, our team will connect with you through the appropriate channel listed below.</p><p>If you’ve reached this page via the QR code on our shipment box—welcome! You’re in the right place. Please find the full list of nutrition and ingredients information about your sample pack flavor(s) available for download: </p><p><a href=\"https://cdn.shopify.com/s/files/1/0267/6839/files/1668987625_Professional-Toolkit_21g-9g_Ingredients_6-03-25-WEB.pdf?v=1751315721\" target=\"_blank\" title=\"Nutrition & Ingredients Information\">Nutrition & Ingredients Information</a></p><p>Contact us for additional information tailored to your industry with key product details, flavor options, and relevant studies to support your needs. We look forward to partnering with you.<br/><br/></p><h4><strong>What’s Included in Our Wholesale Program:</strong></h4><ul><li>Competitive volume pricing</li><li>Flexible ordering & shipping solutions</li><li>Flavor variety options</li><li>Support from our dedicated B2B team</li></ul><h4><strong>Ready to Get Started?</strong></h4><p>Reach out through your designated industry email listed below, and a DripDrop representative will be in touch to discuss your specific needs and provide a tailored quote. We're here to help keep your teams hydrated and operating at their best.</p><p>Not finding your industry? Use our general contact form at the bottom of the page.<br/><br/></p>",
+        "heading_size": 9,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "layout_mobile": "2"
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "blocks": {
+        "form_heading_jd6nnQ": {
+          "type": "formHeading",
+          "settings": {
+            "title": "Not finding the right place for your request? Send a general inquiry below."
+          }
+        },
+        "Name": {
+          "type": "text",
+          "settings": {
+            "title": "Full Name",
+            "required": false
+          }
+        },
+        "Email": {
+          "type": "email",
+          "settings": {
+            "title": "Email",
+            "required": true
+          }
+        },
+        "Message": {
+          "type": "body",
+          "settings": {
+            "title": "Message",
+            "required": true
+          }
+        }
+      },
+      "block_order": [
+        "form_heading_jd6nnQ",
+        "Name",
+        "Email",
+        "Message"
+      ],
+      "custom_css": [
+        ".custom-form__block.custom-form__block--heading.aos-animate {text-align: center;}"
+      ],
+      "settings": {
+        "title": "General Inquiries",
+        "terms": true,
+        "width": "wrapper",
+        "bg_color": "#eaeef1",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "faq": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "title": "FAQ"
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "question-1",
+        "question-2",
+        "question-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#fafafa",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 3,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_columns_GFYakL",
+    "contact",
+    "faq"
+  ]
+}

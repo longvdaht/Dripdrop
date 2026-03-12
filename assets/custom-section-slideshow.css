@@ -1,0 +1,114 @@
+.slideshow .flickity-page-dots {
+  padding: 0 10px 54px;
+  width: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.slideshow .flickity-page-dot {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: #fff;
+}
+
+.slideshow [data-dots="line"] .flickity-page-dot {
+  opacity: 0.2;
+}
+
+.slideshow [data-dots="line"] .flickity-page-dot.is-selected {
+  opacity: 1;
+}
+
+.slideshow button.flickity-button.flickity-prev-next-button {
+  display: none;
+}
+
+.slideshow .image__fill img {
+  object-fit: contain;
+}
+
+.slideshow .hero__title {
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 80px;
+  text-align: left;
+  margin: 0;
+  white-space: pre-line;
+}
+
+.slideshow .hero__description {
+  font-size: 24px;
+  font-weight: 450;
+  line-height: 30.36px;
+  text-align: left;
+  margin: 0 0 48px;
+  white-space: pre-line;
+}
+
+.slideshow .hero__content__wrapper a {
+  min-width: 232px;
+  min-height: 60px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 25.3px;
+  text-align: center;
+}
+
+.slideshow .hero__content {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.slideshow .hero__button-group .hero__button,
+.slideshow .hero__button-group {
+  margin: 0;
+}
+@media only screen and (max-width: 1299px) {
+  .slideshow .hero__title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50.6px;
+    text-align: left;
+  }
+
+  .slideshow .hero__description {
+    font-size: 16px;
+    font-weight: 450;
+    line-height: 20.24px;
+    text-align: left;
+    margin: 0 0 24px;
+  }
+}
+
+@media only screen and (max-width: 989px) {
+  .slideshow .hero__title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 50.6px;
+    text-align: center;
+  }
+
+  .slideshow .hero__description {
+    font-size: 16px;
+    font-weight: 450;
+    line-height: 20.24px;
+    text-align: center;
+    margin: 0 0 24px;
+  }
+
+  .slideshow .hero__content {
+    padding-top: 34px;
+    padding-bottom: 34px;
+  }
+
+  .slideshow .flickity-page-dots {
+    display: none;
+  }
+}

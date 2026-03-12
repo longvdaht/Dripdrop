@@ -1,0 +1,103 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "footer-0": {
+          "type": "newsletter",
+          "settings": {
+            "enable_klaviyo": true,
+            "title": "Join our newsletter and get 20% off",
+            "text": "<p>Sign up for exclusive offers & the latest news from the DripDrop.</p>",
+            "show_name": false,
+            "button_text": "Send",
+            "show_arrow": true,
+            "terms": false,
+            "button_type": "btn--black",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_social_links": true,
+            "column_width": 40
+          }
+        },
+        "footer-1": {
+          "type": "linklist",
+          "settings": {
+            "linklist": "footer-shop",
+            "title": "Shop",
+            "column_width": 20,
+            "enable_accordion": true
+          }
+        },
+        "linklist_7n6ijb": {
+          "type": "linklist",
+          "settings": {
+            "linklist": "footer-support",
+            "title": "Support",
+            "column_width": 20,
+            "enable_accordion": true
+          }
+        },
+        "linklist_YgNyLy": {
+          "type": "linklist",
+          "settings": {
+            "linklist": "footer-company",
+            "title": "Company",
+            "column_width": 20,
+            "enable_accordion": true
+          }
+        }
+      },
+      "block_order": [
+        "footer-0",
+        "footer-1",
+        "linklist_7n6ijb",
+        "linklist_YgNyLy"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 749px) {.section-padding {padding-top: 32px; padding-bottom: 12px; }}"
+      ],
+      "settings": {
+        "logo": "{{ shop.brand.logo }}",
+        "logo_image_width": 150,
+        "border_color": "#212121",
+        "padding_top": 71,
+        "padding_bottom": 35
+      }
+    },
+    "supporting-menu": {
+      "type": "section-supporting-menu",
+      "custom_css": [
+        "@media only screen and (max-width: 749px) {.section-padding {padding-top: 12px; padding-bottom: 32px; }}"
+      ],
+      "settings": {
+        "linklist": "supporting-menu-footer",
+        "supporting_copyright_top": "A Public Benefit Company",
+        "supporting_copyright_mid": "©2025 Drip Drop Hydration Inc. All rights reserved.",
+        "supporting_copyright_bottom": "<p><a href=\"/pages/copyright\" target=\"_blank\" title=\"Copyright & Trademark\">Copyright and trademark statements.</a></p>",
+        "footer_payment_enable": false,
+        "show_locale_selector": true,
+        "show_country_selector": true,
+        "show_country_name": false,
+        "show_country_flag": true,
+        "padding_top": 35,
+        "padding_bottom": 74
+      }
+    }
+  },
+  "order": [
+    "footer",
+    "supporting-menu"
+  ]
+}

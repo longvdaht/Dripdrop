@@ -1,0 +1,428 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_rich_text_Eb66dR": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_NXHUNV": {
+          "type": "heading",
+          "settings": {
+            "title": "DripDrop x Fastenal Employee Show Giveaway",
+            "text_size": 9,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_NXHUNV"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 10
+      }
+    },
+    "section_rich_text_WHJjGF": {
+      "type": "section-rich-text",
+      "blocks": {
+        "text_E3itmq": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Apply by July 22 for your chance to receive a donation of two cases of DripDrop electrolyte drink mix for your volunteer fire department. A total of 1,000 departments will be selected. Only one application from each department will be accepted. Your department must be located in the U.S. and at least one member of the department must be an active member of the National Volunteer Fire Council (NVFC).",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        },
+        "text_t6Gb3G": {
+          "type": "text",
+          "settings": {
+            "text": "View <a href=\"https://cdn.shopify.com/s/files/1/0267/6839/files/DripDrop_Fastenal_Employee_Show_Giveaway_Official_Rules_2025.pdf?v=1763572528\">Official Rules</a> Here.",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "text_E3itmq",
+        "text_t6Gb3G"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 10,
+        "padding_bottom": 16
+      }
+    },
+    "section_custom_code_9a3rLM": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<iframe src=\"https://docs.google.com/forms/d/e/1FAIpQLScWbHMEIATKrN2Fh018Sbrq6hUOxLIp03MuXOzT87kqNgiGQw/viewform?embedded=true\" width=\"640\" height=\"1476\" frameborder=\"0\" marginheight=\"0\" marginwidth=\"0\">Loading…</iframe>",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_QLdq3J": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_kYUdYQ": {
+          "type": "heading",
+          "settings": {
+            "title": "Why DripDrop Matters for Job Site Safety",
+            "text_size": 9,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_kYUdYQ"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_text_row_wrWEKh": {
+      "type": "section-text-row",
+      "blocks": {
+        "icon_XxyAM4": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-shield",
+            "icon_size": 0,
+            "icon_color": "#05c3dd",
+            "title": "30%",
+            "heading_size": 15,
+            "text": "<p>Fluid depletion of just 5% can reduce your physical capacity by as much as 30%.</p>",
+            "text_size": 4
+          }
+        },
+        "icon_bT3pwG": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-trophy",
+            "icon_size": 0,
+            "icon_color": "#545454",
+            "title": "75%",
+            "heading_size": 15,
+            "text": "<p>75% of Americans are chronically dehydrated, meaning many workers are already dehydrated when they start work.</p>",
+            "text_size": 4
+          }
+        },
+        "icon_pQJyEP": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-chat",
+            "icon_size": 0,
+            "icon_color": "#545454",
+            "title": "13x",
+            "heading_size": 15,
+            "text": "<p>Construction workers in the U.S. are 13X more likely to die from a heat-related illness compared to workers in other industries.</p>",
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "icon_XxyAM4",
+        "icon_bT3pwG",
+        "icon_pQJyEP"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 1400px) {.grid {gap: 80px; }}",
+        ".column__heading {margin-bottom: 12px; color: #05c3dd;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 5,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "icon_alignment": "icon--top",
+        "align_columns": "flex-align-top",
+        "width": "wrapper",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "layout_mobile": "slider"
+      }
+    },
+    "section_divider_HhECTW": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full",
+        "border_color": "#eaebef",
+        "bg_color": "#eaebef",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_hxaEeL": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_G87VXT": {
+          "type": "heading",
+          "settings": {
+            "title": "REVIEWS FROM THE FIELD",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_G87VXT"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "padding_top": 20,
+        "padding_bottom": 8
+      }
+    },
+    "section_reviews_QkcgFE": {
+      "type": "section-reviews",
+      "blocks": {
+        "review_mU98e3": {
+          "type": "review",
+          "settings": {
+            "title": "",
+            "subheading": "Susan",
+            "review_text": "\"I'm a union steelworker and it gets ridiculously hot where I work. I drink this before, during, and after so I stay hydrated and it's amazing. Tastes better and works faster than other drinks I've tried.\"",
+            "featured_image": "shopify://shop_images/JobSite_Carousel_2_1.jpg",
+            "review_url": ""
+          }
+        },
+        "review_RNr6Cz": {
+          "type": "review",
+          "settings": {
+            "title": "",
+            "subheading": "Keith",
+            "review_text": "\"I do commercial refrigeration in 115 degree temperatures. DripDrop does a great job when you start feeling the effects of dehydration. It works quickly so you can keep concentrating on the job. I highly recommend this to anyone looking for a great product to stay hydrated and prevent heat related injuries\"",
+            "featured_image": "shopify://shop_images/JobSite_Carousel_2_1.jpg",
+            "review_url": ""
+          }
+        },
+        "review_GqmWB7": {
+          "type": "review",
+          "settings": {
+            "title": "",
+            "subheading": "Robert",
+            "review_text": "\"I work with a lot of dust and heavy equipment. Even wearing a mask doesn't stop the job from drying me out. DripDrop is better than any sports drink on the shelf. And definitely better than getting hooked to an IV.\"",
+            "featured_image": "shopify://shop_images/JobSite_Carousel_2_1.jpg",
+            "review_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_mU98e3",
+        "review_RNr6Cz",
+        "review_GqmWB7"
+      ],
+      "settings": {
+        "show_featured_image": false,
+        "show_author_icon": true,
+        "show_rating": true,
+        "image_aspect_ratio": 1.3,
+        "show_quotation_marks": false,
+        "text_align": "text-left",
+        "text_size": 5,
+        "bg_color": "#003b5c",
+        "color": "",
+        "card_bg_color": "#ebf3f4",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_accordion_group_Y7mT9e": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading_FhUyPN": {
+          "type": "heading",
+          "settings": {
+            "title": "The DripDrop Difference"
+          }
+        },
+        "question_hbUEJ9": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Must Have Sodium",
+            "content": "<p>When it comes to dehydration, not all electrolytes are created equal. Sodium is key electrolyte necessary to pull fluids and other electrolytes into your bloodstream. But sodium has a tough time getting through the small intestine on its own. It needs a little glucose to speed absorption.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_mmyeqh": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "A Little Glucose",
+            "content": "<p>Pairing sodium with a little glucose helps fluids and electrolytes pass rapidly from your intestines into your bloodstream via the sodium-glucose cotransport system. With the right ratio of sodium and glucose, water absorption can increase by 2-3x into your body.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_3UBiAJ": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Low Osmolarity",
+            "content": "<p>DripDrop keep the particles in our solution (i.e. osmolarity) low. Why? For optimal efficacy and speed. Fewer particles equals speedier absorption, so you can feel better faster.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question_YcGDjB": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Unmatchable Flavor",
+            "content": "<p>Making a rehydration solution that works this well taste this good isn't easy. Without compromising efficacy, DripDrop provides great-tasting dehydration relief.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#003b5c",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "image_MEPPib": {
+          "type": "image",
+          "settings": {
+            "image_picker": "shopify://shop_images/Gotta_Have_My_Drip_MattChoi_POM_2024_ChristopherKim_IMG20.png",
+            "show_video": false,
+            "video": "shopify://files/videos/fernando-title_split_1x1_captioned_1.mp4",
+            "autoplay": false,
+            "playsinline": false,
+            "loop": false,
+            "muted": false,
+            "controls": true
+          }
+        },
+        "buttons_WG7hcJ": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Learn More",
+            "button_url": "shopify://pages/how-it-works",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_top": 40,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_FhUyPN",
+        "question_hbUEJ9",
+        "question_mmyeqh",
+        "question_3UBiAJ",
+        "question_YcGDjB",
+        "image_MEPPib",
+        "buttons_WG7hcJ"
+      ],
+      "custom_css": [
+        "a.btn {min-width: 395px;}",
+        "@media only screen and (max-width: 749px) {a.btn {min-width: 100%; }}"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "border_color": "#eaebef",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 9,
+        "text_size": 3,
+        "show_featured_image": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_rich_text_Eb66dR",
+    "section_rich_text_WHJjGF",
+    "section_custom_code_9a3rLM",
+    "section_rich_text_QLdq3J",
+    "section_text_row_wrWEKh",
+    "section_divider_HhECTW",
+    "section_rich_text_hxaEeL",
+    "section_reviews_QkcgFE",
+    "section_accordion_group_Y7mT9e"
+  ]
+}

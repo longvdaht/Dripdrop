@@ -1,0 +1,319 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 12,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-center",
+        "width": "wrapper",
+        "bg_color": "#f7f7f7",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "contact": {
+      "type": "contact-form",
+      "blocks": {
+        "form_heading_U7pmNM": {
+          "type": "formHeading",
+          "settings": {
+            "title": "Have a question, comment or concern? We want to hear from you and we are here to help."
+          }
+        },
+        "Name": {
+          "type": "text",
+          "settings": {
+            "title": "Full Name",
+            "required": false
+          }
+        },
+        "Email": {
+          "type": "email",
+          "settings": {
+            "title": "Email",
+            "required": true
+          }
+        },
+        "Message": {
+          "type": "body",
+          "settings": {
+            "title": "Message",
+            "required": true
+          }
+        }
+      },
+      "block_order": [
+        "form_heading_U7pmNM",
+        "Name",
+        "Email",
+        "Message"
+      ],
+      "settings": {
+        "title": "General Inquiries",
+        "terms": true,
+        "width": "wrapper",
+        "bg_color": "#eaeef1",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_rich_text_fBbYJP": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_yF6Hb7": {
+          "type": "heading",
+          "settings": {
+            "title": "Looking for Something Else?",
+            "text_size": 5,
+            "padding_bottom": 16
+          }
+        },
+        "text_LjmycA": {
+          "type": "text",
+          "settings": {
+            "text": "If you're here about wholesale orders, influencer collaborations, sampling programs, or donation opportunities, we've got dedicated forms listed below to help route your request faster.",
+            "text_size": 3,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_yF6Hb7",
+        "text_LjmycA"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_GFYakL": {
+      "type": "section-columns",
+      "blocks": {
+        "image_XaMRxQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/donation-request.png",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Donation Form",
+            "heading_size": 4,
+            "text": "<p>Looking for a donation? Please fill out the form below.</p><p><a href=\"https://forms.gle/cAymWDzEoGcFsTBu7\" target=\"_blank\">Apply Here</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_M7fPBr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/tips-for-staying-hydrated-in-summer-heat.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "NIL Athlete Form",
+            "heading_size": 4,
+            "text": "<p>Athletes wanting to work with DripDrop? Please fill out the form below.</p><p><a href=\"https://docs.google.com/forms/d/e/1FAIpQLScRJUkUicUXvgHQRaa3dmsPVEAH5lTzcwQtjqwLdSv_9shJSQ/viewform\" target=\"_blank\" title=\"https://docs.google.com/forms/d/e/1FAIpQLScRJUkUicUXvgHQRaa3dmsPVEAH5lTzcwQtjqwLdSv_9shJSQ/viewform\">Apply Here</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_gpePEW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/social-content-partnership.png",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Social & Content Partnership",
+            "heading_size": 4,
+            "text": "<p>Interested in content creation with DripDrop? Please fill out the form below.</p><p><a href=\"https://drink.dripdrop.com/partner\" target=\"_blank\" title=\"Apply Here\">Apply Here</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_XAKUWw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/brand-sampling-partnerships.png",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Brand Partnership & Sampling",
+            "heading_size": 4,
+            "text": "<p>Interested in partnering with DripDrop? Please fill out the form below.</p><p><a href=\"https://forms.gle/TuDZPQDfhfD1RK5m6\" target=\"_blank\">Apply Here</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_JdfjjH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/DSC5432.png",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Wholesale/Bulk Purchasing",
+            "heading_size": 4,
+            "text": "<p>Looking to place a bulk order? Click below for general requests.</p><p><a href=\"/pages/wholesale-contact\" title=\"Wholesale Contact\">Learn More</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_XaMRxQ",
+        "image_M7fPBr",
+        "image_gpePEW",
+        "image_XAKUWw",
+        "image_JdfjjH"
+      ],
+      "settings": {
+        "class": "",
+        "max_width": 1300,
+        "title": "",
+        "heading_size": 9,
+        "layout": "grid",
+        "grid": 5,
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "layout_mobile": "slider"
+      }
+    },
+    "faq": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "title": "FAQ"
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "question-1",
+        "question-2",
+        "question-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#fafafa",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 3,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "contact",
+    "section_rich_text_fBbYJP",
+    "section_columns_GFYakL",
+    "faq"
+  ]
+}

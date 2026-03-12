@@ -1,0 +1,160 @@
+{% assign sources = product.metafields.custom.ingredients_information.value %}
+{% assign title = product.title | split: 'DripDrop' | last | split: 'Electrolyte Powder' | first %}
+
+{%- style -%}
+  #ingredients_information--{{ section.id }} {
+    --PT: {{ section.settings.padding_top }}px;
+    --PB: {{ section.settings.padding_bottom }}px;
+  }
+{%- endstyle -%}
+<div id="ingredients_information--{{ section.id }}" class="ingredients_information section-padding">
+  <div class="wrapper--full-padded">
+    <div class="ingredients_information-wrapper">
+      <div class="ingredients_information-content">
+        <div class="ingredients_information-badge">{{ title }}</div>
+        <div class="ingredients_information-title">{{ section.settings.title }}</div>
+        <div class="ingredients_information-list">
+          {% for item in sources %}
+            <div class="ingredients_information-item">
+              <collapsible-elements>
+                <details
+                  class="accordion"
+
+                  data-collapsible
+                >
+                  <summary class="accordion__title h6" data-collapsible-trigger>
+                    <img
+                      src="{{ item.thumb.value | image_url: width: 100 }}"
+                      width="27"
+                      height="27"
+                    >
+
+                    {{ item.title }}
+
+                    {%- render 'icon-plus' -%}
+                    {%- render 'icon-minus' -%}
+                  </summary>
+
+                  <div
+                    class="accordion__body rte"
+                    data-collapsible-body
+                  >
+                    <div class="accordion__content" data-collapsible-content>
+                      {{ item.description }}
+                    </div>
+                  </div>
+                </details>
+              </collapsible-elements>
+            </div>
+          {% endfor %}
+        </div>
+        <a class="view__more" href="{{ section.settings.btn_url }}">
+          {{ section.settings.btn_text }}
+
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_4073_7882)">
+            <path d="M3.75 12H20.25" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13.5 5.25L20.25 12L13.5 18.75" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+            <clipPath id="clip0_4073_7882">
+            <rect width="24" height="24" fill="white"/>
+            </clipPath>
+            </defs>
+          </svg>
+        </a>
+      </div>
+      <div class="ingredients_information-image">
+        <img src="{{ section.settings.image |image_url: width:1480 }}" width="690" height="690">
+      </div>
+    </div>
+    <div class="list__image">
+      <div class="title">{{ section.settings.list_title }}</div>
+      <div class="images">
+        <div class="image">
+          <img src="{{ section.settings.image_1 |image_url }}">
+        </div>
+        <div class="image">
+          <img src="{{ section.settings.image_2 |image_url }}">
+        </div>
+        <div class="image">
+          <img src="{{ section.settings.image_3 |image_url }}">
+        </div>
+        <div class="image">
+          <img src="{{ section.settings.image_4 |image_url }}">
+        </div>
+        <div class="image">
+          <img src="{{ section.settings.image_5 |image_url }}">
+        </div>
+        <div class="image">
+          <img src="{{ section.settings.image_6 |image_url }}">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Ingredients Information",
+  "settings": [
+    { "type": "header", "content": "Title" },
+    { "type": "text", "info": "Title", "id": "title", "default": "Ingredients Information", "label": "Title" },
+    {
+      "type": "text",
+      "info": "Button Text",
+      "id": "btn_text",
+      "default": "view full nutrition fact",
+      "label": "Button text"
+    },
+    {
+      "type": "url",
+      "info": "Button URL",
+      "id": "btn_url",
+      "label": "Button url"
+    },
+
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "header", "content": "The No List" },
+    { "type": "text", "id": "list_title", "default": "The No List", "label": "Title" },
+    { "type": "image_picker", "id": "image_1", "label": "Image 1" },
+    { "type": "image_picker", "id": "image_2", "label": "Image 2" },
+    { "type": "image_picker", "id": "image_3", "label": "Image 3" },
+    { "type": "image_picker", "id": "image_4", "label": "Image 4" },
+    { "type": "image_picker", "id": "image_5", "label": "Image 5" },
+    { "type": "image_picker", "id": "image_6", "label": "Image 6" },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 100
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ingredients Information"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "aside", "footer"]
+  }
+}
+{% endschema %}

@@ -1,0 +1,509 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-center",
+        "width": "wrapper",
+        "bg_color": "#f7f7f7",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_hiw9Cc": {
+      "type": "section-double",
+      "blocks": {
+        "heading_FheRwA": {
+          "type": "heading",
+          "settings": {
+            "title": "20% off* for Frontline Workers, Military and Teachers",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_CzpYUg": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a mission-driven company, we support everyday heroes who show up to help others. We've got your back for always having ours.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        },
+        "buttons_hxmXBk": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_text": "Learn more",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 16
+          }
+        },
+        "text_kwAeGX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>*20% off orders $30 or more</p>",
+            "text_size": 2,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_FheRwA",
+        "text_CzpYUg",
+        "buttons_hxmXBk",
+        "text_kwAeGX"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "class": "",
+        "layout": "is-reversed",
+        "height": "screen-height-two-thirds",
+        "mobile_height": "screen-height-two-thirds--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/image5_2.jpg",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_c39QHy": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_cT9rzB": {
+          "type": "heading",
+          "settings": {
+            "title": "20% off for Frontline Workers, Military and Teachers",
+            "text_size": 9,
+            "padding_bottom": 16
+          }
+        },
+        "subheading_gfTaGg": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "As a mission-driven company, we support everyday heroes who show up to help others. We've got your back for always having ours.",
+            "text_size": 5,
+            "padding_bottom": 16
+          }
+        },
+        "text_fB6naP": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "*20% off orders $30 or more",
+            "text_size": 3,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_cT9rzB",
+        "subheading_gfTaGg",
+        "text_fB6naP"
+      ],
+      "disabled": true,
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 36,
+        "padding_bottom": 22
+      }
+    },
+    "section_columns_GFYakL": {
+      "type": "section-columns",
+      "blocks": {
+        "image_gpePEW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Step 1",
+            "heading_size": 6,
+            "text": "<p>Click the \"Get Code\" link below for your profession and verify your eligibility with VerifyPass.</p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_XAKUWw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_9307580d-a404-4e1d-9283-5b0fcac40079.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Step 2",
+            "heading_size": 6,
+            "text": "<p>After verification, you'll receive a one-time discount code to apply at checkout.</p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_XaMRxQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3_48ffd95f-fad9-4d63-b323-971f4b291733.png",
+            "image_aspect_ratio": 1,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Step 3",
+            "heading_size": 6,
+            "text": "<p>For future purchases, just come back to this page and repeat the process.<br/>(Limit 1 code per 24 hours)</p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_gpePEW",
+        "image_XAKUWw",
+        "image_XaMRxQ"
+      ],
+      "custom_css": [
+        ".column__image {margin: 0 auto 24px;}",
+        ".column__heading {margin: 0 0 12px;}",
+        ".column__text p {margin-top: 0;}",
+        ".image-wrapper img,.column__image {width: 60px; height: 60px;}",
+        ".grid__heading-holder {margin: 0 0 40px;}",
+        "@media only screen and (max-width: 989px) {.column__image {margin: 0 auto 12px; } .column__image, .image-wrapper img {width: 50px; height: 50px; } .grid__heading-holder {margin: 0 0 24px; }}",
+        ".grid {gap: 80px;}"
+      ],
+      "settings": {
+        "class": "",
+        "max_width": 1920,
+        "title": "<h2>How to get your discount</h2>",
+        "heading_size": 9,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 18,
+        "padding_bottom": 50,
+        "layout_mobile": "3"
+      }
+    },
+    "section_columns_9qAYnt": {
+      "type": "section-columns",
+      "blocks": {
+        "image_RHgDQ7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dd_discounts_medical.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Medical Professionals",
+            "heading_size": 6,
+            "text": "<p><a href=\"https://verifypass.com/auth/8709fde6f\" target=\"_blank\" title=\"https://verifypass.com/auth/8709fde6f\">Get code</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_RVjrYm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dd_discounts_teacher.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Teachers",
+            "heading_size": 6,
+            "text": "<p><a href=\"https://verifypass.com/auth/28f6c338f\" target=\"_blank\" title=\"https://verifypass.com/auth/28f6c338f\">Get Code</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_8fbmfP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dd_discounts_military.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "Military Discount",
+            "heading_size": 6,
+            "text": "<p><a href=\"https://verifypass.com/auth/92c8d8435\" target=\"_blank\" title=\"https://verifypass.com/auth/92c8d8435\">Get Code</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_PrRGtJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dd_discounts_firefighters.jpg",
+            "image_aspect_ratio": 0.7,
+            "mobile_image_aspect_ratio": 1,
+            "image_shape": "normal",
+            "title": "First Responders",
+            "heading_size": 6,
+            "text": "<p><a href=\"https://verifypass.com/auth/23bd54071\" target=\"_blank\" title=\"https://verifypass.com/auth/23bd54071\">Get Code</a></p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_RHgDQ7",
+        "image_RVjrYm",
+        "image_8fbmfP",
+        "image_PrRGtJ"
+      ],
+      "settings": {
+        "class": "",
+        "max_width": 1920,
+        "title": "<p>This offer is available for:</p>",
+        "heading_size": 5,
+        "layout": "grid",
+        "grid": 4,
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "layout_mobile": "2"
+      }
+    },
+    "section_custom_code_bbHKDD": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<div style=\"width:100%;text-align:center;\"></div> <div style=\"width:100%; margin-top:30px; text-align: center;\"> </li> </ul> </div> <div style=\"width:100%; height:20px; margin-top:30px; font-size:14px; text-align: center; border-top: 1px solid lightgray; border-bottom: 1px solid lightgray; padding-top: 20px;padding-bottom:20px; display: flex; align-items: center; justify-content: center;\"> <a href=\"https://verifypass.com/verification\" style=\"all: unset; cursor:default;\">Identity&nbsp;Verification</a>&nbsp;is&nbsp;powered&nbsp;by&nbsp;<a href=\"https://verifypass.com\" style=\"all: unset; background-image: linear-gradient(45deg,#08aeea 0,#2af598 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;display:inline-block;\"><b>VerifyPass</b></a> </div>",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_hero_GeHBhy": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_QrLAEM": {
+          "type": "heading",
+          "settings": {
+            "title": "Bulk Purchasing Requests",
+            "heading_size": 9
+          }
+        },
+        "text_r7UePB": {
+          "type": "text",
+          "settings": {
+            "description": "Looking to place an order for your hospital or medical facility?",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "button_hNgCw3": {
+          "type": "button",
+          "settings": {
+            "link_text": "contact us",
+            "link": "/contact-us",
+            "button_type": "btn--secondary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": ""
+          }
+        },
+        "text_PFhGbE": {
+          "type": "text",
+          "settings": {
+            "description": "Not finding the right place for your request? <br>Send your general inquiries to <a href=\"mailto:hello@dripdrop.com\"><span>hello@dripdrop.com</span></a>",
+            "text_size": 3,
+            "text_style": "font-body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QrLAEM",
+        "text_r7UePB",
+        "button_hNgCw3",
+        "text_PFhGbE"
+      ],
+      "custom_css": [
+        ".hero__button {margin: 0 0 24px;}",
+        ".hero__button a {min-width: 250px;}",
+        "@media only screen and (min-width: 990px) {.index-hero .hero__content {max-width: 700px; padding: 34px 0; }}",
+        "@media only screen and (max-width: 989px) {.hero__button a {min-width: 100%; }}"
+      ],
+      "settings": {
+        "height": "four-fifty-height-hero",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/Mask_group12.png",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "faq": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "title": "FAQ"
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "Frequently asked question",
+            "content": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": "#545454",
+            "heading_size": 5,
+            "text_size": 4
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "question-1",
+        "question-2",
+        "question-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "width": "wrapper--narrow",
+        "columns": "1",
+        "bg_color": "#fafafa",
+        "color": "",
+        "border_color": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "title_size": 3,
+        "text_size": 3,
+        "show_featured_image": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_double_hiw9Cc",
+    "section_rich_text_c39QHy",
+    "section_columns_GFYakL",
+    "section_columns_9qAYnt",
+    "section_custom_code_bbHKDD",
+    "section_hero_GeHBhy",
+    "faq"
+  ]
+}

@@ -1,0 +1,83 @@
+
+{%- for block in section.blocks -%}
+  {% if block.settings.position_collection == index %}
+    {% if child_count < 1 and image_count < 1 %}
+      <div class="menu__blocks menu-collection desktop">
+        {% assign collection_list = block.settings.collection_list %}
+        <div class="menu-collection__list">
+          {% assign list_handle_collection = '' %}
+          <div class="menu-collection-items">
+            {%- for collection in collection_list-%}
+              {% assign list_handle_collection = list_handle_collection | append: collection.handle |  append: ':' |  append: collection.title %}      
+              {% unless forloop.last %}
+                {% assign list_handle_collection = list_handle_collection | append: ',' %}
+              {% endunless %}
+              <div class="menu-collection-item" data-handle="{{ collection.handle }}">
+                {{ collection.title }}
+                {% render 'icon-caret-right' %}
+              </div>
+            {%- endfor -%}
+
+            {%- for link in linklists[block.settings.menu_collection_block].links -%}
+              {%- assign link_title_lowercase = link.title | downcase | strip_html | escape -%}
+              <a href="{{ link.url }}" class="menu-collection-item non-collection">
+                {{ link.title | strip_html | escape }}
+              </a>
+            {% endfor %}
+
+            {% if block.settings.title_btn_shop_all != blank %}
+              <div class="btn-shop-all">
+                <a href="{{ block.settings.url_btn_shop_all }}">{{ block.settings.title_btn_shop_all }}</a>
+              </div>
+            {% endif %}
+          </div>
+          <div class="menu-collection__product-list">
+            {% assign collectionsObj = list_handle_collection | split: ',' %}
+            {%- for collectionObj in collectionsObj -%}
+              {% assign collection_handle = collectionObj | split: ':' |  first %}
+              {% assign collection_name = collectionObj | split: ':' |  last %}
+              <div class="product-list" data-handle="{{ collection_handle }}" {% unless forloop.first %}style="display: none;"{% endunless %}>
+                <div class="product-list__header">
+                  <h3>{{ collection_name }}</h3>
+                  <a href="/collections/{{ collection_handle }}" class="product-list__shop-all">
+                    Shop All Packs
+                    {% render 'icon-arrow-right-custom' %}
+                  </a>
+                </div>
+                <div class="product-list__items">
+                  {%- for product in collections[collection_handle].products limit: 4 -%}
+                    <div class="product-list__item">
+                      <a href="{{ product.url }}"></a>
+                      <div class="product-list__item--image">
+                        <img src="{{ product.featured_image | image_url: width: 300 }}" width="{{ product.featured_image.width }}" height="{{ product.featured_image.height }}" alt="{{ product.featured_image.alt | default: 'product image' }}">
+
+                        {% assign badgesProduct = product.metafields.custom.badges.value %}
+                        {% for badge in badgesProduct %}
+                          <div 
+                            class="product-list__item--badge" 
+                            style="background-color: {{ badge.background_color }}; color: {{ badge.text_color }};"
+                          >
+                            {{ badge.badge_text }}
+                          </div>
+                        {% endfor %}
+                      </div>
+                      <div class="product-list__item--infomation">
+                        <h4>{{ product.title | strip_html | escape | split: ',' | first }}</h4>
+                        <p>{{ product.title | strip_html | escape | split: ',' | last }}</p>
+                      </div>
+                    </div>
+                  {%- endfor -%}
+                </div>
+              </div>
+            {%- endfor -%}
+          </div>
+        </div>
+      </div>
+    {% else %}
+      <div class="menu-collection__warning">
+        {% render 'icon-warning' %}
+        <span>Cannot display the collection menu here because this menu item already contains a submenu or an image block.</span>
+      </div>
+    {% endif %}
+  {% endif %}
+{%- endfor -%}

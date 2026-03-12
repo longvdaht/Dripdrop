@@ -1,0 +1,40 @@
+.section-image-banner .hero__title {
+  margin: 0 0 16px;
+}
+
+.section-image-banner .hero__description {
+  margin: 0 0 40px;
+}
+
+.page .image__hero__pane img {
+  height: 100%;
+}
+
+@media only screen and (max-width: 989px) {
+  .section-image-banner .hero__title {
+    margin: 0 0 12px;
+  }
+
+  .section-image-banner .hero__description {
+    margin: 0 0 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-image-banner .hero__images {
+    display: flex; /* or flex; just not none */
+  }
+}
+
+/* Use full image height without cropping */
+.image__hero__frame.image-height .image__fill img {
+  object-fit: contain;
+}
+
+@media only screen and (max-width: 749px) {
+  .image__hero__frame.image-height--mobile .image__fill img {
+    object-fit: contain;
+  }
+}
+
+

@@ -1,0 +1,462 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_hero_w8HNTJ": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_nDRb7Q": {
+          "type": "heading",
+          "settings": {
+            "title": "<span class=\"before-newline\">\nOur Mission: </span>Reimagining\n<br>Hydration Solutions",
+            "heading_size": 10
+          }
+        },
+        "text_YbNnKp": {
+          "type": "text",
+          "settings": {
+            "description": "From day one, we’ve provided hands-on support in three focus areas: <br>humanitarian aid, disaster response, and community support. Every purchase <br>helps generate life-saving donations to those in need across the globe.",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "button_tNtRFz": {
+          "type": "button",
+          "settings": {
+            "link_text": "see our impact report",
+            "link": "https://cdn.shopify.com/s/files/1/0267/6839/files/ImpactReport_2025.pdf?v=1769455214",
+            "button_type": "btn--secondary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_nDRb7Q",
+        "text_YbNnKp",
+        "button_tNtRFz"
+      ],
+      "custom_css": [
+        ".hero__button a {min-width: 368px;}",
+        "@media only screen and (max-width: 749px) {.hero__button a {min-width: 100%; }}",
+        "@media only screen and (min-width: 1200px) {.index-hero .hero__content {max-width: 1085px; }}"
+      ],
+      "settings": {
+        "height": "seven-fifty-height-hero",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/our-mission-banner.png",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_iXh7UY": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_DKirYL": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Impact in Action",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_D9a3z9": {
+          "type": "text",
+          "settings": {
+            "text": "As a Public Benefit Company, we’re committed to more than just a bottom line. \n<br>Our mission is core to who we are and what we do.",
+            "text_size": 6,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_DKirYL",
+        "text_D9a3z9"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 100,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_row_NyMceL": {
+      "type": "section-text-row",
+      "blocks": {
+        "icon_qcGRmb": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-shield",
+            "icon_size": 0,
+            "icon_color": "#545454",
+            "title": "10MM+",
+            "heading_size": 15,
+            "text": "<p>Servings donated across<br/>the globe</p>",
+            "text_size": 5
+          }
+        },
+        "icon_RyQPPr": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-trophy",
+            "icon_size": 0,
+            "icon_color": "#545454",
+            "title": "20+",
+            "heading_size": 15,
+            "text": "<p>Missions all over<br/>the world</p>",
+            "text_size": 5
+          }
+        },
+        "icon_rjzwyq": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-chat",
+            "icon_size": 0,
+            "icon_color": "#545454",
+            "title": "30+",
+            "heading_size": 15,
+            "text": "<p>Partner<br/>Organizations</p>",
+            "text_size": 5
+          }
+        }
+      },
+      "block_order": [
+        "icon_qcGRmb",
+        "icon_RyQPPr",
+        "icon_rjzwyq"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 1400px) {.grid {gap: 80px; }}",
+        ".column__heading {margin-bottom: 12px; color: #05c3dd;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 5,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "icon_alignment": "icon--top",
+        "align_columns": "flex-align-top",
+        "width": "wrapper",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "layout_mobile": "slider"
+      }
+    },
+    "section_timeline_rVEQDq": {
+      "type": "section-timeline",
+      "blocks": {
+        "timeline_pXj6HA": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/Screen_Shot_2025-01-29_at_3.29.15_PM.png",
+            "subheading": "",
+            "subheading_size": 2,
+            "title": "Humanitarian Aid",
+            "heading_size": 5,
+            "text": "<p>Poor access to clean water and medical services means millions worldwide struggle with dehydration—especially children. Dr. Dolhun designed DripDrop to be portable and powerful enough to save lives in circumstances like these.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "timeline_PijQxC": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/Screen_Shot_2025-01-29_at_3.30.46_PM.png",
+            "subheading": "",
+            "subheading_size": 3,
+            "title": "Disaster Response",
+            "heading_size": 5,
+            "text": "<p>When access to clean water and crucial resources is disrupted, the risk of dehydration increases for communities already in distress. We work with on-the-ground partners to get DripDrop to those in need—fast.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "timeline_tH3Mxr": {
+          "type": "timeline",
+          "settings": {
+            "image": "shopify://shop_images/Screen_Shot_2025-01-29_at_3.29.01_PM.png",
+            "subheading": "",
+            "subheading_size": 3,
+            "title": "Community Support",
+            "heading_size": 5,
+            "text": "<p>Nobody is immune to dehydration. That's why we're proud to serve our community-from firefighters to the chronically ill to vulnerable populations managing extreme weather-we show up when it counts.</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "timeline_pXj6HA",
+        "timeline_PijQxC",
+        "timeline_tH3Mxr"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 2,
+        "text": "",
+        "text_size": 3,
+        "text_alignment": "text-left",
+        "show_images": true,
+        "bg_color": "#ebf3f4",
+        "color": "#003b5c",
+        "dot_background": "#05c3dd",
+        "width": "wrapper--full-padded",
+        "mobile_height": "screen-height-one-half--mobile",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "section_rich_text_aUepyQ": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_AWX7WL": {
+          "type": "heading",
+          "settings": {
+            "title": "Defeating Dehydration is in Our DNA",
+            "text_size": 8,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_AWX7WL"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 100,
+        "padding_bottom": 60
+      }
+    },
+    "section_columns_zHHK4q": {
+      "type": "section-columns",
+      "blocks": {
+        "image_DEBMhf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Group_5173_e14794e3-e700-4a79-bc74-e244d9c914f2.png",
+            "image_aspect_ratio": 0.6,
+            "mobile_image_aspect_ratio": 0.6,
+            "image_shape": "normal",
+            "title": "From the start",
+            "heading_size": 4,
+            "text": "<p>From our first humanitarian mission to today, we stay committed and determined to defeat dehydration.</p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_dCjjPU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Group_1.png",
+            "image_aspect_ratio": 0.6,
+            "mobile_image_aspect_ratio": 0.6,
+            "image_shape": "normal",
+            "title": "Hands-on support",
+            "heading_size": 5,
+            "text": "<p>We work with first-response partners to get DripDrop into the hands of people where and when they need it most.</p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        },
+        "image_cBxRqk": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_72e3f21b-9fb6-4965-9f56-ddfd35c958b1.png",
+            "image_aspect_ratio": 0.6,
+            "mobile_image_aspect_ratio": 0.6,
+            "image_shape": "normal",
+            "title": "Stronger together",
+            "heading_size": 5,
+            "text": "<p>We couldn’t do it without you. Every purchase helps generate life-saving donations across the globe.</p>",
+            "text_size": 3,
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false
+          }
+        }
+      },
+      "block_order": [
+        "image_DEBMhf",
+        "image_dCjjPU",
+        "image_cBxRqk"
+      ],
+      "custom_css": [
+        ".column__heading {margin-bottom: 2px; margin-top: 30px;}"
+      ],
+      "settings": {
+        "class": "",
+        "max_width": 1920,
+        "title": "",
+        "heading_size": 9,
+        "layout": "grid",
+        "grid": 3,
+        "align_heading": "text-center",
+        "align_text": "text-left",
+        "align_columns": "flex-align-top",
+        "width": "wrapper--full-padded",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "layout_mobile": "slider"
+      }
+    },
+    "section_double_pRGKxM": {
+      "type": "section-double",
+      "blocks": {
+        "heading_dYHkbk": {
+          "type": "heading",
+          "settings": {
+            "title": "A Symbol of Action",
+            "text_size": 8,
+            "padding_bottom": 32
+          }
+        },
+        "text_QaQbUb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our founder Dr. Dolhun has remained boots-on-the-ground—carrying thousands of DripDrop sticks in a yellow duffle bag to those in need during outbreaks, disasters, and humanitarian crises. This duffle continues to be the embodiment of our mission – to go where needed, roll up our sleeves, and defeat dehydration.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 48
+          }
+        },
+        "buttons_x88MHX": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "see mission timeline",
+            "button_url": "/blogs/timeline/tagged/2024",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_dYHkbk",
+        "text_QaQbUb",
+        "buttons_x88MHX"
+      ],
+      "custom_css": [
+        ".hero__button a {min-width: 426px;}",
+        "@media only screen and (max-width: 749px) {.hero__button a {min-width: 100%; }}"
+      ],
+      "settings": {
+        "class": "",
+        "layout": "is-reversed",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/DD_SMSl_YellowDuffle_500x500_515c84dc-7e61-4df1-8286-970b18d72d55.gif",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 80,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_hero_w8HNTJ",
+    "section_rich_text_iXh7UY",
+    "section_text_row_NyMceL",
+    "section_timeline_rVEQDq",
+    "section_rich_text_aUepyQ",
+    "section_columns_zHHK4q",
+    "section_double_pRGKxM"
+  ]
+}

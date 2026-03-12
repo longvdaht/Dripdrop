@@ -1,0 +1,152 @@
+<!-- /sections/section-accordion-group.liquid -->
+{{ 'custom-section-accordion-group.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign bg_color = section.settings.bg_color
+  assign text_color = section.settings.color
+  assign border_color = section.settings.border_color
+  assign columns = section.settings.columns
+  assign animation_anchor = '#SearchAccordionGroup--' | append: section.id
+  assign animation_order = 0
+-%}
+{%- style -%}
+  #SearchAccordionGroup--{{ section.id }} {
+    --PT: {{ section.settings.padding_top }}px;
+    --PB: {{ section.settings.padding_bottom }}px;
+    --accordion-columns: {{ columns }};
+    {%- unless bg_color == 'rgba(0,0,0,0)' or bg_color == blank -%}
+      --bg: {{ bg_color }};
+    {%- endunless -%}
+    {%- unless text_color == 'rgba(0,0,0,0)' or text_color == blank -%}
+      --text: {{ text_color }};
+    {%- endunless -%}
+    {%- unless border_color == 'rgba(0,0,0,0)' or border_color == blank -%}
+      --border: {{ border_color }};
+    {%- endunless -%}
+  }
+{%- endstyle -%}
+
+<div id="SearchAccordionGroup--{{ section.id }}" class="accordion-group section-padding">
+  <div
+    class="faq-search-input wrapper--full-padded"
+    data-section-id="{{ section.id }}"
+    data-section-type="faq"
+  >
+    <div class="faq-search-input-wrapper">
+      {%- render 'icon-search' -%}
+      <input type="text" id="search-accordion-input" placeholder="Search text..." oninput="filterFAQs()">
+    </div>
+
+    <div id="noResult" class="h6 heading-size-5" style="display: none">{{ section.settings.no_result_content }}</div>
+    
+  </div>
+</div>
+
+<script>
+  function filterFAQs() {
+    const input = document.getElementById("search-accordion-input").value.toLowerCase();
+    const faqsGroup = document.querySelectorAll(".accordion-group");
+    let hasResult = false;
+    
+    faqsGroup.forEach((section) => {
+      const faqs = section.querySelectorAll("[data-section-type='faq'] collapsible-elements .accordion");
+      let count = 0;
+      
+      faqs.forEach((faq) => {
+        if (faq.querySelector('.accordion__title') && faq.querySelector('.accordion__content')) {
+          const title = faq.querySelector('.accordion__title').textContent.toLowerCase().trim();
+          const content = faq.querySelector('.accordion__content').textContent.toLowerCase().trim();
+          if (input === "" || title.includes(input) || content.includes(input)) {
+            faq.style.display = "";
+            hasResult = true;
+          } else {
+            faq.style.display = "none";
+            count = count + 1;
+          }
+          if (count == faqs.length) {
+            section.style.display = "none";
+          } else {
+            section.style.display = "";
+          }
+        }
+      });
+
+      document.getElementById("noResult").style.display = hasResult ? "none" : "block";
+    });
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Search accordion input",
+  "settings": [
+    {
+      "type": "select",
+      "id": "width",
+      "label": "Width",
+      "default": "wrapper--narrow",
+      "options": [
+        { "value": "wrapper", "label": "Normal" },
+        { "value": "wrapper--narrow", "label": "Narrow" }
+      ]
+    },
+    {
+      "type": "richtext",
+      "label": "No result content",
+      "id": "no_result_content",
+      "default": "<p>No results found. Check the spelling or use a different word or phrase.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background"
+    },
+    {
+      "type": "color",
+      "id": "color",
+      "label": "Text"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 50
+    }
+  ],
+  "presets": [
+    {
+      "name": "Search accordion input"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "aside", "custom.pre_footer", "footer"]
+  }
+}
+{% endschema %}

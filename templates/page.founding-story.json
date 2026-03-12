@@ -1,0 +1,343 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_hero_FkWphR": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_zK4Lad": {
+          "type": "heading",
+          "settings": {
+            "title": "<span class=\"before-newline\">The Founding Story of <br>DripDrop:</span> Revolutionizing <br>Hydration Solutions",
+            "heading_size": 10
+          }
+        },
+        "text_bqnfcp": {
+          "type": "text",
+          "settings": {
+            "description": "DripDrop isn't your typical rehydration; it's a groundbreaking innovation <br>\ndeveloped by a humanitarian doctor who recognized the crucial role flavor  <br>\nplays in life-saving hydration—designed with two standards in mind: it had to  <br>\nwork fast and it had to taste great.",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zK4Lad",
+        "text_bqnfcp"
+      ],
+      "custom_css": [
+        ".section-image-banner .hero__title {margin: 0 0 32px;}",
+        "@media only screen and (min-width: 1200px) {.index-hero .hero__content {max-width: 1085px; }}"
+      ],
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/founding-banner.png",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_ECgdbr": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_9VRHMD": {
+          "type": "heading",
+          "settings": {
+            "title": "The Life-Saving Potential of ORS",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_HU6Eb6": {
+          "type": "text",
+          "settings": {
+            "text": "As a Mayo Clinic medical student, Dr. Eduardo Dolhun learned the potential of ORS. He <br>also realized this important medical intervention—proven to save lives, reduce <br>healthcare resources and save money—had a significant barrier: taste.",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_9VRHMD",
+        "text_HU6Eb6"
+      ],
+      "custom_css": [
+        ".hero__rte {margin-bottom: 0;}"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper--full-padded",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_rAUxCV": {
+      "type": "section-double",
+      "blocks": {
+        "text_DhaeLF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>ORS has helped reduce the number of diarrhea-related deaths in the last decade by 54%</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 24
+          }
+        },
+        "image_pETMnU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_986.png",
+            "image_width": 300,
+            "padding_bottom": 24
+          }
+        },
+        "text_eRXDCd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Dehydration from diarrhea is the #2 cause of preventable death globally for children under 5</p>",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "text_DhaeLF",
+        "image_pETMnU",
+        "text_eRXDCd"
+      ],
+      "custom_css": [],
+      "settings": {
+        "class": "section-double-ors",
+        "layout": "",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/image_0819c63b-c944-4cd0-8539-3298944827b1.png",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "three-quarters",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 150
+      }
+    },
+    "section_rich_text_qRkMf8": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_68YwLP": {
+          "type": "heading",
+          "settings": {
+            "title": "If They Won’t Drink It, It Can’t Work.",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_EJtnYL": {
+          "type": "text",
+          "settings": {
+            "text": "During early humanitarian aid missions, Dr. Dolhun witnessed the problematic taste barrier facing traditional ORS. <br>\n<br>\nAlthough the oral rehydration solution they were using was highly effective, it was hard to get down and keep down, especially for kids who’d unwittingly spit up the very thing that could save their lives. <br>\n<br>\nThe number of preventable dehydration deaths stuck with Dr.Dolhun and led him to seek a better solution.",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_68YwLP",
+        "text_EJtnYL"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#ebf3f4",
+        "color": "#003b5c",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_double_7gYXb8": {
+      "type": "section-double",
+      "blocks": {
+        "heading_pX67hz": {
+          "type": "heading",
+          "settings": {
+            "title": "Great-Tasting. <br>Life-Saving.",
+            "text_size": 9,
+            "padding_bottom": 32
+          }
+        },
+        "text_QymHBt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Knowing a great-tasting ORS would be a game-changer, Dr. Dolhun set out to remedy this. The result was DripDrop, a quantum leap forward for rehydration therapy. A formula that improves upon the rigorous ORS standards set forth by the World Health Organization <em>and</em> tastes delicious, so the people who need it <em>want </em>to drink it.<br/></p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 48
+          }
+        },
+        "buttons_tEXdtd": {
+          "type": "buttons",
+          "settings": {
+            "button_text": "Our Mission",
+            "button_url": "shopify://pages/our-mission",
+            "button_type": "btn--white",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_pX67hz",
+        "text_QymHBt",
+        "buttons_tEXdtd"
+      ],
+      "custom_css": [
+        ".hero__button a {min-width: 335px;}",
+        "img {object-fit: contain;}",
+        "@media only screen and (max-width: 749px) {.hero__button a {min-width: 100%; }}"
+      ],
+      "settings": {
+        "class": "section-double-our-mission",
+        "layout": "is-reversed",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/DD_CostaRica_isthisreal-133_edit.jpg",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_hero_LtMGfj": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_3bpyi7": {
+          "type": "heading",
+          "settings": {
+            "title": "Why don't you try it first?",
+            "heading_size": 9
+          }
+        },
+        "text_mTP7fk": {
+          "type": "text",
+          "settings": {
+            "description": "We're confident that you'll feel the difference and love the results.",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "button_UyMjfV": {
+          "type": "button",
+          "settings": {
+            "link_text": "try a sample",
+            "link": "",
+            "button_type": "btn--secondary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_3bpyi7",
+        "text_mTP7fk",
+        "button_UyMjfV"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hero__button {margin: 0;}",
+        ".hero__button a {min-width: 263px;}",
+        ".hero__wrapper {min-height: 380px;}",
+        "@media only screen and (min-width: 1440px) {.hero__content {margin-right: 84px; max-width: 805px; padding: 0 0 0 84px; }}"
+      ],
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/Mask_group1_6fffb026-1159-46fb-ab52-51e9a9004883.png",
+        "link": "",
+        "mobile_height": "image-height--mobile",
+        "mobile_image": "shopify://shop_images/Mask_group2_292f86bc-d025-4240-8743-8929687fc788.png",
+        "flex_align_desktop": "align--middle-left-desktop",
+        "flex_align_mobile": "align--bottom-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_hero_FkWphR",
+    "section_rich_text_ECgdbr",
+    "section_double_rAUxCV",
+    "section_rich_text_qRkMf8",
+    "section_double_7gYXb8",
+    "section_hero_LtMGfj"
+  ]
+}

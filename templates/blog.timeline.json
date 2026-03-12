@@ -1,0 +1,245 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_hero_w8HNTJ": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_nDRb7Q": {
+          "type": "heading",
+          "settings": {
+            "title": "<span class=\"before-newline\">\nMission Timeline:</span> <br>Where We Show Up With DripDrop and Save Lives",
+            "heading_size": 9
+          }
+        },
+        "heading_bEUd3L": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Where we show up with DripDrop and save lives",
+            "heading_size": 13
+          }
+        },
+        "text_YbNnKp": {
+          "type": "text",
+          "settings": {
+            "description": "When IV therapy isn't an option, dehydration can be life-threatening. At the edge of a wildfire, in a remote village, after a hurricane destroys local medical facilities—that's where we show up with DripDrop and save lives.",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "button_tNtRFz": {
+          "type": "button",
+          "settings": {
+            "link_text": "watch 2025 recap video",
+            "link": "shopify://products/bold-variety-pack",
+            "button_type": "btn--secondary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": "https://vimeo.com/1158581675"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nDRb7Q",
+        "heading_bEUd3L",
+        "text_YbNnKp",
+        "button_tNtRFz"
+      ],
+      "custom_css": [
+        ".hero__button a {min-width: 368px;}",
+        "@media only screen and (max-width: 749px) {.hero__button a {min-width: 100%; }}"
+      ],
+      "settings": {
+        "height": "five-fifty-height-hero",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/f39249eb82c639623a107d8bc48810a8.png",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 80,
+        "overlay_color": "#00263e",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "blog",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "show_rss": false,
+        "show_tag_nav": false,
+        "grid": 4,
+        "rows": 4,
+        "aspect_ratio": 1,
+        "title_size": 4,
+        "show_tags": false,
+        "show_author": false,
+        "show_date": false,
+        "show_button": false,
+        "show_comments": false,
+        "padding_top": 32,
+        "padding_bottom": 0
+      }
+    },
+    "section_milestone_LWGhJA": {
+      "type": "section-milestone",
+      "blocks": {
+        "milestone_3334e": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2025",
+            "title": "As a Public Benefit Company, serving the greater good is rooted in our DNA, and saving livesis the reason for our existence. ",
+            "des": "Last year, we hit a major milestone, with over 10 million servings donated over the last decade, to those in need across the globe. This year, we are excited to continue our efforts, with support from you and our core impact partners, by setting a donation goal of over 3 million servings."
+          }
+        },
+        "milestone_hNVk4e": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2024",
+            "title": "As a Public Benefit Company, serving the greater good is rooted in our DNA, and saving livesis the reason for our existence. ",
+            "des": "That’s why we’re so excited to announce that in 2024, we’re setting our biggest donation goal yet to deliver over 3 million servings of DripDrop worldwide."
+          }
+        },
+        "milestone_bRQXPD": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2023",
+            "title": "As a Public Benefit Company, serving the greater good is rooted in our DNA, and giving back is why we exist. ",
+            "des": "That’s why we’re so excited to announce that in 2023, we’re setting our biggest donation goal yet to deliver 3 million servings of DripDrop worldwide."
+          }
+        },
+        "milestone_WJ4HMW": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2022",
+            "title": "As a Public Benefit Company, we're committed to more than just our bottom line, which is why we're excited to announce that in 2022, we're setting our biggest goal yet: to deliver 2 million servings of DripDrop worldwide.",
+            "des": ""
+          }
+        },
+        "milestone_meB9wb": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2021",
+            "title": "In partnership with the Foundation For International Medical Relief of Children (FIMRC) we provided clinical care and relief from widespread dehydration associated with infectious disease to many living below the poverty line.",
+            "des": ""
+          }
+        },
+        "milestone_AgMXQa": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2020",
+            "title": "In partnership with the Foundation For International Medical Relief of Children (FIMRC) we provided clinical care and relief from widespread dehydration associated with infectious disease to many living below the poverty line.",
+            "des": ""
+          }
+        },
+        "milestone_JQxhar": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2019",
+            "title": "DripDrop begins a sustainable partnership with International Medical Corps to deliver DripDrop to humanitarian disaster sites worldwide.",
+            "des": ""
+          }
+        },
+        "milestone_zFqmJK": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2018",
+            "title": "After one of the deadliest and most destructive wildfire seasons in California history, DripDrop establishes Firefighters as our 3rd official mission impact area.",
+            "des": "We later partnered with the Nation Volunteer Fire Council (NVFC) to get DripDrop to crews across the nation."
+          }
+        },
+        "milestone_JKeeGc": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2017",
+            "title": "ORS ranks as the 5th most needed item in emergency response.",
+            "des": "In 2017, DripDrop was administered during the initial response wave and throughout the ongoing cleanup efforts in multiple natural disasters both at home and abroad."
+          }
+        },
+        "milestone_3RdjVc": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2016",
+            "title": "A team of relief workers led by Dr. Dolhun provided critical medical aid and DripDrop to adults and children in the Syrian refugee community in the Mediterranean.",
+            "des": ""
+          }
+        },
+        "milestone_F8jLKj": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2015",
+            "title": "Dr. Dolhun led a team of volunteers to Nepal, using DripDrop to treat adults and children suffering from severe dehydration after a devastating earthquake.",
+            "des": ""
+          }
+        },
+        "milestone_rCimTk": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2014",
+            "title": "DripDrop is distributed in Uganda to combat high mortality rates associated with cholera outbreaks and subsequent dehydration due to diarrhea.",
+            "des": ""
+          }
+        },
+        "milestone_9q3wzi": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2013",
+            "title": "Dr. Dolhun treats Super Typhoon Haiyan survivors severely dehydrated from cholera with DripDrop.",
+            "des": "The favorable taste helped kids keep down this life-saving solution."
+          }
+        },
+        "milestone_WppXXD": {
+          "type": "milestone",
+          "settings": {
+            "tag": "2010",
+            "title": "The first formulation of DripDrop is used by first responders, including inventor Dr. Dolhun, to treat life-threatening dehydration in Haiti during a relief mission.",
+            "des": ""
+          }
+        }
+      },
+      "block_order": [
+        "milestone_3334e",
+        "milestone_hNVk4e",
+        "milestone_bRQXPD",
+        "milestone_WJ4HMW",
+        "milestone_meB9wb",
+        "milestone_AgMXQa",
+        "milestone_JQxhar",
+        "milestone_zFqmJK",
+        "milestone_JKeeGc",
+        "milestone_3RdjVc",
+        "milestone_F8jLKj",
+        "milestone_rCimTk",
+        "milestone_9q3wzi",
+        "milestone_WppXXD"
+      ],
+      "settings": {
+        "max_width": 1600,
+        "heading_size": 9,
+        "article_heading": 8,
+        "text_size": 5,
+        "highlight_color": "#05c3dd"
+      }
+    }
+  },
+  "order": [
+    "section_hero_w8HNTJ",
+    "main",
+    "section_milestone_LWGhJA"
+  ]
+}

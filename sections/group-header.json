@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "announcement": {
+      "type": "announcement",
+      "blocks": {
+        "text_XfVpJP": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Get 26% off 🏅 | Use code GOLD2026</p>",
+            "promo_code": "",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_6ycQyX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Free shipping on orders over $25</p>",
+            "promo_code": "",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_wCaeAB": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Find us on Amazon. <a href=\"https://www.amazon.com/stores/DripDrop/page/4AED6D83-610D-4878-B952-7D9BAB3A9A58?maas=maas_adg_E1BE7AE45C3150110CAB80333E60DF40_afap_abs&ref_=aa_maas&t\" title=\"https://www.amazon.com/stores/DripDrop/page/4AED6D83-610D-4878-B952-7D9BAB3A9A58?maas=maas_adg_E1BE7AE45C3150110CAB80333E60DF40_afap_abs&ref_=aa_maas&t\">Shop Here</a></p>",
+            "promo_code": "",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_WAKYA7": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Limited-Edition Holiday Bundle 🎁  - <a href=\"/products/holiday-prep-pack\" title=\"Holiday Prep Pack, 32 count\">Shop Now</a></p>",
+            "promo_code": "",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "text_XfVpJP",
+        "text_6ycQyX",
+        "text_wCaeAB",
+        "text_WAKYA7"
+      ],
+      "settings": {
+        "show_border": false,
+        "layout": "slider",
+        "slider_speed": 7,
+        "text_alignment": "center",
+        "show_arrows": false,
+        "marquee_speed": 100,
+        "message_spacing": 10,
+        "text_size": 2,
+        "bg_color": "#003b5c",
+        "color": "#ffffff",
+        "padding_top": 4,
+        "padding_bottom": 4
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "image_zPAmMk": {
+          "type": "image",
+          "settings": {
+            "position": "4",
+            "image": "shopify://shop_images/Group_5191.png",
+            "image_mobile": "shopify://shop_images/Group_5191_1.png",
+            "aspect_ratio": 1,
+            "wide_image": false,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "link_text": "",
+            "link": "shopify://collections",
+            "text_color": ""
+          }
+        },
+        "collection_BjgE7e": {
+          "type": "collection",
+          "settings": {
+            "position_collection": "1",
+            "collection_list": [
+              "best-sellers"
+            ],
+            "menu_collection_block": "menu-collection",
+            "title_btn_shop_all": "",
+            "url_btn_shop_all": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_zPAmMk",
+        "collection_BjgE7e"
+      ],
+      "settings": {
+        "header_sticky": false,
+        "header_style": "logo_beside",
+        "show_separator_line": false,
+        "separator_opacity": 50,
+        "show_icons": true,
+        "icon_as_circle": false,
+        "cart_icon_family": "cart",
+        "logo": "shopify://shop_images/image_936.png",
+        "logo_max_limit": 160,
+        "logo_max_limit_mobile": 120,
+        "main_menu_linklist": "menu-custom",
+        "mobile_menu_linklist": "",
+        "enable_search": true,
+        "show_social_icons": false,
+        "show_social_icons_mobile": true,
+        "button_text": "All Flavors",
+        "button_link": "shopify://collections/all",
+        "button_type": "btn--primary",
+        "show_locale_selector": true,
+        "show_country_selector": true,
+        "show_country_name": false,
+        "show_country_flag": true,
+        "highlight_item": "Sale",
+        "highlight_item_color": "#05c3dd",
+        "transparent_home": false,
+        "transparent_product_page": false,
+        "transparent_collection": false,
+        "transparent_article": false,
+        "transparent_page": false,
+        "secondary_menu_linklist": "all-flavors",
+        "tertiary_menu_linklist": "",
+        "padding_top": 15,
+        "padding_bottom": 15
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header"
+  ]
+}

@@ -1,0 +1,150 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "collection-image-with-title",
+      "settings": {
+        "show_title": false,
+        "show_description": false,
+        "flex_align": "align--middle-center",
+        "bg_color": "#05c3dd",
+        "color": "#ffffff",
+        "show_image": true,
+        "banner_layout": "overlay",
+        "height": "screen-height-one-third",
+        "mobile_height": "screen-height-one-half--mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#05c3dd",
+        "show_overlay_text": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "175882750103786b24": {
+      "type": "apps",
+      "blocks": {
+        "okendo_reviews_summary_3Xet9H": {
+          "type": "shopify://apps/okendo/blocks/reviews-summary/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "",
+            "heading": "Reviews Summary",
+            "max_text_lines": 5
+          }
+        }
+      },
+      "block_order": [
+        "okendo_reviews_summary_3Xet9H"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "subcollections": {
+      "type": "subcollections",
+      "settings": {
+        "subcollection_layout": "grid",
+        "subcollection_description": false,
+        "select_image": "collection",
+        "color": "#ffffff",
+        "bg_color": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_hero_im8fkc": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_PqfC37": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Image banner",
+            "heading_size": 4
+          }
+        },
+        "text_9DJEgt": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "description": "Tell your brand's story through images.",
+            "text_size": 1,
+            "text_style": "font-body"
+          }
+        },
+        "button_yK7NXC": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_text": "View products",
+            "link": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_PqfC37",
+        "text_9DJEgt",
+        "button_yK7NXC"
+      ],
+      "disabled": true,
+      "name": "Image banner",
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/FebPromo_Web_Collections_2200x568_260206.jpg",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "mobile_image": "shopify://shop_images/FebPromo_Web_Collections_568x568_260206.jpg",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "collection",
+      "settings": {
+        "enable_sort": true,
+        "enable_filters": true,
+        "show_pricing": true,
+        "filter_layout": "inline-open",
+        "default_open": true,
+        "collection_linklist": "",
+        "grid": 4,
+        "grid_mobile": "1",
+        "products_per_page": 24,
+        "border_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "badge_width": 100,
+        "badge_width_mobile": 60,
+        "badge_align": "position--top-left"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "175882750103786b24",
+    "subcollections",
+    "section_hero_im8fkc",
+    "main"
+  ]
+}

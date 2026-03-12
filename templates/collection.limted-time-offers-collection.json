@@ -1,0 +1,179 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "collection-image-with-title",
+      "settings": {
+        "show_title": false,
+        "show_description": false,
+        "flex_align": "align--middle-left",
+        "bg_color": "",
+        "color": "",
+        "show_image": true,
+        "banner_layout": "overlay",
+        "height": "screen-height-one-third",
+        "mobile_height": "screen-height-one-half--mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "subcollections": {
+      "type": "subcollections",
+      "settings": {
+        "subcollection_layout": "grid",
+        "subcollection_description": false,
+        "select_image": "collection",
+        "color": "#ffffff",
+        "bg_color": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_rich_text_74gHf4": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_mFe8Uc": {
+          "type": "heading",
+          "settings": {
+            "title": "FSA/HSA Eligible DripDrop Flavors",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_g3igCi": {
+          "type": "text",
+          "settings": {
+            "text": "Below are the DripDrop flavors that are eligible for both FSA and HSA reimbursement. Some exceptions may apply depending on your personal plan or if the products are in the process of receiving official approval. If your preferred items are not on the list below we encourage you to check back in the future! ",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_mFe8Uc",
+        "text_g3igCi"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 100,
+        "padding_bottom": 60
+      }
+    },
+    "section_rich_text_WWU7BF": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_yK4kV9": {
+          "type": "heading",
+          "settings": {
+            "title": "DripDrop Offers",
+            "text_size": 8,
+            "padding_bottom": 16
+          }
+        },
+        "text_kkqFdE": {
+          "type": "text",
+          "settings": {
+            "text": "There are no offers at this time. Check back for future promotions!",
+            "text_size": 4,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading_yK4kV9",
+        "text_kkqFdE"
+      ],
+      "disabled": true,
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "main": {
+      "type": "collection",
+      "settings": {
+        "enable_sort": true,
+        "enable_filters": false,
+        "show_pricing": false,
+        "filter_layout": "inline-open",
+        "default_open": true,
+        "collection_linklist": "",
+        "grid": 4,
+        "grid_mobile": "2",
+        "products_per_page": 24,
+        "border_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "badge_width": 100,
+        "badge_width_mobile": 60,
+        "badge_align": "position--top-left"
+      }
+    },
+    "section_rich_text_kmYngL": {
+      "type": "section-rich-text",
+      "blocks": {
+        "text_6aEh9G": {
+          "type": "text",
+          "settings": {
+            "text": "One use per customer. Excludes 16 &amp; 80-count pouches. Valid only online at dripdrop.com through 3/20/2025 at 11:59 PM PST. Cannot be combined with any other promotion or coupon code. Promotion cannot be applied to prior purchases. Offer subject to change.",
+            "text_size": 3,
+            "text_style": "font-body",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "text_6aEh9G"
+      ],
+      "disabled": true,
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-left",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "subcollections",
+    "section_rich_text_74gHf4",
+    "section_rich_text_WWU7BF",
+    "main",
+    "section_rich_text_kmYngL"
+  ]
+}

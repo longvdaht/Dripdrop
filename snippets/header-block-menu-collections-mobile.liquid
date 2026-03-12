@@ -1,0 +1,119 @@
+
+{%- for block in section.blocks -%}
+  {% if block.settings.position_collection == index %}
+    {% if link_levels < 1 and block_count < 1 %}
+      <div class="menu__blocks menu-collection mob">
+        {% assign collection_list = block.settings.collection_list %}
+        <div class="menu-collection__list">
+          {% assign list_handle_collection = '' %}
+          {% assign animation_delay = 50 %}
+          <div class="menu-collection-items">
+            {%- for collection in collection_list-%}
+              {% assign animation_delay = animation_delay | times: forloop.index %}
+              {% assign list_handle_collection = list_handle_collection | append: collection.handle |  append: ':' |  append: collection.title %}      
+              {% unless forloop.last %}
+                {% assign list_handle_collection = list_handle_collection | append: ',' %}
+              {% endunless %}
+              <div class="menu-collection-item" 
+                data-animates="1"
+                data-animation="{{ animation_name }}"
+                data-animation-delay="{{ animation_delay }}"
+                data-animation-duration="{{ animation_duration }}"
+                data-handle="{{ collection.handle }}"
+              >
+                {{ collection.title }}
+                {% render 'icon-caret-right' %}
+              </div>
+            {%- endfor -%}
+            
+            {%- for link in linklists[block.settings.menu_collection_block].links -%}
+              {% assign animation_delay = animation_delay | plus: '50' %}
+              {%- assign link_title_lowercase = link.title | downcase | strip_html | escape -%}
+              <div class="menu-collection-item non-collection"
+                data-animates="1"
+                data-animation="{{ animation_name }}"
+                data-animation-delay="{{ animation_delay }}"
+                data-animation-duration="{{ animation_duration }}"
+                data-handle="{{ collection.handle }}"
+              >
+                <a href="{{ link.url }}">
+                  {{ link.title | strip_html | escape }}
+                </a>
+              </div>
+            {% endfor %}
+
+            {% if block.settings.title_btn_shop_all != blank %}
+              {% assign animation_delay = animation_delay | plus: '50' %}
+              <div class="btn-shop-all"
+                data-animates="1"
+                data-animation="{{ animation_name }}"
+                data-animation-delay="{{ animation_delay }}"
+                data-animation-duration="{{ animation_duration }}"
+              >
+                <a href="{{ block.settings.url_btn_shop_all }}">{{ block.settings.title_btn_shop_all }}</a>
+              </div>
+            {% endif %}
+          </div>
+          <div class="menu-collection__product-list">
+            {% assign collectionsObj = list_handle_collection | split: ',' %}
+            {%- for collectionObj in collectionsObj -%}
+              {% assign collection_handle = collectionObj | split: ':' |  first %}
+              {% assign collection_name = collectionObj | split: ':' |  last %}
+              {%- assign animation_delay = 50 | times: forloop.index -%}
+              <div class="product-list" data-handle="{{ collection_handle }}" {% unless forloop.first %}style="display: none;"{% endunless %}>
+                <div class="product-list__header"
+                  data-animates="1"
+                  data-animation="{{ animation_name }}"
+                  data-animation-delay="{{ animation_delay }}"
+                  data-animation-duration="{{ animation_duration }}"
+                >
+                  {%- render 'icon-arrow-left-custom' -%}
+                  <h3>{{ collection_name }}</h3>
+                </div>
+                <div class="product-list__items">
+                  {%- for product in collections[collection_handle].products limit: 4 -%}
+                    {%- assign animation_delay = 50 | times: forloop.index -%}
+                    <div class="product-list__item"
+                      data-animates="1"
+                      data-animation="{{ animation_name }}"
+                      data-animation-delay="{{ animation_delay }}"
+                      data-animation-duration="{{ animation_duration }}"
+                    >
+                      <a href="{{ product.url }}"></a>
+                      <div class="product-list__item--image">
+                        <img src="{{ product.featured_image | image_url: width: 300 }}" width="{{ product.featured_image.width }}" height="{{ product.featured_image.height }}" alt="{{ product.featured_image.alt | default: 'product image' }}" />
+                        
+                        {% assign badgesProduct = product.metafields.custom.badges.value %}
+                        {% for badge in badgesProduct %}
+                          <div 
+                            class="product-list__item--badge" 
+                            style="background-color: {{ badge.background_color }}; color: {{ badge.text_color }};"
+                          >
+                            {{ badge.badge_text }}
+                          </div>
+                        {% endfor %}
+                      </div>
+                      <div class="product-list__item--infomation">
+                        <h4>{{ product.title | strip_html | escape | split: ',' | first }}</h4>
+                        <p>{{ product.title | strip_html | escape | split: ',' | last }}</p>
+                      </div>
+                    </div>
+                  {%- endfor -%}
+                </div>
+                <a href="/collections/all" class="product-list__shop-all">
+                  Shop All
+                  {% render 'icon-arrow-right-custom' %}
+                </a>
+              </div>
+            {%- endfor -%}
+          </div>
+        </div>
+      </div>
+    {% else %}
+      <div class="menu-collection__warning">
+        {% render 'icon-warning' %}
+        <span>Cannot display the collection menu here because this menu item already contains a submenu or an image block.</span>
+      </div>
+    {% endif %}
+  {% endif %}
+{%- endfor -%}

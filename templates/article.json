@@ -1,0 +1,93 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "article",
+      "blocks": {
+        "related-products": {
+          "type": "related",
+          "settings": {
+            "title": "Related products",
+            "product_list": [
+              "sunburst-variety-pack-8-32",
+              "juicy-variety-pack-8-32",
+              "zero-variety-pack-8-32",
+              "bold-variety-pack-8-32"
+            ]
+          }
+        },
+        "related_articles_VjJDEa": {
+          "type": "related-articles",
+          "settings": {
+            "title": "Related articles{{ block.settings.article_link1.title }}",
+            "article_link1": "{{ block.settings.article_link2 }}",
+            "article_link2": "{{ block.settings.article_link1 }}",
+            "article_link3": "{{ block.settings.article_link1 }}"
+          }
+        },
+        "recent_PEQWP8": {
+          "type": "recent",
+          "disabled": true,
+          "settings": {
+            "title": "Recent articles"
+          }
+        }
+      },
+      "block_order": [
+        "related-products",
+        "related_articles_VjJDEa",
+        "recent_PEQWP8"
+      ],
+      "settings": {
+        "show_image": true,
+        "height": "screen-height-one-third",
+        "mobile_height": "image-height--mobile",
+        "bg_color": "#003b5c",
+        "show_date": true,
+        "show_author": false,
+        "tags": true,
+        "show_sharing": true,
+        "arrows": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_collection_whjxER": {
+      "type": "section-collection",
+      "settings": {
+        "heading": "Recommended Products",
+        "description": "",
+        "layout": "inline",
+        "link_text": "",
+        "link_url": "",
+        "button_type": "btn--primary",
+        "button_size": "",
+        "button_style": "btn--solid",
+        "show_arrow": false,
+        "featured_collection": "all",
+        "layout_desktop": "grid",
+        "show_pricing": false,
+        "grid": 4,
+        "rows": 1,
+        "width": "wrapper",
+        "layout_mobile": "slider",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_collection_whjxER"
+  ]
+}

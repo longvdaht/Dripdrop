@@ -1,0 +1,123 @@
+.review__author__name {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20.24px;
+  text-align: left;
+}
+
+.review__content blockquote {
+  padding: 0 0 50px;
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+.review--has-card-bg {
+  padding: 40px 32px;
+}
+
+.review__content {
+  padding: 0;
+}
+
+.review__content blockquote .review__quote--rating {
+  width: 98px;
+  margin: 0 0 16px;
+}
+
+.review__content blockquote .review__quote--rating svg {
+  width: 100%;
+  margin: 0;
+  height: auto;
+}
+
+.reviews .slider__button--next {
+  right: var(--outer);
+}
+
+.reviews .slider__button--prev {
+  left: 73px;
+}
+
+.reviews .slider__button--next {
+  right: 73px;
+}
+
+span.review__author__subheading {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-direction: row;
+  margin-top: 8px;
+}
+
+.review__author__subheading .review__author--text {
+  text-transform: initial;
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 20.24px;
+  text-align: left;
+}
+
+span.review__author--icon {
+  display: flex;
+  align-items: center;
+}
+
+@media only screen and (min-width: 750px) and (max-width: 1024px) {
+  .reviews .reviews__grid-item {
+    --columns: 2;
+    width: calc(100% / var(--columns) - 30px * (var(--columns) - 1) / var(--columns));
+    margin-right: 30px;
+  }
+}
+
+@media (hover: hover) {
+  .reviews .slider__button {
+    opacity: 1;
+    transition: unset;
+  }
+
+  .reviews .slider__button::after {
+    opacity: 1;
+    transform: translate3d(-100%, 0, 0) skew(30deg);
+    transition: transform 0.5s cubic-bezier(0.33, 0, 0, 1);
+    will-change: transform;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+
+  .reviews .slider__button--prev {
+    transform: unset;
+  }
+
+  .reviews .slider__button--next {
+    transform: unset;
+  }
+
+  .reviews .slider__button--prev:hover::after,
+  .reviews .slider__button--next:hover::after {
+    transform: unset;
+  }
+
+  .reviews grid-slider:hover .slider__button:not(:disabled) {
+    opacity: 1;
+    transform: unset;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .review--has-card-bg {
+    padding: 24px 20px;
+  }
+  .reviews .reviews__grid-item {
+    width: 247px;
+    scroll-snap-align: start;
+  }
+}
+
+@media only screen and (min-width: 1025px) {
+  .reviews .reviews__grid-item {
+    width: calc(100% / var(--columns) - 30px * (var(--columns) - 1) / var(--columns));
+    margin-right: 30px;
+  }
+}

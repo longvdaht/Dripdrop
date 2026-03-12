@@ -1,0 +1,9 @@
+{% if product.metafields.custom.badges != blank %}
+<div class="absolute md:top-[20px] md:right-[20px] flex gap-2 text-[12px] md:text-[0.75rem] uppercase font-bold leading-[1.265] z-[5] top-[10px] right-[10px]"> 
+    {% for badge in product.metafields.custom.badges.value %}
+    <span style="color:{{ badge.text_color }};background-color:{{ badge.background_color }}" class="px-[10px] py-[6px] rounded-[20px]">
+        {{ badge.badge_text }}
+    </span>
+    {% endfor %}
+</div>
+{% endif %}

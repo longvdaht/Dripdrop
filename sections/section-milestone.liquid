@@ -1,0 +1,203 @@
+<div class="wrapper--full-padded py-[60px] max-md:py-[30px]" style="max-width:{{ section.settings.max_width }}px">
+  <div class="relative py-[60px] ">
+    <hr class="divider max-md:!mb-[70px]">
+    {% assign active_tag = '' %}
+    {% assign all_tags = blog.all_tags | reverse %}
+    <div class="flex justify-between px-[24px] max-md:px-0 absolute w-full left-0 bottom-[calc(50%-10px)] ss-milestone">
+      {% for tag in all_tags %}
+        {% liquid
+          assign is_active = false
+          if current_tags contains tag
+            assign is_active = true
+            assign active_tag = tag
+          endif
+        %}
+        <a href="{{ blog.url | append: '/tagged/' | append: tag }}" class="tag-link w-[120px] text-center max-md:min-w-[70px]">
+          <div class="mb-[22px] max-md:text-[12px] {% if is_active %}text-[#003B5C]{% else %}text-[#A2AAAD]{% endif %}">
+            {{ tag }}
+          </div>
+          {% if is_active %}
+            <span class="block mx-auto w-[20px] h-[20px] rounded-full bg-highlight shashow-highlight">
+            </span>
+          {% else %}
+            <span
+              class="block mx-auto w-[20px] h-[20px] rounded-full bg-[#A2AAAD] hover:bg-highlight"
+            ></span>
+          {% endif %}
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+
+  {% for block in section.blocks %}
+    {% if block.settings.tag == active_tag %}
+        <div class="mb-[100px] max-w-[1230px]">
+          <h2 class="heading-size-{{ section.settings.heading_size }}">
+            <span class="text-highlight"> {{ active_tag }}/ </span>
+            {{ block.settings.title }}
+          </h2>
+          {% if block.settings.des != blank %}
+            <div class="body-size-{{ section.settings.text_size }} mt-[24px]">
+              {{ block.settings.des }}
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+    {% endfor %}
+
+  <div>
+    {% for article in blog.articles %}
+      <div class="flex gap-[90px] items-center max-lg:flex-col max-md:gap-[20px]">
+        <a href="{{ article.url }}">
+          <img
+            class="max-md:max-w-full h-auto"
+            src="{{ article.image | image_url: width: 650, height: 650, crop: 'center' }}"
+            loading="lazy"
+            width="540"
+            height="540"
+          >
+        </a>
+        <div>
+          <h3 class="mb-[2rem] flex items-center heading-size-{{ section.settings.article_heading }}">
+            <a href="{{ article.url }}" class="flex items-center gap-[12px]">
+              {% if article.metafields.custom.icon != blank %}
+                <img src="{{ article.metafields.custom.icon.value | image_url: width: 60 }}" width="40" height="40" />
+              {% endif %}
+              {{ article.title }}
+            </a>
+
+            <a class="ml-auto body-size-{{ section.settings.text_size }}" href="{{ blog.url | append: '/tagged/' | append: active_tag }}">
+              {{ active_tag }}
+            </a>
+          </h3>
+          <div class="body-size-{{ section.settings.text_size }} leading-[1.265]">
+            {{ article.content }}
+          </div>
+        </div>
+      </div>
+      {% if forloop.last %}
+        <div class="">
+          {% for tag in all_tags %}
+            {% liquid
+              assign is_active = false
+              if current_tags contains tag
+                assign is_active = true
+                assign active_tag = tag
+              endif
+            %}
+            {% if is_active and forloop.last == false %}
+              {% assign index = forloop.index %}
+              {% assign next_tag = all_tags[index] %}
+              <a class="underline float-right flex items-center text-[20px]" href="{{ blog.url | append: '/tagged/' | append: next_tag }}" >
+                See {{ next_tag }} {% render 'icon-caret-right' %}
+              </a>
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% else %}
+        <hr class="divider !my-[60px] max-md:!my-[30px]">
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+
+<style>
+  #shopify-section-{{ section.id }} .text-highlight {
+    color: {{ section.settings.highlight_color }};
+  }
+
+  #shopify-section-{{ section.id }} .bg-highlight {
+    background-color: {{ section.settings.highlight_color }};
+  }
+
+  #shopify-section-{{ section.id }} .shashow-highlight {
+    box-shadow: 0 0 0 8px {{ section.settings.highlight_color | color_to_hex | hex_to_rgba: 0.2 }};
+  }
+
+  .hover\:bg-highlight:hover{
+    background-color: {{ section.settings.highlight_color }};
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Milestone",
+  "settings": [
+    {
+      "id": "max_width",
+      "label": "Max width",
+      "type": "range",
+      "min": 1200,
+      "max": 1920,
+      "step": 20,
+      "unit": "px",
+      "default": 1680
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 1,
+      "max": 15,
+      "step": 1,
+      "default": 9
+    },
+    {
+      "type": "range",
+      "id": "article_heading",
+      "label": "Article heading",
+      "min": 1,
+      "max": 15,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "label": "Text size",
+      "min": 1,
+      "max": 15,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "type": "color",
+      "id": "highlight_color",
+      "label": "Highlight color",
+      "default": "#05C3DD"
+    }
+  ],
+  "max_blocks": 30,
+  "blocks": [
+    {
+      "type": "milestone",
+      "name": "Milestone",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Tag"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "des",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Milestone"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "aside", "custom.pre_footer", "footer"]
+  }
+}
+{% endschema %}

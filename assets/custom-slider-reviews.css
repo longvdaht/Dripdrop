@@ -1,0 +1,161 @@
+.slider-review__card {
+	background: #F2F6F7;
+	padding: 40px 32px;
+	display: flex;
+	flex-direction: column;
+	color: #003B5C;
+}
+
+.slider-review__quote {
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 30.36px;
+	margin: 0 0 12px;
+}
+
+.slider-review__author-sub {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.slider-review__rating {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	margin: 0 0 16px;
+}
+
+.slider-review__author {
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 20.24px;
+	margin: auto 0 8px;
+}
+
+.slider-review__author-sub {
+	font-size: 16px;
+	font-weight: 450;
+	line-height: 20.24px;
+}
+
+.slider-review__title {
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 60.72px;
+	text-align: center;
+	margin: 0 0 60px;
+}
+
+.slider-review__button {
+	margin: 60px 0 0;
+	display: flex;
+	justify-content: center;
+}
+
+.slider-review__button a {
+	min-height: 60px;
+	min-width: 273px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.slider-review__button a * {
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 25.3px;
+	display: flex !important;
+	justify-content: center;
+	align-items: center;
+}
+
+.slider-reviews {
+	padding: 100px 0;
+}
+
+.slider-review__content {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.slider-review__card {
+	min-height: 292px;
+}
+
+.carousel-cell {
+	width: 66%;
+	margin-right: 12px;
+}
+
+@media only screen and (min-width:750px) {
+	.carousel-cell {
+		width: calc(50% - 6px);
+		margin-right: 12px;
+	}
+
+}
+
+@media only screen and (min-width:990px) {
+	.carousel-cell {
+		width: calc(33.33% - 20px);
+		margin-right: 30px;
+	}
+
+}
+
+@media only screen and (min-width:1440px) {
+	.carousel-cell {
+		width: calc(25% - 22.5px);
+		margin-right: 30px;
+	}
+
+}
+
+@media only screen and (min-width:1440px) {
+	.slider-review__card {
+		min-height: 374px;
+	}
+
+	.slider-review__quote {
+		min-height: 200px;
+	}
+
+}
+
+@media only screen and (max-width:989px) {
+	.slider-review__card {
+		height: 292px;
+	}
+
+	.slider-review__card {
+		padding: 24px 20px;
+	}
+
+	.slider-review__quote {
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 20.24px;
+	}
+
+	.slider-review__title {
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 40.48px;
+		margin: 0 0 24px;
+	}
+
+	.slider-review__button {
+		margin: 32px 0 0;
+	}
+
+	.slider-reviews .wrapper--full-padded {
+		padding-right: 0;
+	}
+
+	.slider-reviews {
+		padding: 50px 0;
+	}
+
+}

@@ -1,0 +1,40 @@
+.logos__title {
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 40px;
+}
+.logos__slide__text {
+  text-align: center;
+  padding-bottom: 0;
+  margin-bottom: 60px;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+.logos__logo {
+  width: 260px;
+}
+.logos__slider-text {
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+@media only screen and (max-width: 749px) {
+  .logos__title {
+    margin: 0 0 24px;
+  }
+  .logos__slide__text {
+    padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 32px;
+  }
+  .logos__logo {
+    width: auto;
+  }
+  .logos-press {
+    padding-top: 48px;
+    padding-bottom: 58px;
+  }
+  .logos__img {
+    max-width: 110px;
+    height: auto !important;
+  }
+}

@@ -1,0 +1,611 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "subheading_size": 3,
+        "show_title": true,
+        "heading_size": 8,
+        "show_content": true,
+        "text_size": 4,
+        "align_text": "text-left",
+        "width": "wrapper",
+        "bg_color": "",
+        "color": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section_hero_rFtdUt": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_x4dk7X": {
+          "type": "text",
+          "settings": {
+            "description": "How DripDrop Electrolyte Powder Works",
+            "text_size": 8,
+            "text_style": "font-heading"
+          }
+        },
+        "heading_DTDHGx": {
+          "type": "heading",
+          "settings": {
+            "title": "The four pillars of <i>fast</i> relief",
+            "heading_size": 5
+          }
+        },
+        "text_MMpwEK": {
+          "type": "text",
+          "settings": {
+            "description": "DripDrop’s precise formula uses ORS science to activate a hydration shortcut known as the sodium-glucose cotransport system, accelerating fluid absorption into the bloodstream so you can feel better faster.",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_x4dk7X",
+        "heading_DTDHGx",
+        "text_MMpwEK"
+      ],
+      "custom_css": [
+        "@media only screen and (min-width: 1200px) {.index-hero .hero__content {max-width: 1085px; }}"
+      ],
+      "settings": {
+        "height": "four-fifty-height-hero",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/Rectangle_5456.png",
+        "link": "",
+        "mobile_height": "screen-height-three-quarters--mobile",
+        "flex_align_desktop": "align--middle-center-desktop",
+        "flex_align_mobile": "align--middle-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "rgba(0,0,0,0)",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "tab_pages_LMyiHV": {
+      "type": "tab-pages",
+      "blocks": {
+        "tab_nGzEgY": {
+          "type": "tab",
+          "settings": {
+            "tab_label": "DripDrop",
+            "page": "how-it-works"
+          }
+        },
+        "tab_Gdp76H": {
+          "type": "tab",
+          "settings": {
+            "tab_label": "DripDrop Zero Sugar",
+            "page": "how-it-works-dripdrop-zero"
+          }
+        }
+      },
+      "block_order": [
+        "tab_nGzEgY",
+        "tab_Gdp76H"
+      ],
+      "settings": {
+        "tab_size": 8
+      }
+    },
+    "section_double_T9Gw4q": {
+      "type": "section-double",
+      "blocks": {
+        "heading_MM8KBc": {
+          "type": "heading",
+          "settings": {
+            "title": "Must Have <br>\nSodium",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_UjexKm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When it comes to dehydration, not all electrolytes are created equal. Sodium is <em>the</em> key electrolyte necessary to pull fluids and other electrolytes into your bloodstream. But sodium has a tough time getting through the intestines on its own. It needs a little glucose to speed absorption.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_MM8KBc",
+        "text_UjexKm"
+      ],
+      "custom_css": [
+        ".brick__block--text .brick__block__text .hero__title {word-break: break-all;}"
+      ],
+      "settings": {
+        "class": "section-double-how-it-work",
+        "layout": "",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/sodium.png",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 42,
+        "padding_bottom": 0
+      }
+    },
+    "section_double_a83DUJ": {
+      "type": "section-double",
+      "blocks": {
+        "heading_eX8VGK": {
+          "type": "heading",
+          "settings": {
+            "title": "A Little Glucose",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_7XcHVz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pairing sodium with a little glucose opens a hydration shortcut, helping fluids and electrolytes pass rapidly from your intestines into your bloodstream via the sodium-glucose cotransport system. It’s like shifting into high gear! </p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_eX8VGK",
+        "text_7XcHVz"
+      ],
+      "settings": {
+        "class": "section-double-how-it-work",
+        "layout": "is-reversed",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/glucose.png",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_double_rCHfWB": {
+      "type": "section-double",
+      "blocks": {
+        "heading_6xBbka": {
+          "type": "heading",
+          "settings": {
+            "title": "Low Osmolarity",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_kT6PC9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>DripDrop’s precise ratio is only part of the balanced equation that makes our formula so unique (and fast!). We also keep the particles in our solution (i.e. osmolarity) low. Why? For optimal efficacy and speed. Fewer particles equals speedier absorption, so you can feel better faster.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_6xBbka",
+        "text_kT6PC9"
+      ],
+      "settings": {
+        "class": "section-double-how-it-work",
+        "layout": "",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/osmolarity.png",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_double_DyJYCB": {
+      "type": "section-double",
+      "blocks": {
+        "heading_cq6RiY": {
+          "type": "heading",
+          "settings": {
+            "title": "Great Tasting Flavors",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_eP9gHM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Making a rehydration solution that works this well taste this good isn't easy. Without compromising efficacy, DripDrop provides great-tasting dehydration relief <em>fast</em>. It's a powerhouse against dehydration that checks all the boxes.</p>",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_cq6RiY",
+        "text_eP9gHM"
+      ],
+      "settings": {
+        "class": "section-double-how-it-work",
+        "layout": "is-reversed",
+        "height": "image-height",
+        "mobile_height": "screen-height-one-half--mobile",
+        "width": "wrapper--full-padded",
+        "image_1": "shopify://shop_images/flavor.png",
+        "enable_loop": false,
+        "enable_controls": false,
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "reverse_blocks": false,
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 50
+      }
+    },
+    "section_rich_text_gdPVBx": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_4Axj9n": {
+          "type": "heading",
+          "settings": {
+            "title": "A Breakthrough Solution",
+            "text_size": 9,
+            "padding_bottom": 24
+          }
+        },
+        "text_BdF84W": {
+          "type": "text",
+          "settings": {
+            "text": "Dr. Eduardo Dolhun developed DripDrop to help with dehydration where IV therapy wasn’t available. The invention was such a breakthrough, Dr. Dolhun was awarded the 2017 Mayo Clinic Alumni Association Humanitarian Award. And now, as a Public Benefit Corporation on a mission to defeat dehydration globally, we use your purchases to generate life-saving donations of DripDrop to those who need it most.",
+            "text_size": 5,
+            "text_style": "font-body",
+            "padding_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_4Axj9n",
+        "text_BdF84W"
+      ],
+      "settings": {
+        "class": "",
+        "width": "wrapper",
+        "align_text": "text-center",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "#00263e",
+        "color": "#ffffff",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "section_product_form_ra7qgk": {
+      "type": "section-product-form",
+      "blocks": {
+        "title_jmT67h": {
+          "type": "title",
+          "settings": {
+            "subheading_option": "none",
+            "text_size": 9,
+            "padding_bottom": 12
+          }
+        },
+        "star_review_wHqnca": {
+          "type": "star_review",
+          "settings": {}
+        },
+        "description_dWaDGm": {
+          "type": "description",
+          "settings": {
+            "show_read_more": true,
+            "short_description": true,
+            "padding_bottom": 0
+          }
+        },
+        "ingredients_xD96C7": {
+          "type": "ingredients",
+          "settings": {}
+        },
+        "price_6xMTHe": {
+          "type": "price",
+          "disabled": true,
+          "settings": {
+            "padding_bottom": 16
+          }
+        },
+        "variant_product_rEAxjw": {
+          "type": "variant_product",
+          "settings": {}
+        },
+        "variants_aXUPiB": {
+          "type": "variants",
+          "disabled": true,
+          "settings": {
+            "info_page": "",
+            "size_chart_style": "text",
+            "subscriptions_enable_selectors": false,
+            "padding_bottom": 16
+          }
+        },
+        "recharge_Uhmygq": {
+          "type": "recharge",
+          "settings": {}
+        },
+        "buttons_xEW6Pw": {
+          "type": "buttons",
+          "settings": {
+            "show_quantity": true,
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "padding_bottom": 32
+          }
+        }
+      },
+      "block_order": [
+        "title_jmT67h",
+        "star_review_wHqnca",
+        "description_dWaDGm",
+        "ingredients_xD96C7",
+        "price_6xMTHe",
+        "variant_product_rEAxjw",
+        "variants_aXUPiB",
+        "recharge_Uhmygq",
+        "buttons_xEW6Pw"
+      ],
+      "settings": {
+        "product": "juicy-variety-pack-8-32",
+        "product_sticky_enable": true,
+        "variant_image_scroll": true,
+        "image_layout": "thumbnails",
+        "image_size": "normal",
+        "show_cart_bar": true,
+        "enable_zoom": true,
+        "enable_video_looping": false,
+        "badge_width": 100,
+        "badge_width_mobile": 60,
+        "badge_align": "position--top-left",
+        "mobile_image_style": "thumbs",
+        "padding_top": 90,
+        "padding_bottom": 30
+      }
+    },
+    "section_divider_RzeEF9": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full",
+        "border_color": "#eaebef",
+        "bg_color": "#ffffff",
+        "padding_top": 22,
+        "padding_bottom": 23
+      }
+    },
+    "section_text_row_JhxLfw": {
+      "type": "section-text-row",
+      "blocks": {
+        "icon_74BPwN": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-shield",
+            "icon_size": 40,
+            "icon_color": "#003b5c",
+            "image": "shopify://shop_images/FileText.png",
+            "title": "Oral rehydration therapy outperforms sports drinks and water",
+            "heading_size": 4,
+            "text": "<p><a href=\"/blogs/by-dr-eduardo-dolhun\" target=\"_blank\" title=\"by Dr. Eduardo Dolhun\">Efficacy of Ingesting an Oral Rehydration Solution after Exercise on Fluid Balance and Endurance Performance (2020)</a></p>",
+            "text_size": 3
+          }
+        },
+        "icon_ybFNxa": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-trophy",
+            "icon_size": 40,
+            "icon_color": "#003b5c",
+            "image": "shopify://shop_images/FileText.png",
+            "title": "Under certain circumstances, oral rehydration therapy is safer and more efficacious than IV therapy",
+            "heading_size": 4,
+            "text": "<p><a href=\"/blogs/features\" target=\"_blank\" title=\"Featured Contributors\">Intravenous versus Oral Rehydration Physiological, Performance, and Legal Considerations (2008)</a></p>",
+            "text_size": 3
+          }
+        },
+        "icon_neehja": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-chat",
+            "icon_size": 40,
+            "icon_color": "#003b5c",
+            "image": "shopify://shop_images/FileText.png",
+            "title": "Oral rehydration therapy outperformed IV therapy in the pediatric emergency setting",
+            "heading_size": 4,
+            "text": "<p><a href=\"/blogs/features\" target=\"_blank\" title=\"Featured Contributors\">Intravenous versus Oral Rehydration Physiological, Performance, and Legal Considerations (2004)</a></p>",
+            "text_size": 3
+          }
+        },
+        "icon_wbVJi3": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-award",
+            "icon_size": 40,
+            "icon_color": "#545454",
+            "image": "shopify://shop_images/FileText.png",
+            "title": "Taste matters in treatment outcomes",
+            "heading_size": 4,
+            "text": "<p><a href=\"/blogs/news\" target=\"_blank\" title=\"News\">Prescribing for children – taste and palatability affect adherence to antibiotics (2011)</a></p>",
+            "text_size": 3
+          }
+        },
+        "icon_zpAEMa": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-award",
+            "icon_size": 40,
+            "icon_color": "#003b5c",
+            "image": "shopify://shop_images/FileText.png",
+            "title": "It is not easy to improve ORS taste without sacrificing efficacy",
+            "heading_size": 4,
+            "text": "<p><a href=\"/blogs/faqs\" target=\"_blank\" title=\"Faqs\">Intravenous versus Oral Rehydration Physiological, Performance, and Legal Considerations (2008)</a></p>",
+            "text_size": 3
+          }
+        },
+        "icon_8Gbg6C": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-award",
+            "icon_size": 40,
+            "icon_color": "#545454",
+            "image": "shopify://shop_images/FileText.png",
+            "title": "DripDrop ORS is a citrate-based ORS, which has proven to be more effective than its alternatives",
+            "heading_size": 4,
+            "text": "<p><a href=\"/blogs/press\" target=\"_blank\" title=\"Press\">Rehydration and Maintenance Therapy of Cholera Patients in Jakarta: Citrate-Based Versus Bicarbonate-Based Oral...(1985)</a></p>",
+            "text_size": 3
+          }
+        }
+      },
+      "block_order": [
+        "icon_74BPwN",
+        "icon_ybFNxa",
+        "icon_neehja",
+        "icon_wbVJi3",
+        "icon_zpAEMa",
+        "icon_8Gbg6C"
+      ],
+      "settings": {
+        "title": "Real science. Real results.",
+        "heading_size": 8,
+        "layout": "grid",
+        "grid": 1,
+        "align_heading": "text-center",
+        "align_text": "text-left",
+        "icon_alignment": "icon--top",
+        "align_columns": "flex-align-top",
+        "width": "wrapper",
+        "bg_color": "#ffffff",
+        "color": "#003b5c",
+        "padding_top": 0,
+        "padding_bottom": 45,
+        "layout_mobile": "1"
+      }
+    },
+    "section_hero_y4wwkf": {
+      "type": "section-hero",
+      "blocks": {
+        "heading_T8zmQd": {
+          "type": "heading",
+          "settings": {
+            "title": "Why don't you try it first?",
+            "heading_size": 9
+          }
+        },
+        "text_iiMWpR": {
+          "type": "text",
+          "settings": {
+            "description": "We're confident that you'll feel the difference and love the results.",
+            "text_size": 5,
+            "text_style": "font-body"
+          }
+        },
+        "button_DnjwjB": {
+          "type": "button",
+          "settings": {
+            "link_text": "try a sample",
+            "link": "",
+            "button_type": "btn--secondary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "video_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_T8zmQd",
+        "text_iiMWpR",
+        "button_DnjwjB"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hero__button {margin: 0;}",
+        ".hero__button a {min-width: 263px;}",
+        ".hero__wrapper {min-height: 380px;}",
+        "@media only screen and (min-width: 1440px) {.hero__content {margin-right: 84px; max-width: 805px; padding: 0 0 0 84px; }}"
+      ],
+      "settings": {
+        "height": "image-height",
+        "width": "wrapper--full",
+        "image_1": "shopify://shop_images/Mask_group1_6fffb026-1159-46fb-ab52-51e9a9004883.png",
+        "link": "",
+        "mobile_height": "image-height--mobile",
+        "mobile_image": "shopify://shop_images/Mask_group2_292f86bc-d025-4240-8743-8929687fc788.png",
+        "flex_align_desktop": "align--middle-left-desktop",
+        "flex_align_mobile": "align--bottom-center-mobile",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_overlay_text": false,
+        "bg_color": "",
+        "color": "#ffffff",
+        "show_placeholder": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_hero_rFtdUt",
+    "tab_pages_LMyiHV",
+    "section_double_T9Gw4q",
+    "section_double_a83DUJ",
+    "section_double_rCHfWB",
+    "section_double_DyJYCB",
+    "section_rich_text_gdPVBx",
+    "section_product_form_ra7qgk",
+    "section_divider_RzeEF9",
+    "section_text_row_JhxLfw",
+    "section_hero_y4wwkf"
+  ]
+}
